@@ -1,0 +1,94 @@
+- generic [ref=f10e6]:
+  - generic [ref=f10e8]:
+    - button "open drawer" [ref=f10e10] [cursor=pointer]
+    - separator [ref=f10e13]
+    - list [ref=f10e14]:
+      - button "En este modulo puedes gestionar el personal registrado de la operadora que incluye administradores, operadores de venta, guias de turismo" [ref=f10e15] [cursor=pointer]
+      - paragraph [ref=f10e20]: Personal
+    - separator [ref=f10e21]
+    - list [ref=f10e22]:
+      - button "En este modulo puedes crear y gestionar los paquetes turisticos registrados, tambien gestionar su disponibilidad y sus fechas disponibles" [ref=f10e23] [cursor=pointer]
+      - paragraph [ref=f10e28]: Paquetes
+      - button "En este modulo puedes gestionar los tipos de tour registrados" [ref=f10e29] [cursor=pointer]
+      - paragraph [ref=f10e36]: Tipos
+      - button "En este modulo puedes crear nuevos destinos turisticos y gestionar los destinos existentes" [ref=f10e37] [cursor=pointer]
+      - paragraph [ref=f10e42]: Destinos
+      - button "En este modulo puedes crear, gestionar y buscar las reservas registradas, ademas puedes gestionar pagos y cancelaciones de los mismos" [ref=f10e43] [cursor=pointer]
+      - paragraph [ref=f10e48]: Reservas
+    - separator [ref=f10e49]
+    - list [ref=f10e50]:
+      - button "En este modulo puedes crear, gestionar y buscar los turistas registrados" [ref=f10e51] [cursor=pointer]
+      - paragraph [ref=f10e56]: Turistas
+    - separator [ref=f10e57]
+    - list [ref=f10e58]:
+      - button "En este modulo puedes visualizar reportes sobre datos relevantes de la operadora de turismo" [ref=f10e59] [cursor=pointer]
+      - paragraph [ref=f10e64]: Reportes
+  - generic [ref=f10e65]:
+    - banner [ref=f10e67]:
+      - generic [ref=f10e68]:
+        - generic [ref=f10e69]:
+          - generic [ref=f10e70]: MARÍA FERNANDA QUIROGA SALAZAR
+          - generic [aria-hidden] [ref=f10e71]: MARÍA FERNANDA QUIROGA SALAZAR
+        - button [ref=f10e73] [cursor=pointer]
+    - generic [ref=f10e80]:
+      - generic [ref=f10e81]: _
+      - generic [ref=f10e87]:
+        - generic [ref=f10e89]:
+          - heading "Datos generales" [level=6] [ref=f10e90]
+          - generic [ref=f10e91]:
+            - generic [ref=f10e92]:
+              - paragraph [ref=f10e93]: Reservas
+              - heading "0" [level=6] [ref=f10e94]
+            - generic [ref=f10e99]:
+              - paragraph [ref=f10e100]: Recaudación
+              - heading "0 Bs." [level=6] [ref=f10e101]
+            - generic [ref=f10e105]:
+              - paragraph [ref=f10e106]: Turistas
+              - heading "0" [level=6] [ref=f10e107]
+            - generic [ref=f10e111]:
+              - paragraph [ref=f10e112]: Operadores
+              - heading "0" [level=6] [ref=f10e113]
+            - generic [ref=f10e117]:
+              - paragraph [ref=f10e118]: Guías
+              - heading "0" [level=6] [ref=f10e119]
+        - generic [ref=f10e124]:
+          - heading "Cantidad de paquetes vendidos" [level=6] [ref=f10e125]
+          - generic [ref=f10e126]:
+            - generic [ref=f10e128]:
+              - paragraph [ref=f10e129]: Total
+              - paragraph
+            - img [ref=f10e131]:
+              - generic [ref=f10e132]: Incachaca
+              - generic [ref=f10e137]: Salar de Uyuni
+              - generic [ref=f10e142]: Laguna Corani
+              - generic [ref=f10e147]: Cañon de Tuta Wallpa
+              - generic [ref=f10e152]: Toro Toro
+              - generic [ref=f10e157]: Villa Tunari
+        - generic [ref=f10e163]:
+          - generic [ref=f10e164]:
+            - heading "Recuadación total por mes" [level=6] [ref=f10e165]
+            - generic [ref=f10e166]:
+              - generic [ref=f10e167]: Año
+              - generic [ref=f10e168]:
+                - combobox "Año 2026" [ref=f10e169] [cursor=pointer]: "2026"
+                - textbox [aria-hidden]: "2026"
+                - group [aria-hidden]:
+                  - generic: Año
+          - generic [ref=f10e171]:
+            - generic [ref=f10e172]: "0"
+            - generic [ref=f10e175]:
+              - generic: Ene
+              - generic: Feb
+              - generic: Mar
+              - generic: Abr
+              - generic: May
+              - generic: Jun
+              - generic: Jul
+              - generic: Ago
+              - generic: Sep
+              - generic: Oct
+              - generic: Nov
+              - generic: Dic
+        - heading "Paquetes vendidos por vendedor" [level=6] [ref=f10e276]
+        - heading "Tendencia de Reservas Acumuladas" [level=6] [ref=f10e280]
+        - heading "Experiencia de guías por destino" [level=6] [ref=f10e283]

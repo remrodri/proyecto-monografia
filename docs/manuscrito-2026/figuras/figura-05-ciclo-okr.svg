@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1050" viewBox="0 0 1800 1050">
+  <rect width="1800" height="1050" fill="#ffffff"/>
+  <style>.title{font:700 34px Arial;fill:#17324d}.head{font:700 21px Arial;fill:#17324d}.text{font:17px Arial;fill:#243746}.note{font:16px Arial;fill:#4d6172}.a{fill:#e8f2fb;stroke:#3973a5;stroke-width:3}.b{fill:#eaf6ee;stroke:#3f8053;stroke-width:3}.c{fill:#fff1cf;stroke:#b47b12;stroke-width:3}.line{stroke:#607b8b;stroke-width:5;fill:none}.arrow{fill:#607b8b}</style>
+  <text x="900" y="60" text-anchor="middle" class="title">Ciclo trimestral de planificación basado en OKR</text>
+  <rect x="650" y="130" width="500" height="150" rx="24" class="a"/><text x="900" y="175" text-anchor="middle" class="head">1. Preparación del ciclo</text><text x="900" y="218" text-anchor="middle" class="text">prioridad · línea base · objetivo · KR · responsables</text>
+  <rect x="1220" y="380" width="430" height="175" rx="24" class="b"/><text x="1435" y="425" text-anchor="middle" class="head">2. Ejecución</text><text x="1435" y="468" text-anchor="middle" class="text"><tspan x="1435">iniciativas priorizadas</tspan><tspan x="1435" dy="28">cortes 30 · 14 · 7 por salida</tspan></text>
+  <rect x="685" y="680" width="430" height="175" rx="24" class="c"/><text x="900" y="725" text-anchor="middle" class="head">3. Check-in semanal</text><text x="900" y="768" text-anchor="middle" class="text"><tspan x="900">avance · confianza · obstáculos</tspan><tspan x="900" dy="28">mantener · modificar · abandonar</tspan></text>
+  <rect x="150" y="380" width="430" height="175" rx="24" class="a"/><text x="365" y="425" text-anchor="middle" class="head">4. Cierre y retrospectiva</text><text x="365" y="468" text-anchor="middle" class="text"><tspan x="365">resultado · hipótesis · aprendizaje</tspan><tspan x="365" dy="28">decisiones para siguiente ciclo</tspan></text>
+  <path d="M1110 245 C1300 270 1410 300 1435 380" class="line"/><polygon points="1435,380 1420,358 1447,362" class="arrow"/>
+  <path d="M1435 555 C1370 690 1200 750 1115 760" class="line"/><polygon points="1115,760 1135,746 1138,773" class="arrow"/>
+  <path d="M685 765 C520 740 395 650 365 555" class="line"/><polygon points="365,555 382,576 355,580" class="arrow"/>
+  <path d="M365 380 C430 255 570 210 650 205" class="line"/><polygon points="650,205 630,218 628,191" class="arrow"/>
+  <circle cx="900" cy="500" r="145" fill="#f6f8fa" stroke="#607b8b" stroke-width="4"/><text x="900" y="470" text-anchor="middle" class="head">Evidencia</text><text x="900" y="512" text-anchor="middle" class="text"><tspan x="900">KPI · predicción</tspan><tspan x="900" dy="28">calidad · guardrails</tspan></text>
+  <text x="900" y="965" text-anchor="middle" class="note">Nota. Elaboración propia. Los check-ins revisan el ciclo; los cortes pertenecen a cada salida.</text>
+</svg>

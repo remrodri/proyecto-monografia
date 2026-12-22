@@ -1,0 +1,7 @@
+interface:
+  display_name: "Ciclo SDD Monografía"
+  short_description: "Planifica, construye, audita y valida entregables"
+  default_prompt: "Usa $ciclo-sdd-monografia para ejecutar el ciclo de calidad completo sobre el entregable activo."
+
+policy:
+  allow_implicit_invocation: true

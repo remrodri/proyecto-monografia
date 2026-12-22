@@ -1,0 +1,1469 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 23918,
+    "items": [
+      {
+        "DOI": "10.1080/10548408.2015.1063826",
+        "title": [
+          "Analyzing the Use of an Advance Booking Curve in Forecasting Hotel Reservations"
+        ],
+        "author": [
+          {
+            "given": "Tony Sze Ming",
+            "family": "Tse",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yiu Tung",
+            "family": "Poon",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              9,
+              25
+            ]
+          ]
+        },
+        "container-title": [
+          "Journal of Travel &amp; Tourism Marketing"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1080/10548408.2015.1063826",
+        "is-referenced-by-count": 33
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2018,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "2018-06-01T00:00:00Z",
+              "timestamp": 1527811200000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          }
+        ],
+        "DOI": "10.1016/j.tourman.2017.11.004",
+        "type": "journal-article",
+        "is-referenced-by-count": 55,
+        "title": [
+          "Modeling and forecasting hotel room demand based on advance booking information"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-1842-3071",
+            "authenticated-orcid": false,
+            "given": "Misuk",
+            "family": "Lee",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism Management"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0261517717302431?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0261517717302431?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.tourman.2017.11.004",
+        "published": {
+          "date-parts": [
+            [
+              2018,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  8,
+                  25
+                ]
+              ],
+              "date-time": "2026-08-25T00:00:00Z",
+              "timestamp": 1787616000000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "abstract": "<jats:p>The hotel industry is highly competitive, with hotels seeking new ways to increase market share and boost direct bookings against the dominance of online travel agencies. While previous research has established that hotel website quality influences booking behavior, the role of website aesthetics, specifically dimensions such as photography, design, and text, has remained insufficiently theorized and tested. This paper addresses that gap by proposing and testing a model that is theoretically grounded by integrating the stimulus–organism–response framework, the elaboration likelihood model, and signaling theory to explain how website aesthetic dimensions relate to hotel features and direct booking share. This study employs a content analysis of 201 categorized Croatian hotel websites combined with chi-square analysis and Cramer’s V effect-size estimation. The findings confirm significant associations between hotel features (rating, chain, and consortia membership) and website aesthetic dimensions and between aesthetic dimensions and direct booking share, with photography and text showing the strongest associations within the sample. These results extend our theoretical understanding of website aesthetics as an antecedent of booking behavior and offer hoteliers evidence to prioritize content investment. This study also addresses methodological concerns by reporting effect sizes alongside significance levels and a structured coding protocol. Future research should explore the directionality of these relationships, which is identified as a limitation of this study. This study is deliberately scoped to the aesthetic dimension of hotel websites within the Croatian market; broader website-quality characteristics (e.g., navigation, usability, booking-interface design, page-load speed) and more recent, post-pandemic data are identified as important directions for future research.</jats:p>",
+        "DOI": "10.3390/tourhosp7090262",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "From Looking to Booking: The Relationship of Hotel Website Aesthetics, Hotel Features and Direct Booking"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-1345-0241",
+            "authenticated-orcid": false,
+            "given": "Berislav",
+            "family": "Andrlić",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Faculty of Tourism and Rural Development in Požega, Josip Juraj Strossmayer University Osijek, Vukovarska 17, 34000 Požega, Croatia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-9679-8448",
+            "authenticated-orcid": false,
+            "given": "Tamara",
+            "family": "Ćurlin",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Faculty of Economics and Business Zagreb, University of Zagreb, Trg J.F. Kennedyja 6, 10000 Zagreb, Croatia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Božidar",
+            "family": "Jaković",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Faculty of Economics and Business Zagreb, University of Zagreb, Trg J.F. Kennedyja 6, 10000 Zagreb, Croatia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism and Hospitality"
+        ],
+        "link": [
+          {
+            "URL": "https://www.mdpi.com/2673-5768/7/9/262/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.3390/tourhosp7090262",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              25
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>The integration of artificial intelligence (AI) into hotel booking and tourism is fundamentally transforming the travel industry by enhancing personalization, operational efficiency, and data-driven decision-making. This research paper analyzes the evolution, benefits, and ethical challenges of AI-powered hotel booking systems within the broader context of smart tourism destination management. Drawing upon recent scholarly work, the paper examines the technical architecture, empirical evaluation, and stakeholder implications of these systems. The discussion further addresses the role of transparency, fairness, and data privacy, emphasizing the necessity of responsible AI adoption.\n\nUltimately, the paper argues that while AI-driven hotel booking systems offer substantial advantages for tourists, providers, and policymakers, their widespread and ethical deployment requires ongoing commitment to inclusivity, regulatory compliance, and user trust.</jats:p>",
+        "DOI": "10.53555/mkdkzp84",
+        "type": "journal-article",
+        "is-referenced-by-count": 2,
+        "title": [
+          "TRANSFORMING THE TRAVEL INDUSTRY THROUGH AI-DRIVEN HOTEL BOOKING AND TOURISM INNOVATIONS"
+        ],
+        "author": [
+          {
+            "given": "Prof. Ravi",
+            "family": "Khatri",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Sumedh",
+            "family": "Teltumbade",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Dr. Ranjit",
+            "family": "Kumar",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Dr. Vishal",
+            "family": "Sirsat",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Dr Sandeep",
+            "family": "Kulkarni",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "TRANSFORMING THE TRAVEL INDUSTRY THROUGH AI-DRIVEN HOTEL BOOKING AND TOURISM INNOVATIONS"
+        ],
+        "URL": "https://doi.org/10.53555/mkdkzp84",
+        "published": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  10,
+                  1
+                ]
+              ],
+              "date-time": "2026-10-01T00:00:00Z",
+              "timestamp": 1790812800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  10,
+                  1
+                ]
+              ],
+              "date-time": "2026-10-01T00:00:00Z",
+              "timestamp": 1790812800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "abstract": "<jats:p>Digital booking platforms have transformed how tourists evaluate and select accommodation providers, yet the mechanisms through which platform attributes shape trust and booking intention remain insufficiently examined in emerging tourism markets. This study investigates the relationships among four digital platform attributes—Website Functionality, Website Usability, Social Presence, and Product Variety—Trust, and Online Hotel Booking Intention, while also comparing trust perceptions between users of official hotel websites and third-party online travel agencies (OTAs) in the Philippines. Drawing on the Stimulus–Organism–Response (S-O-R) framework, the study employed a quantitative cross-sectional design involving 378 respondents, equally distributed between official hotel website users and OTA users. Confirmatory factor analysis produced a six-construct measurement model comprising 26 indicators. Structural analysis revealed that Website Usability (β = 0.194, p = 0.008), Social Presence (β = 0.400, p &lt; 0.001), and Product Variety (β = 0.330, p &lt; 0.001) were significantly associated with Trust, whereas Website Functionality was not significant (β = 0.136, p = 0.106). Trust showed a very strong association with Online Hotel Booking Intention (β = 0.922, p &lt; 0.001). OTA users also reported significantly higher trust than official hotel website users (M = 4.015 vs. 3.700; t(376) = −3.760, p &lt; 0.001, d = −0.387). The model explained 94.1% of the variance in Trust and 85.1% in Online Hotel Booking Intention. The findings position Trust as a central mechanism in online hotel-booking behavior and highlight the importance of usability and social presence in digital booking environments. However, substantial predictor overlap, elevated structural-model RMSEA, and residual conceptual overlap in the Product Variety indicators require cautious interpretation of the structural associations and preclude causal claims. The study extends S-O-R-based tourism research by integrating digital platform attributes with trust and booking intention while providing empirical evidence from the Philippine online hotel-booking context.</jats:p>",
+        "DOI": "10.3390/tourhosp7100322",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Digital Platform Attributes and Online Hotel Booking Intention: A Stimulus–Organism–Response Model of Trust in Hotel Booking"
+        ],
+        "author": [
+          {
+            "given": "Edwina Lyn D.",
+            "family": "Dulay",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Panpacific Business School, Panpacific University, Urdaneta City 2428, Pangasinan, Philippines"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Marjorie S.",
+            "family": "Fernandez",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Panpacific Business School, Panpacific University, Urdaneta City 2428, Pangasinan, Philippines"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Nilna",
+            "family": "Muna",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Faculty of Economics and Business, Universitas Pendidikan Nasional, Denpasar 80225, Indonesia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              },
+              {
+                "role": "methodology",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "validation",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "writing-original-draft",
+                "vocabulary": "credit"
+              }
+            ]
+          },
+          {
+            "given": "Amirosa Ria",
+            "family": "Satiadji",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Food & Beverage Services Department, Politeknik Pariwisata Lombok, Praya 83561, Indonesia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              },
+              {
+                "role": "conceptualization",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "resources",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "project-administration",
+                "vocabulary": "credit"
+              }
+            ]
+          },
+          {
+            "given": "Karunavani",
+            "family": "Sarukunaselan",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Faculty of Economics and Business, Universitas Pendidikan Ganesha, Bali 81116, Indonesia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              },
+              {
+                "role": "methodology",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "validation",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "writing-original-draft",
+                "vocabulary": "credit"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism and Hospitality"
+        ],
+        "link": [
+          {
+            "URL": "https://www.mdpi.com/2673-5768/7/10/322/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.3390/tourhosp7100322",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2026-09-01T00:00:00Z",
+              "timestamp": 1788220800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2026-09-01T00:00:00Z",
+              "timestamp": 1788220800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  7,
+                  24
+                ]
+              ],
+              "date-time": "2026-07-24T00:00:00Z",
+              "timestamp": 1784851200000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "DOI": "10.1016/j.tmp.2026.101507",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Enhancing hotel offer price forecasting with AI: The predictive power of historical and advance booking online rates"
+        ],
+        "author": [
+          {
+            "given": "Chávez-Miranda",
+            "family": "Esther",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Toral",
+            "family": "Sergio",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Martínez-Torres",
+            "family": "Rocío",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism Management Perspectives"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S2211973626000632?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S2211973626000632?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.tmp.2026.101507",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1080/10548408.2024.2436167",
+        "type": "journal-article",
+        "is-referenced-by-count": 1,
+        "title": [
+          "Improving booking rates in online hotel search using a mixture of neural networks"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-4288-2745",
+            "authenticated-orcid": false,
+            "given": "Peter",
+            "family": "Stüttgen",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Carnegie Mellon University",
+                "place": [
+                  "Pittsburgh, USA"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Travel &amp; Tourism Marketing"
+        ],
+        "link": [
+          {
+            "URL": "https://www.tandfonline.com/doi/pdf/10.1080/10548408.2024.2436167",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.1080/10548408.2024.2436167",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              6,
+              13
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.64388/irev9i9-1715270",
+        "title": [
+          "Impact of Online Platform On Customer Booking Decision in Hotel Booking"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              3,
+              19
+            ]
+          ]
+        },
+        "container-title": [
+          "Iconic Research and Engineering Journals"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.64388/irev9i9-1715270",
+        "is-referenced-by-count": 0
+      },
+      {
+        "abstract": "<jats:p>Hotel booking is a core product on travel e-commerce platforms with high value and high \ninvolvement; consumers’ purchase decisions in this area largely depend on information \ntransparency and perceived fairness of the process. As artificial intelligence is increasingly \napplied in this process, algorithmic opacity and potential manipulation become prominent in \nsuch typical scenarios, easily triggering unique trust crises and ethical issues. This study \nfocuses on the high-involvement, high-perceived-risk hotel booking scenario and introduces e\ncommerce politeness theory into AI interaction research to examine its role as a key mediating \nmechanism through which AI empowerment affects user experience. Integrating the \nperspectives of AI empowerment and e-commerce politeness, and taking Tongcheng Travel as \nthe research subject, the study employs the Analytic Hierarchy Process (AHP) to model and \nanalyze perceived overall platform experience data from 178 users. In the analysis, the hotel \nbooking scenario—characterized by high involvement—is used as a detailed example to \ninterpret the mechanisms revealed by the data. AHP weight analysis shows that the platform \nmainly relies on shaping users’ politeness perceptions of perceived value and product and \nservice diversity to drive positive evaluations; e-commerce politeness is the key mediating \nvariable that converts AI technological effectiveness into user trust and satisfaction.</jats:p>",
+        "DOI": "10.56201/jhmtr.vol.7no1.2026pg13.32",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "AI-Powered Hotel Booking Experience: The Mediating Function  of E-Commerce Politeness on Travel Ecommerce Platforms"
+        ],
+        "author": [
+          {
+            "given": "I-Ching",
+            "family": "Chen",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "School of Economics and Management, Zhaoqing University,  526060, Zhaoqing, Guangdong, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "JOURNAL OF HOTEL MANAGEMENT AND TOURISM RESEARCH"
+        ],
+        "URL": "https://doi.org/10.56201/jhmtr.vol.7no1.2026pg13.32",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2021-01-01T00:00:00Z",
+              "timestamp": 1609459200000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2021-01-01T00:00:00Z",
+              "timestamp": 1609459200000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          }
+        ],
+        "DOI": "10.1016/j.annals.2020.103074",
+        "type": "journal-article",
+        "is-referenced-by-count": 28,
+        "title": [
+          "Hotel booking through online travel agency: Optimal Stackelberg strategies under customer-centric payment service"
+        ],
+        "author": [
+          {
+            "given": "Guang-Xin",
+            "family": "Gao",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jian-Wu",
+            "family": "Bi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Annals of Tourism Research"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0160738320302188?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0160738320302188?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.annals.2020.103074",
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.1080/10548408.2022.2116628",
+        "type": "journal-article",
+        "is-referenced-by-count": 26,
+        "title": [
+          "Effects of psychological distance and social influence on tourists’ hotel booking preferences"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-7556-8237",
+            "authenticated-orcid": false,
+            "given": "Jianan",
+            "family": "Ma",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "School of Tourism, Hainan University, Haikou, Hainan province, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5342-3766",
+            "authenticated-orcid": false,
+            "given": "Fangxuan (Sam)",
+            "family": "Li",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Tourism, Hainan University, Haikou, Hainan province, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Travel &amp; Tourism Marketing"
+        ],
+        "link": [
+          {
+            "URL": "https://www.tandfonline.com/doi/pdf/10.1080/10548408.2022.2116628",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.1080/10548408.2022.2116628",
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              5,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.55624/2382-007-001-010",
+        "title": [
+          "The Effectiveness Of Electronic Promotion Channels For Booking Platforms:, Comparative Study Between Namlatic Hotel Booking And Booking.Com."
+        ],
+        "author": [
+          {
+            "given": "Fatiha",
+            "family": "Manadi",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        },
+        "container-title": [
+          "مجلة الدراسات التجارية والاقتصادية المعاصرة"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.55624/2382-007-001-010",
+        "is-referenced-by-count": 0
+      },
+      {
+        "DOI": "10.47738/jads.v2i1.20",
+        "title": [
+          "Exploratory Data Analysis &amp; Booking Cancelation Prediction on Hotel Booking Demands Datasets"
+        ],
+        "author": [
+          {
+            "given": "Herlino",
+            "family": "Nanang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              1,
+              15
+            ]
+          ]
+        },
+        "container-title": [
+          "Journal of Applied Data Sciences"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.47738/jads.v2i1.20",
+        "is-referenced-by-count": 11
+      },
+      {
+        "DOI": "10.1080/10548408.2025.2556114",
+        "type": "journal-article",
+        "is-referenced-by-count": 2,
+        "title": [
+          "Exploring needs for cognitive closure and heuristic cues in online hotel booking clusters"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-9151-993X",
+            "authenticated-orcid": false,
+            "given": "Yejin",
+            "family": "Lee",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Kyung Hee University",
+                "place": [
+                  "Seoul, Republic of Korea"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Hyojeong",
+            "family": "Kang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Kyung Hee University",
+                "place": [
+                  "Seoul, Republic of Korea"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3021-1987",
+            "authenticated-orcid": false,
+            "given": "Sangwon",
+            "family": "Park",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Kyung Hee University",
+                "place": [
+                  "Seoul, Republic of Korea"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Travel &amp; Tourism Marketing"
+        ],
+        "link": [
+          {
+            "URL": "https://www.tandfonline.com/doi/pdf/10.1080/10548408.2025.2556114",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.1080/10548408.2025.2556114",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              10,
+              13
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>This study aims to identify the characteristics and behaviors of Thai tourists during the pandemic, to investigate the marketing factors in tourism affecting their hotel reservations during the pandemic, and to analyze which marketing factors in tourism have affected their decisions on hotel reservations during the pandemic. Online questionnaires were used to collect data from 385 people. The data was analyzed by descriptive statistics and a confirmatory factor analysis (CFA), while the hypotheses were tested by inferential statistics. The results indicated that Thai tourists considered significant factors in tourism marketing. It included hotel products, room rates, reservation channels, promotions, personnel, features, and services. Furthermore, the hypothesis test indicated that Thai tourists had different hotel reservation behaviors during the pandemic. Gender, age, region, occupation, monthly income, travel goal, accommodation type, length of stay, travel companion, and reservation channel played a statistically significant role at 0.05. Therefore, this study will support hoteliers in planning their strategy to handle situations during the pandemic and prepare for another health crisis in the future. Furthermore, it will benefit the hotel industry by showing ways to develop and improve their products and services to meet tourist demand during a pandemic.</jats:p>",
+        "DOI": "10.14505/jemt.v14.2(66).02",
+        "type": "journal-article",
+        "is-referenced-by-count": 2,
+        "title": [
+          "Tourists’ Hotel Booking Preferences Changed by the COVID-19 Outbreak"
+        ],
+        "author": [
+          {
+            "given": "Sauwanee",
+            "family": "RODYU",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Onanong",
+            "family": "CHEABLAM",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Nuttaprachya",
+            "family": "NANTAVISIT",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yang",
+            "family": "LING",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Environmental Management and Tourism"
+        ],
+        "link": [
+          {
+            "URL": "https://journals.aserspublishing.eu/jemt/article/download/7680/3589",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://journals.aserspublishing.eu/jemt/article/download/7680/3589",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.14505/jemt.v14.2(66).02",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              3,
+              31
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  7,
+                  10
+                ]
+              ],
+              "date-time": "2026-07-10T00:00:00Z",
+              "timestamp": 1783641600000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "abstract": "<jats:p>Hotel distribution decisions are commonly analysed through objective performance indicators such as costs, profitability, and revenue outcomes. However, in multichannel environments characterised by attribution challenges and overlapping customer journeys, managerial evaluations and realised booking outcomes may reflect different dimensions of channel importance. This study examined the relationship between perceived channel efficiency and realised booking allocation in urban hotels. Survey data were collected from 54 three- to five-star hotels in Madrid, Spain, of which 49 provided complete channel-level information. Using non-parametric analyses, the study investigates whether managers’ evaluations of channel efficiency are associated with observed booking-share allocations across distribution channels. The results reveal two complementary patterns. First, perceived channel efficiency is positively associated with realised booking share within individual channels. Second, a notable divergence emerges between perceived channel efficiency and realised booking allocation: direct channels receive the highest efficiency evaluations, whereas online intermediaries account for the largest share of bookings. This finding suggests that channels most valued by managers are not necessarily those generating the greatest booking volumes. The study contributes to hospitality distribution research by linking managerial evaluations to observed allocation outcomes and by highlighting a distinction between perceived channel efficiency and realised channel dependence. Rather than viewing channel allocation solely as a performance-optimisation problem, the findings suggest that managerial evaluations are closely associated with observed allocation patterns in multichannel environments. The results also underscore the value of complementing managerial judgement with systematic channel-performance benchmarking.</jats:p>",
+        "DOI": "10.3390/tourhosp7070203",
+        "type": "journal-article",
+        "is-referenced-by-count": 2,
+        "title": [
+          "Managerial Perceptions and Booking Allocation in Multichannel Hotel Distribution"
+        ],
+        "author": [
+          {
+            "given": "Alessandro",
+            "family": "Munoz JdeS",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Doctoral School, Campus de La Berzosa, Nebrija University, 28240 Madrid, Spain"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism and Hospitality"
+        ],
+        "link": [
+          {
+            "URL": "https://www.mdpi.com/2673-5768/7/7/203/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.3390/tourhosp7070203",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              10
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.55248/gengpi.6.0325.11159",
+        "title": [
+          "TravelBuddy: AI-Driven Travel Booking and Group Travel Management"
+        ],
+        "author": [
+          {
+            "given": "Konda",
+            "family": "Charan",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Tejas",
+            "family": "Rana",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              3
+            ]
+          ]
+        },
+        "container-title": [
+          "International Journal of Research Publication and Reviews"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.55248/gengpi.6.0325.11159",
+        "is-referenced-by-count": 0
+      },
+      {
+        "abstract": "<jats:p>Website quality is one of the features that organisations increasingly use to maintain a competitive advantage. In the hospitality sector in particular, the growing use of a website as a sales channel has necessitated that hotel distribution companies understand the influence of website quality on their customers’ purchase behaviour. The purpose of this study was to assess the impact of Business-to-Business (B2B) third-party hotel booking website quality features on travel agents’ satisfaction, and their subsequent purchase intention. Quantitative data was collected from South African travel agents using an online survey. Three website quality dimensions namely ease of use, information quality and visual appearance, as well as customer satisfaction and purchase intention were measured. Results indicate that there is a positive relationship between website quality and customer satisfaction, and between customer satisfaction and purchase intention. Information quality appears to have the strongest relationship with customer satisfaction. Regression analyses revealed that the relationship between website quality and purchase intention is mediated by customer satisfaction. The study makes a predominantly empirical contribution as there does not appear to be a similar study conducted within an African context. From a practical contribution perspective, the findings may assist third-party hotel distribution companies with meeting the demands of travel agents, and thereby improve their overall business performance.</jats:p>",
+        "DOI": "10.46222/ajhtl.19770720.201",
+        "type": "journal-article",
+        "is-referenced-by-count": 5,
+        "title": [
+          "Hotel Booking Website Quality, Travel Agent Satisfaction and Purchase Intention"
+        ],
+        "author": [
+          {
+            "given": "Sandie",
+            "family": "Khumalo-Ncube",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "University of Stellenbosch Business School, South Africa"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Tasneem",
+            "family": "Motala",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Stellenbosch Business School, South Africa"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "African Journal of Hospitality, Tourism and Leisure"
+        ],
+        "URL": "https://doi.org/10.46222/ajhtl.19770720.201",
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              12,
+              31
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2015,
+                  1,
+                  1
+                ]
+              ],
+              "date-time": "2015-01-01T00:00:00Z",
+              "timestamp": 1420070400000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+          }
+        ],
+        "abstract": "<jats:p> The objective of this study is to analyse how people process information and make decisions with regard to booking hotel rooms via online booking systems. The authors propose a nested decision process and compare it with the approach of previous literature in analysing the determinants in choosing a hotel. This research attempts to model online hotel bookings in the real market using discrete choice modelling. The methodology is based on the estimates of nested logit models, and the results show that tourists choose a hotel by going through a number of staged decision structures, which is in line with Associative Network Theory and the Cybernetic decision-making model. </jats:p>",
+        "DOI": "10.5367/te.2015.0464",
+        "type": "journal-article",
+        "is-referenced-by-count": 11,
+        "title": [
+          "Choice behaviour in online hotel booking"
+        ],
+        "author": [
+          {
+            "given": "Lorenzo",
+            "family": "Masiero",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "The Hong Kong Polytechnic University, Hong Kong"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Juan L.",
+            "family": "Nicolau",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Alicante, Spain"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism Economics"
+        ],
+        "link": [
+          {
+            "URL": "https://journals.sagepub.com/doi/pdf/10.5367/te.2015.0464",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://journals.sagepub.com/doi/full-xml/10.5367/te.2015.0464",
+            "content-type": "application/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://journals.sagepub.com/doi/pdf/10.5367/te.2015.0464",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.5367/te.2015.0464",
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2025,
+                  10,
+                  4
+                ]
+              ],
+              "date-time": "2025-10-04T00:00:00Z",
+              "timestamp": 1759536000000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "abstract": "<jats:p>Purpose - This study aims to analyze customer sentiments in hotel reviews to gain insights into guest experiences, service quality, and overall satisfaction. The goal is to demonstrate how sentiment analysis using natural language processing (NLP) can support decision-making, service enhancement, and strategic management in the tourism and hospitality industry. Methodology/Design/Approach - The research employs two main approaches for sentiment classification—lexicon-based (VADER) and machine learning-based (BERT). Textual hotel reviews are processed and categorized into positive, negative, and neutral sentiments. The performance of both methods is compared to evaluate accuracy and effectiveness in interpreting customer feedback. Findings - The results reveal that key sentiment drivers include service quality, cleanliness, and value for money. The BERT model outperforms the lexicon-based VADER method in classification accuracy, demonstrating its superior ability to understand contextual nuances in customer reviews. The study confirms that advanced NLP models can provide deeper and more reliable insights for reputation management and marketing strategies. Originality/Value - This paper contributes to the growing field of artificial intelligence applications in tourism by showcasing how NLP-based sentiment analysis can transform qualitative feedback into actionable intelligence. It highlights the potential of AI in improving customer experience analytics and suggests future research directions in multilingual sentiment analysis and real-time monitoring for dynamic decision support, benefiting hotels, travel agencies, and policymakers.</jats:p>",
+        "DOI": "10.70310/jrt.2025.03010671",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Analyzing sentiments in hotel booking reviews with Natural Language Processing (NLP)"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-7854-8285",
+            "authenticated-orcid": false,
+            "given": "Shakeel",
+            "family": "Basheer",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Sheezan",
+            "family": "Farooq",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Rural Tourism"
+        ],
+        "URL": "https://doi.org/10.70310/jrt.2025.03010671",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              10,
+              4
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 20,
+    "query": {
+      "start-index": 0,
+      "search-terms": null
+    }
+  }
+}

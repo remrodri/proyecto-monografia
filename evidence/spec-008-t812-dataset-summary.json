@@ -1,0 +1,226 @@
+{
+  "task": "T-812",
+  "generatedAt": "2026-11-23T04:19:39.064Z",
+  "environment": {
+    "database": "tourOperatorAPIDB",
+    "asOf": "2026-11-13T23:59:59.999Z",
+    "dataOrigin": "fictitious-local",
+    "businessValidation": "not-performed",
+    "backendBranch": "feature/analitica-turistica",
+    "backendCommit": "3544aa96fec36ed5eb07a6cb13ce0a820f054249",
+    "backendChanges": [
+      "package.json",
+      "src/modules/analytics/dataset/",
+      "tests/analytics/analyticsPredictiveDataset.test.ts"
+    ],
+    "frontendBranch": "feature/analitica-turistica",
+    "frontendCommit": "2c946678cdf7463fc138ff91c6c79f9bf08b81f9",
+    "frontendChanges": [],
+    "nodeVersion": "v24.18.0",
+    "commitOrPush": "not-performed"
+  },
+  "sourceDataset": {
+    "dateRanges": 425,
+    "bookings": 1480,
+    "payments": 1816,
+    "tourPackages": 14,
+    "tourists": 3335,
+    "roles": 3
+  },
+  "generation": {
+    "command": "npm run dataset:predictive -- --generated-at 2026-11-23T00:00:00.000Z --output <temporal>",
+    "runs": 2,
+    "generatedAtArgument": "2026-11-23T00:00:00.000Z",
+    "datasetVersion": "t812-v1",
+    "datasetHash": "8786e43a8fe23c2e6145ad2d6a7710076e6e4fb9917a9498d93efdc77835ae22",
+    "fileSha256": [
+      "7377F3669D1DA8CE518B08F235F1B73138F955808759F481F25949BFC6CB8EB1",
+      "7377F3669D1DA8CE518B08F235F1B73138F955808759F481F25949BFC6CB8EB1"
+    ],
+    "identicalOutput": true,
+    "records": 1200,
+    "uniqueKeys": 1200,
+    "duplicateKeys": 0,
+    "departuresWithThreeHorizons": 400,
+    "departuresSplitAcrossPartitions": 0,
+    "writesToMongo": false
+  },
+  "source": {
+    "simulationVersions": [
+      "t807-v1"
+    ],
+    "simulationSeeds": [
+      20261113
+    ],
+    "simulationIds": [
+      "sim_f12700f935143b4c838d99dc"
+    ]
+  },
+  "summary": {
+    "departures": {
+      "candidates": 425,
+      "included": 400,
+      "discarded": {
+        "non-simulated-origin": 7,
+        "missing-dates": 0,
+        "invalid-capacity": 0,
+        "missing-package": 0,
+        "outcome-unavailable": 18,
+        "invalid-cutoff": 0
+      }
+    },
+    "horizons": {
+      "7": {
+        "candidates": 425,
+        "included": 400,
+        "discarded": {
+          "non-simulated-origin": 7,
+          "missing-dates": 0,
+          "invalid-capacity": 0,
+          "missing-package": 0,
+          "outcome-unavailable": 18,
+          "invalid-cutoff": 0
+        },
+        "labelTourists": 2746,
+        "rowsWithoutPriorBookings": 38
+      },
+      "14": {
+        "candidates": 425,
+        "included": 400,
+        "discarded": {
+          "non-simulated-origin": 7,
+          "missing-dates": 0,
+          "invalid-capacity": 0,
+          "missing-package": 0,
+          "outcome-unavailable": 18,
+          "invalid-cutoff": 0
+        },
+        "labelTourists": 2746,
+        "rowsWithoutPriorBookings": 40
+      },
+      "30": {
+        "candidates": 425,
+        "included": 400,
+        "discarded": {
+          "non-simulated-origin": 7,
+          "missing-dates": 0,
+          "invalid-capacity": 0,
+          "missing-package": 0,
+          "outcome-unavailable": 18,
+          "invalid-cutoff": 0
+        },
+        "labelTourists": 2746,
+        "rowsWithoutPriorBookings": 69
+      }
+    },
+    "splits": {
+      "train": {
+        "departures": 280,
+        "rows": 840,
+        "firstDepartureStart": "2024-01-01T00:00:00.000Z",
+        "lastDepartureStart": "2025-12-29T00:00:00.000Z",
+        "labelTourists": 5883
+      },
+      "validation": {
+        "departures": 60,
+        "rows": 180,
+        "firstDepartureStart": "2026-01-05T00:00:00.000Z",
+        "lastDepartureStart": "2026-06-07T00:00:00.000Z",
+        "labelTourists": 1173
+      },
+      "test": {
+        "departures": 60,
+        "rows": 180,
+        "firstDepartureStart": "2026-06-09T00:00:00.000Z",
+        "lastDepartureStart": "2026-11-09T00:00:00.000Z",
+        "labelTourists": 1182
+      }
+    },
+    "rows": 1200
+  },
+  "manualCheck": {
+    "departureId": "00a2a24fc03d993c853754d6",
+    "startDate": "2026-09-07T00:00:00.000Z",
+    "endDate": "2026-09-07T00:00:00.000Z",
+    "capacity": 12,
+    "tourPackageId": "c3ae29764c39bc8780694ca8",
+    "cutoffAt": "2026-08-08T00:00:00.000Z",
+    "horizonDays": 30,
+    "key": "00a2a24fc03d993c853754d6:30",
+    "recordHash": "e0d7c4de9adbc166cdfba326936b74a8560bcb93b0f27e3cdbbe5325e28eacaa",
+    "bookings": [
+      {
+        "createdAt": "2026-07-30T00:00:00.000Z",
+        "status": "completed",
+        "tourists": 2,
+        "relativeToCutoff": "before"
+      },
+      {
+        "createdAt": "2026-08-27T00:00:00.000Z",
+        "status": "completed",
+        "tourists": 4,
+        "relativeToCutoff": "after"
+      }
+    ],
+    "labelFinalTourists": 6,
+    "features": {
+      "confirmedTourists": 2,
+      "confirmedBookings": 1,
+      "averageGroupSize": 2,
+      "salesAgeDays": 9,
+      "daysUntilDeparture": 30,
+      "rhythmLast7Bookings": 0,
+      "rhythmLast14Bookings": 1,
+      "rhythmLast14Tourists": 2,
+      "historicalCompletedDepartures": 45,
+      "historicalAverageFinalOccupancy": 0.3983
+    },
+    "result": "PASS"
+  },
+  "qualityChecks": {
+    "uniqueKeys": true,
+    "allDeparturesHaveThreeHorizons": true,
+    "sameDepartureKeepsOneSplit": true,
+    "postCutoffBookingsExcludedFromFeatures": true,
+    "postCutoffBookingsIncludedInLabel": true,
+    "cancelledBookingsExcluded": true,
+    "historicalContextUsesOnlyBookingsKnownAtCutoff": true,
+    "noPiiKeys": true,
+    "noEmailPattern": true,
+    "noMongoWrites": true
+  },
+  "tests": {
+    "specific": {
+      "file": "tests/analytics/analyticsPredictiveDataset.test.ts",
+      "suites": 1,
+      "passed": 11,
+      "total": 11
+    },
+    "backend": {
+      "suites": 15,
+      "passed": 107,
+      "total": 107
+    },
+    "frontend": {
+      "files": 7,
+      "passed": 22,
+      "total": 22
+    },
+    "builds": {
+      "backend": "PASS",
+      "frontend": "PASS",
+      "frontendWarning": "chunk size greater than 500 kB; preexisting warning, not a failure"
+    }
+  },
+  "warnings": [
+    "Datos ficticios: el dataset se construye sobre registros simulados y no representa observaciones reales de una empresa.",
+    "El dataset solo admite dataOrigin=simulated; los registros legacy o manual se excluyen y se contabilizan como non-simulated-origin.",
+    "No se entrenan modelos ni se calculan métricas de error en T-812.",
+    "Las salidas sin reservas previas al corte conservan demanda cero y no se descartan.",
+    "Los eventos externos no se incluyen porque no existe una fuente reproducible disponible al corte."
+  ],
+  "result": {
+    "status": "PASS",
+    "failures": []
+  }
+}

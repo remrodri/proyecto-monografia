@@ -1,0 +1,39 @@
+- generic [ref=f2e6]:
+  - generic [ref=f2e8]:
+    - button "open drawer" [ref=f2e10] [cursor=pointer]
+    - separator [ref=f2e13]
+    - list [ref=f2e14]:
+      - button "En este modulo puedes gestionar el personal registrado de la operadora que incluye administradores, operadores de venta, guias de turismo" [ref=f2e15] [cursor=pointer]
+      - paragraph [ref=f2e20]: Personal
+    - separator [ref=f2e21]
+    - list [ref=f2e22]:
+      - button "En este modulo puedes crear y gestionar los paquetes turisticos registrados, tambien gestionar su disponibilidad y sus fechas disponibles" [ref=f2e23] [cursor=pointer]
+      - paragraph [ref=f2e28]: Paquetes
+      - button "En este modulo puedes gestionar los tipos de tour registrados" [ref=f2e29] [cursor=pointer]
+      - paragraph [ref=f2e36]: Tipos
+      - button "En este modulo puedes crear nuevos destinos turisticos y gestionar los destinos existentes" [ref=f2e37] [cursor=pointer]
+      - paragraph [ref=f2e42]: Destinos
+      - button "En este modulo puedes crear, gestionar y buscar las reservas registradas, ademas puedes gestionar pagos y cancelaciones de los mismos" [ref=f2e43] [cursor=pointer]
+      - paragraph [ref=f2e48]: Reservas
+    - separator [ref=f2e49]
+    - list [ref=f2e50]:
+      - button "En este modulo puedes crear, gestionar y buscar los turistas registrados" [ref=f2e51] [cursor=pointer]
+      - paragraph [ref=f2e56]: Turistas
+    - separator [ref=f2e57]
+    - list [ref=f2e58]:
+      - button "En este modulo puedes visualizar reportes sobre datos relevantes de la operadora de turismo" [ref=f2e59] [cursor=pointer]
+      - paragraph [ref=f2e64]: Reportes
+    - separator [ref=f2e65]
+    - list [ref=f2e66]:
+      - button "En este módulo puedes consultar la planificación comercial y operativa de salidas turísticas con analítica descriptiva y predictiva" [ref=f2e67] [cursor=pointer]
+      - paragraph [ref=f2e73]: Analítica
+  - generic [ref=f2e74]:
+    - banner [ref=f2e76]:
+      - generic [ref=f2e77]:
+        - generic [ref=f2e78]:
+          - generic [ref=f2e79]: MARÍA FERNANDA QUIROGA SALAZAR
+          - generic [aria-hidden] [ref=f2e80]: MARÍA FERNANDA QUIROGA SALAZAR
+        - button [ref=f2e82] [cursor=pointer]
+    - generic [ref=f2e89]:
+      - progressbar [ref=f2e90]
+      - paragraph [ref=f2e93]: Cargando contrato de analítica...

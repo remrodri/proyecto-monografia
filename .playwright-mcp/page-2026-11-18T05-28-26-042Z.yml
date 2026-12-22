@@ -1,0 +1,114 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - banner [ref=f3e5]:
+        - generic [ref=f3e7]:
+          - link [ref=f3e8] [cursor=pointer]:
+            - /url: /
+            - text: Operadora de turismo
+          - generic [ref=f3e9]:
+            - button [ref=f3e10] [cursor=pointer]:
+              - paragraph [ref=f3e11]: Inicio
+            - button [ref=f3e12] [cursor=pointer]:
+              - paragraph [ref=f3e13]: Destinos
+            - button [ref=f3e14] [cursor=pointer]:
+              - paragraph [ref=f3e15]: Paquetes
+            - button [ref=f3e16] [cursor=pointer]:
+              - paragraph [ref=f3e17]: Reseñas
+            - button [ref=f3e18] [cursor=pointer]:
+              - paragraph [ref=f3e19]: Contacto
+            - button [ref=f3e20] [cursor=pointer]:
+              - paragraph [ref=f3e21]: Consultar reserva
+            - button [ref=f3e22] [cursor=pointer]:
+              - paragraph [ref=f3e23]: Iniciar sesion
+      - generic [ref=f3e24]:
+        - paragraph [ref=f3e25]: DESCUBRE BOLIVIA
+        - heading [level=6] [ref=f3e26]: CON NOSOTROS
+      - separator [ref=f3e27]
+      - generic [ref=f3e31]:
+        - paragraph [ref=f3e32]: Elije tu próxima aventura
+        - button [ref=f3e33] [cursor=pointer]: Ver paquetes
+    - generic [ref=f3e36]:
+      - generic [ref=f3e37]: Nuestros destinos
+      - generic [ref=f3e38]:
+        - button [ref=f3e40] [cursor=pointer]:
+          - generic [ref=f3e41]: Incachaca
+          - generic [ref=f3e43]: Click para ver mas
+        - button [ref=f3e46] [cursor=pointer]:
+          - generic [ref=f3e47]: Salar de Uyuni
+          - generic [ref=f3e49]: Click para ver mas
+        - button [ref=f3e52] [cursor=pointer]:
+          - generic [ref=f3e53]: Laguna Corani
+          - generic [ref=f3e55]: Click para ver mas
+        - button [ref=f3e58] [cursor=pointer]:
+          - generic [ref=f3e59]: Cañon de Tuta Wallpa
+          - generic [ref=f3e61]: Click para ver mas
+        - button [ref=f3e64] [cursor=pointer]:
+          - generic [ref=f3e65]: Toro Toro
+          - generic [ref=f3e67]: Click para ver mas
+        - button [ref=f3e70] [cursor=pointer]:
+          - generic [ref=f3e71]: Villa Tunari
+          - generic [ref=f3e73]: Click para ver mas
+    - generic [ref=f3e76]: Nuestros paquetes
+    - generic [ref=f3e81]:
+      - heading [level=4] [ref=f3e82]: Opiniones de nuestros clientes
+      - generic [ref=f3e83]:
+        - generic [ref=f3e86]:
+          - heading [level=6] [ref=f3e91]: Ana López
+          - paragraph [ref=f3e92]: "\"¡Excelente experiencia! Todo muy bien organizado y el guía fue muy amable.\""
+        - generic [ref=f3e95]:
+          - heading [level=6] [ref=f3e100]: Carlos Pérez
+          - paragraph [ref=f3e101]: "\"El tour estuvo genial, y cada momento fue realmente memorable.\""
+        - generic [ref=f3e104]:
+          - heading [level=6] [ref=f3e109]: María Fernández
+          - paragraph [ref=f3e110]: "\"Muy recomendable, paisajes hermosos y atención personalizada.\""
+    - generic [ref=f3e112]:
+      - heading [level=4] [ref=f3e113]: ¡Contáctanos!
+      - paragraph [ref=f3e114]: ¿Tienes dudas o quieres más información? Escríbenos por WhatsApp.
+      - link [ref=f3e115] [cursor=pointer]:
+        - /url: https://wa.me/59178312732?text=Hola,%20quiero%20más%20información%20sobre%20los%20paquetes%20turisticos
+        - text: Enviar mensaje
+    - contentinfo [ref=f3e117]:
+      - generic [ref=f3e118]:
+        - heading [level=6] [ref=f3e119]: Operadora de turismo
+        - generic [ref=f3e120]:
+          - link [ref=f3e121] [cursor=pointer]:
+            - /url: https://facebook.com
+          - link [ref=f3e124] [cursor=pointer]:
+            - /url: https://instagram.com
+          - link [ref=f3e127] [cursor=pointer]:
+            - /url: https://twitter.com
+          - link [ref=f3e130] [cursor=pointer]:
+            - /url: https://youtube.com
+      - paragraph [ref=f3e133]: © 2026 Operadora de turismo. Todos los derechos reservados.
+  - dialog "¡Saludos!" [ref=f3e136]:
+    - heading "¡Saludos!" [level=2] [ref=f3e137]
+    - generic [ref=f3e139]:
+      - paragraph [ref=f3e140]: "Hola, si deseas acceder a la aplicación web los usuarios son:"
+      - separator [ref=f3e141]
+      - generic [ref=f3e142]:
+        - generic [ref=f3e143]:
+          - heading "Admin" [level=6] [ref=f3e144]
+          - paragraph [ref=f3e145]:
+            - strong [ref=f3e146]: "Usuario:"
+            - text: maria.quiroga@admin.bo
+          - paragraph [ref=f3e147]:
+            - strong [ref=f3e148]: "Password:"
+            - text: "123456"
+        - generic [ref=f3e149]:
+          - heading "Operador de ventas" [level=6] [ref=f3e150]
+          - paragraph [ref=f3e151]:
+            - strong [ref=f3e152]: "Usuario:"
+            - text: jose.rojas@ventas.bo
+          - paragraph [ref=f3e153]:
+            - strong [ref=f3e154]: "Password:"
+            - text: "123456"
+        - generic [ref=f3e155]:
+          - heading "Guía" [level=6] [ref=f3e156]
+          - paragraph [ref=f3e157]:
+            - strong [ref=f3e158]: "Usuario:"
+            - text: rembert.rodrigo@gmail.com
+          - paragraph [ref=f3e159]:
+            - strong [ref=f3e160]: "Password:"
+            - text: "123456"
+    - button "Entendido" [ref=f3e162] [cursor=pointer]

@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net" modified="2026-12-01T21:20:00.000Z" agent="Codex" version="24.7.17" type="device" compressed="false">
+  <diagram id="analitica-descriptiva" name="Analítica descriptiva">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="Flujo de la analítica descriptiva de una salida turística" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;fontSize=24;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="190" y="15" width="720" height="35" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="start" value="Inicio" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E2F0D9;strokeColor=#548235;strokeWidth=2;fontSize=17;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="25" y="85" width="80" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="select" value="Seleccionar salida y&lt;br&gt;periodo de consulta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#41719C;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="135" y="75" width="185" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="extract" value="Obtener información de la salida&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Capacidad, fechas y reservas&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#BF9000;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="355" y="75" width="225" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="validate" value="Validar y depurar registros&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Estados, fechas y duplicados&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#BF9000;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="615" y="75" width="215" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="hasData" value="¿Hay reservas&lt;br&gt;incluidas?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C65911;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="875" y="65" width="140" height="95" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="noActivity" value="Mostrar valores en cero&lt;br&gt;y aviso sin actividad" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4CCCC;strokeColor=#A61C00;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="850" y="220" width="190" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="count" value="Contar reservas vigentes&lt;br&gt;y turistas confirmados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAD3;strokeColor=#6AA84F;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="600" y="220" width="210" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="occupancy" value="Calcular ocupación&lt;br&gt;y cupos disponibles" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAD3;strokeColor=#6AA84F;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="355" y="220" width="200" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="group" value="Agrupar movimientos&lt;br&gt;por día, semana o mes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#41719C;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="115" y="220" width="200" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="accumulate" value="Calcular evolución&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Turistas nuevos y acumulados&lt;br&gt;Reservas acumuladas&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EADCF8;strokeColor=#674EA7;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="115" y="370" width="210" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="partial" value="¿El periodo está&lt;br&gt;abierto o incompleto?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C65911;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="370" y="360" width="175" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="warning" value="Agregar advertencia&lt;br&gt;de interpretación" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#BF9000;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="600" y="380" width="185" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="present" value="Presentar resultados descriptivos&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Indicadores, gráfica y tabla exacta&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EADCF8;strokeColor=#674EA7;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="825" y="375" width="225" height="75" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="interpret" value="La persona responsable&lt;br&gt;interpreta el estado observado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAD3;strokeColor=#548235;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="665" y="565" width="235" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="end" value="Fin" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E2F0D9;strokeColor=#548235;strokeWidth=2;fontSize=17;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="950" y="575" width="70" height="55" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="start" target="select"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="select" target="extract"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="extract" target="validate"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="validate" target="hasData"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;fontStyle=1;fontFamily=Arial;" edge="1" parent="1" source="hasData" target="noActivity"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;fontStyle=1;fontFamily=Arial;" edge="1" parent="1" source="hasData" target="count"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="count" target="occupancy"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="occupancy" target="group"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="group" target="accumulate"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="accumulate" target="partial"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;fontStyle=1;fontFamily=Arial;" edge="1" parent="1" source="partial" target="warning"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;fontStyle=1;fontFamily=Arial;" edge="1" parent="1" source="partial" target="present"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="458" y="510"/><mxPoint x="938" y="510"/></Array></mxGeometry></mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="warning" target="present"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="noActivity" target="present"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1060" y="255"/><mxPoint x="1060" y="413"/></Array></mxGeometry></mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="present" target="interpret"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="938" y="520"/><mxPoint x="783" y="520"/></Array></mxGeometry></mxCell>
+        <mxCell id="e16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="interpret" target="end"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

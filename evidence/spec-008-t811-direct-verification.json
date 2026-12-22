@@ -1,0 +1,829 @@
+{
+  "task": "T-811",
+  "generatedAt": "2026-11-22T02:50:23.221Z",
+  "environment": {
+    "database": "tourOperatorAPIDB",
+    "asOf": "2026-11-13",
+    "dataOrigin": "fictitious-local",
+    "businessValidation": "not-performed",
+    "backendCommit": "2ea647a0e6ae9be5e7ee20c5fc8f00841994c39e",
+    "frontendCommit": "2c946678cdf7463fc138ff91c6c79f9bf08b81f9",
+    "nodeVersion": "v24.18.0",
+    "mongoVersion": "9.0.4",
+    "measuredRunsPerEndpoint": 5,
+    "performanceNote": "Tiempos locales de referencia; no se declara SLA ni validación empresarial."
+  },
+  "dataset": {
+    "dateRanges": 425,
+    "bookings": 1480,
+    "payments": 1816,
+    "tourPackages": 14,
+    "tourists": 3335,
+    "roles": 3
+  },
+  "roleMatrix": {
+    "anonymous": [
+      {
+        "name": "overview",
+        "expectedStatus": 401,
+        "status": 401,
+        "ok": true
+      },
+      {
+        "name": "summary",
+        "expectedStatus": 401,
+        "status": 401,
+        "ok": true
+      },
+      {
+        "name": "departures",
+        "expectedStatus": 401,
+        "status": 401,
+        "ok": true
+      },
+      {
+        "name": "detail",
+        "expectedStatus": 401,
+        "status": 401,
+        "ok": true
+      },
+      {
+        "name": "trends",
+        "expectedStatus": 401,
+        "status": 401,
+        "ok": true
+      }
+    ],
+    "guide": [
+      {
+        "name": "overview",
+        "expectedStatus": 403,
+        "status": 403,
+        "ok": true
+      },
+      {
+        "name": "summary",
+        "expectedStatus": 403,
+        "status": 403,
+        "ok": true
+      },
+      {
+        "name": "departures",
+        "expectedStatus": 403,
+        "status": 403,
+        "ok": true
+      },
+      {
+        "name": "detail",
+        "expectedStatus": 403,
+        "status": 403,
+        "ok": true
+      },
+      {
+        "name": "trends",
+        "expectedStatus": 403,
+        "status": 403,
+        "ok": true
+      }
+    ],
+    "administrator": [
+      {
+        "name": "overview",
+        "expectedStatus": 200,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "name": "summary",
+        "expectedStatus": 200,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "name": "departures",
+        "expectedStatus": 200,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "name": "detail",
+        "expectedStatus": 200,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "name": "trends",
+        "expectedStatus": 200,
+        "status": 200,
+        "ok": true
+      }
+    ],
+    "operator": [
+      {
+        "name": "overview",
+        "expectedStatus": 200,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "name": "summary",
+        "expectedStatus": 200,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "name": "departures",
+        "expectedStatus": 200,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "name": "detail",
+        "expectedStatus": 200,
+        "status": 200,
+        "ok": true
+      },
+      {
+        "name": "trends",
+        "expectedStatus": 200,
+        "status": 200,
+        "ok": true
+      }
+    ]
+  },
+  "endpoints": [
+    {
+      "name": "overview",
+      "status": 200,
+      "statusOk": true,
+      "bytes": 1044,
+      "maxBytes": 5120,
+      "withinByteLimit": true,
+      "itemCount": 0,
+      "maxItems": null,
+      "withinItemLimit": true,
+      "pointCount": 0,
+      "maxPoints": null,
+      "withinPointLimit": true,
+      "warningsCount": 2,
+      "dataKeys": [
+        "filters",
+        "capabilities",
+        "access",
+        "privacy"
+      ],
+      "piiFindings": [],
+      "internalLeaks": [],
+      "timing": {
+        "runs": 5,
+        "minMs": 3.37,
+        "medianMs": 4.63,
+        "maxMs": 5.26,
+        "meanMs": 4.44
+      }
+    },
+    {
+      "name": "summary",
+      "status": 200,
+      "statusOk": true,
+      "bytes": 886,
+      "maxBytes": 5120,
+      "withinByteLimit": true,
+      "itemCount": 0,
+      "maxItems": null,
+      "withinItemLimit": true,
+      "pointCount": 0,
+      "maxPoints": null,
+      "withinPointLimit": true,
+      "warningsCount": 1,
+      "dataKeys": [
+        "summary"
+      ],
+      "piiFindings": [],
+      "internalLeaks": [],
+      "timing": {
+        "runs": 5,
+        "minMs": 93.69,
+        "medianMs": 94.58,
+        "maxMs": 103.32,
+        "meanMs": 96.17
+      }
+    },
+    {
+      "name": "summaryByDeparture",
+      "status": 200,
+      "statusOk": true,
+      "bytes": 896,
+      "maxBytes": 5120,
+      "withinByteLimit": true,
+      "itemCount": 0,
+      "maxItems": null,
+      "withinItemLimit": true,
+      "pointCount": 0,
+      "maxPoints": null,
+      "withinPointLimit": true,
+      "warningsCount": 1,
+      "dataKeys": [
+        "summary"
+      ],
+      "piiFindings": [],
+      "internalLeaks": [],
+      "timing": {
+        "runs": 5,
+        "minMs": 6.77,
+        "medianMs": 8.16,
+        "maxMs": 9.01,
+        "meanMs": 7.98
+      }
+    },
+    {
+      "name": "departures",
+      "status": 200,
+      "statusOk": true,
+      "bytes": 58748,
+      "maxBytes": 256000,
+      "withinByteLimit": true,
+      "itemCount": 100,
+      "maxItems": 100,
+      "withinItemLimit": true,
+      "pointCount": 0,
+      "maxPoints": null,
+      "withinPointLimit": true,
+      "warningsCount": 1,
+      "dataKeys": [
+        "items",
+        "pagination"
+      ],
+      "piiFindings": [],
+      "internalLeaks": [],
+      "timing": {
+        "runs": 5,
+        "minMs": 122.47,
+        "medianMs": 126.85,
+        "maxMs": 134.34,
+        "meanMs": 128.21
+      }
+    },
+    {
+      "name": "detail",
+      "status": 200,
+      "statusOk": true,
+      "bytes": 1137,
+      "maxBytes": 10240,
+      "withinByteLimit": true,
+      "itemCount": 0,
+      "maxItems": null,
+      "withinItemLimit": true,
+      "pointCount": 0,
+      "maxPoints": null,
+      "withinPointLimit": true,
+      "warningsCount": 1,
+      "dataKeys": [
+        "departure"
+      ],
+      "piiFindings": [],
+      "internalLeaks": [],
+      "timing": {
+        "runs": 5,
+        "minMs": 7.95,
+        "medianMs": 9.45,
+        "maxMs": 10.47,
+        "meanMs": 9.42
+      }
+    },
+    {
+      "name": "trends",
+      "status": 200,
+      "statusOk": true,
+      "bytes": 105994,
+      "maxBytes": 256000,
+      "withinByteLimit": true,
+      "itemCount": 0,
+      "maxItems": null,
+      "withinItemLimit": true,
+      "pointCount": 400,
+      "maxPoints": 400,
+      "withinPointLimit": true,
+      "warningsCount": 1,
+      "dataKeys": [
+        "departure",
+        "state",
+        "totals",
+        "series",
+        "rhythm"
+      ],
+      "piiFindings": [],
+      "internalLeaks": [],
+      "timing": {
+        "runs": 5,
+        "minMs": 10.68,
+        "medianMs": 11.81,
+        "maxMs": 13.28,
+        "meanMs": 11.88
+      }
+    }
+  ],
+  "limitProbes": [
+    {
+      "name": "limit-0",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 137,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "limit-101",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 136,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "limit-decimal",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 128,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "limit-text",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 125,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "limit-negative",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 137,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "cursor-invalid",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 74,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "unknown-param-departures",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 127,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "unknown-param-summary",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 128,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "invalid-date-range-id",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 125,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "reversed-dates",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 127,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "incomplete-date",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 137,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "trends-max-window",
+      "status": 200,
+      "expectedStatus": 200,
+      "ok": true,
+      "bytes": 105994,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "trends-excessive-window",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 139,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "trends-future-to",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 130,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "trends-huge-window",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 139,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "trends-invalid-granularity",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 172,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "trends-unknown-param",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 129,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "trends-missing-date-range",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 110,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "detail-invalid-id",
+      "status": 400,
+      "expectedStatus": 400,
+      "ok": true,
+      "bytes": 126,
+      "piiFindings": [],
+      "internalLeaks": []
+    },
+    {
+      "name": "detail-unknown-id",
+      "status": 404,
+      "expectedStatus": 404,
+      "ok": true,
+      "bytes": 112,
+      "piiFindings": [],
+      "internalLeaks": []
+    }
+  ],
+  "explains": {
+    "summary": {
+      "queryShapeHash": "4A4A213EBEB52B5CDF9AD146544095694115B574DFCB07FCB68A8471251F8555",
+      "serverVersion": "9.0.4",
+      "dateRangesCursor": {
+        "stage": "COLLSCAN",
+        "stages": [
+          "PROJECTION_SIMPLE",
+          "COLLSCAN"
+        ],
+        "indexName": null,
+        "nReturned": 425,
+        "docsExamined": 425,
+        "keysExamined": 0,
+        "executionTimeMillis": 108,
+        "collectionScans": 1
+      },
+      "lookups": [
+        {
+          "from": "Bookings",
+          "indexesUsed": [
+            "dateRangeId_1_tourPackageId_1"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 1480,
+          "keysExamined": 1480,
+          "executionTimeMillis": 79
+        },
+        {
+          "from": "Payments",
+          "indexesUsed": [
+            "_id_"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 1718,
+          "keysExamined": 3412,
+          "executionTimeMillis": 109
+        }
+      ],
+      "sort": null,
+      "facet": null,
+      "peakTrackedMemBytes": 2408
+    },
+    "summaryByDeparture": {
+      "queryShapeHash": "E06BA2AC13DB4DBDA5151B72DCBC8929F9FEE495518969899BB471DFBDD8A76F",
+      "serverVersion": "9.0.4",
+      "dateRangesCursor": {
+        "stage": "EXPRESS_IXSCAN",
+        "stages": [
+          "EXPRESS_IXSCAN"
+        ],
+        "indexName": "_id_",
+        "nReturned": 1,
+        "docsExamined": 1,
+        "keysExamined": 1,
+        "executionTimeMillis": 1,
+        "collectionScans": 0
+      },
+      "lookups": [
+        {
+          "from": "Bookings",
+          "indexesUsed": [
+            "dateRangeId_1_tourPackageId_1"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 2,
+          "keysExamined": 2,
+          "executionTimeMillis": 1
+        },
+        {
+          "from": "Payments",
+          "indexesUsed": [
+            "_id_"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 4,
+          "keysExamined": 8,
+          "executionTimeMillis": 1
+        }
+      ],
+      "sort": null,
+      "facet": null,
+      "peakTrackedMemBytes": 2216
+    },
+    "departures": {
+      "queryShapeHash": "3B41904FAA681B457A7BFECF9CE76A7DD63DE18F7F5BB7949578971E241F1695",
+      "serverVersion": "9.0.4",
+      "dateRangesCursor": {
+        "stage": "COLLSCAN",
+        "stages": [
+          "PROJECTION_SIMPLE",
+          "COLLSCAN"
+        ],
+        "indexName": null,
+        "nReturned": 425,
+        "docsExamined": 425,
+        "keysExamined": 0,
+        "executionTimeMillis": 128,
+        "collectionScans": 1
+      },
+      "lookups": [
+        {
+          "from": "Bookings",
+          "indexesUsed": [
+            "dateRangeId_1_tourPackageId_1"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 1480,
+          "keysExamined": 1480,
+          "executionTimeMillis": 74
+        },
+        {
+          "from": "Payments",
+          "indexesUsed": [
+            "_id_"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 1718,
+          "keysExamined": 3412,
+          "executionTimeMillis": 111
+        },
+        {
+          "from": "Tour_Packages",
+          "indexesUsed": [
+            "_id_"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 425,
+          "keysExamined": 425,
+          "executionTimeMillis": 119
+        },
+        {
+          "from": "Tourist_Destinations",
+          "indexesUsed": [
+            "_id_"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 425,
+          "keysExamined": 425,
+          "executionTimeMillis": 128
+        }
+      ],
+      "sort": {
+        "usedDisk": false,
+        "spills": 0,
+        "nReturned": 101,
+        "peakTrackedMemBytes": 193690,
+        "totalDataSizeSortedBytesEstimate": 192801
+      },
+      "facet": null,
+      "peakTrackedMemBytes": 193866
+    },
+    "detail": {
+      "queryShapeHash": "2F7645DF833D8D960AAE27BF70D048844C4A937935D9430394093062EB2CA7E6",
+      "serverVersion": "9.0.4",
+      "dateRangesCursor": {
+        "stage": "EXPRESS_IXSCAN",
+        "stages": [
+          "EXPRESS_IXSCAN"
+        ],
+        "indexName": "_id_",
+        "nReturned": 1,
+        "docsExamined": 1,
+        "keysExamined": 1,
+        "executionTimeMillis": 1,
+        "collectionScans": 0
+      },
+      "lookups": [
+        {
+          "from": "Bookings",
+          "indexesUsed": [
+            "dateRangeId_1_tourPackageId_1"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 2,
+          "keysExamined": 2,
+          "executionTimeMillis": 2
+        },
+        {
+          "from": "Payments",
+          "indexesUsed": [
+            "_id_"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 4,
+          "keysExamined": 8,
+          "executionTimeMillis": 2
+        },
+        {
+          "from": "Tour_Packages",
+          "indexesUsed": [
+            "_id_"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 1,
+          "keysExamined": 1,
+          "executionTimeMillis": 2
+        },
+        {
+          "from": "Tourist_Destinations",
+          "indexesUsed": [
+            "_id_"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 1,
+          "keysExamined": 1,
+          "executionTimeMillis": 2
+        }
+      ],
+      "sort": null,
+      "facet": null,
+      "peakTrackedMemBytes": 64
+    },
+    "trends": {
+      "queryShapeHash": "902D62CE130F54DAA2D4825CC0099C83B98EDF6238DFEDF45CC95F757012BAC1",
+      "serverVersion": "9.0.4",
+      "dateRangesCursor": {
+        "stage": "EXPRESS_IXSCAN",
+        "stages": [
+          "EXPRESS_IXSCAN"
+        ],
+        "indexName": "_id_",
+        "nReturned": 1,
+        "docsExamined": 1,
+        "keysExamined": 1,
+        "executionTimeMillis": 1,
+        "collectionScans": 0
+      },
+      "lookups": [
+        {
+          "from": "Bookings",
+          "indexesUsed": [
+            "dateRangeId_1_tourPackageId_1"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 2,
+          "keysExamined": 2,
+          "executionTimeMillis": 1
+        },
+        {
+          "from": "Tour_Packages",
+          "indexesUsed": [
+            "_id_"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 5,
+          "keysExamined": 5,
+          "executionTimeMillis": 1
+        },
+        {
+          "from": "Tourist_Destinations",
+          "indexesUsed": [
+            "_id_"
+          ],
+          "collectionScans": 0,
+          "docsExamined": 5,
+          "keysExamined": 5,
+          "executionTimeMillis": 1
+        }
+      ],
+      "sort": null,
+      "facet": {
+        "nReturned": 1,
+        "peakTrackedMemBytes": null
+      },
+      "peakTrackedMemBytes": 1850
+    }
+  },
+  "sourceGuardrails": {
+    "routerProtected": true,
+    "repositoryUsesAggregate": true,
+    "repositoryStages": {
+      "match": true,
+      "lookup": true,
+      "sort": true,
+      "limit": true,
+      "facet": true
+    },
+    "departuresLimitBounded": true,
+    "trendsMaxPoints": 400,
+    "trendsDefaultWindowDays": 30,
+    "trendsMaxDefaultWindowDays": 365,
+    "frontend": {
+      "checked": true,
+      "callsAnalytics": true,
+      "transactionalCalls": [],
+      "aggregatesOnly": true
+    }
+  },
+  "privacy": {
+    "forbiddenKeysChecked": [
+      "address",
+      "attendance",
+      "bookingCode",
+      "cancellationFee",
+      "ci",
+      "email",
+      "firstName",
+      "lastName",
+      "notes",
+      "password",
+      "paymentIds",
+      "paymentProof",
+      "paymentProofImage",
+      "phone",
+      "refundAmount",
+      "refundedAt",
+      "sellerId",
+      "touristsIds"
+    ],
+    "emailPatternChecked": true,
+    "phonePatternChecked": true,
+    "tokensStored": false,
+    "connectionStringsStored": false,
+    "piiStored": false
+  },
+  "warnings": [],
+  "result": {
+    "status": "PASS",
+    "failures": []
+  }
+}

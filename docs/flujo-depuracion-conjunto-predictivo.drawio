@@ -1,0 +1,90 @@
+<mxfile host="app.diagrams.net" modified="2026-12-02T16:00:00.000Z" agent="Codex" version="24.7.17" type="device" compressed="false">
+  <diagram id="depuracion-predictiva" name="Depuración del conjunto predictivo">
+    <mxGraphModel dx="1200" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="Depuración y construcción del conjunto predictivo" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;fontSize=24;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="240" y="15" width="720" height="35" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="band-clean" value="DEPURACIÓN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#41719C;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="20" y="60" width="555" height="35" as="geometry"/>
+        </mxCell>
+        <mxCell id="band-transform" value="TRANSFORMACIÓN Y PREPARACIÓN PREDICTIVA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EADCF8;strokeColor=#674EA7;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="625" y="60" width="555" height="35" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="start" value="Inicio" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E2F0D9;strokeColor=#548235;strokeWidth=2;fontSize=17;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="20" y="130" width="80" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="extract" value="Extraer registros relacionados&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Salidas, reservas, turistas, paquetes y capacidad&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#41719C;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="125" y="115" width="230" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="join" value="Unificar relaciones&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Vincular cada turista y reserva con su salida&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAF7;strokeColor=#41719C;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="390" y="115" width="210" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="clean" value="Depurar registros&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Duplicados, estados, fechas, relaciones y valores imposibles&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#BF9000;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="650" y="115" width="235" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="valid" value="¿El registro cumple&lt;br&gt;las reglas de calidad?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C65911;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="930" y="105" width="210" height="105" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="quarantine" value="Corregir o excluir el registro&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Conservar motivo y trazabilidad&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4CCCC;strokeColor=#A61C00;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="900" y="260" width="235" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="normalize" value="Normalizar fechas y estados&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Usar reglas comunes de inclusión&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#BF9000;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="650" y="260" width="215" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="cuts" value="Crear fechas de referencia&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Cortes de 30, 14 y 7 días antes de la salida&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EADCF8;strokeColor=#674EA7;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="385" y="260" width="225" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="available" value="¿La información existía&lt;br&gt;en la fecha de referencia?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FCE4D6;strokeColor=#C65911;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="120" y="245" width="220" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="exclude-future" value="Excluir información futura&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Evitar fuga de información&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4CCCC;strokeColor=#A61C00;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="20" y="405" width="215" height="75" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="features" value="Calcular variables de entrada&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Confirmados, ocupación, ritmo, cupos y días restantes&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EADCF8;strokeColor=#674EA7;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="280" y="405" width="245" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="targets" value="Construir variables objetivo&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Turistas finales y alcance del mínimo&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EADCF8;strokeColor=#674EA7;strokeWidth=2;fontSize=16;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="575" y="405" width="230" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="dataset" value="Formar una fila por salida y corte&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Salida turística × horizonte de consulta&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAD3;strokeColor=#548235;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="855" y="405" width="245" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="split" value="Separar por tiempo&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Entrenamiento, validación y prueba&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAD3;strokeColor=#548235;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="665" y="570" width="215" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="ready" value="Conjunto predictivo listo&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Depurado, trazable y sin información futura&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D9EAD3;strokeColor=#548235;strokeWidth=2;fontSize=16;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="925" y="565" width="235" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="end" value="Fin" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#E2F0D9;strokeColor=#548235;strokeWidth=2;fontSize=17;fontStyle=1;fontFamily=Arial;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="680" width="70" height="55" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="start" target="extract"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="extract" target="join"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="join" target="clean"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="clean" target="valid"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;fontStyle=1;fontFamily=Arial;" edge="1" parent="1" source="valid" target="quarantine"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;fontStyle=1;fontFamily=Arial;" edge="1" parent="1" source="valid" target="normalize"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;dashed=1;" edge="1" parent="1" source="quarantine" target="clean"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1160" y="298"/><mxPoint x="1160" y="225"/><mxPoint x="768" y="225"/></Array></mxGeometry></mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="normalize" target="cuts"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="cuts" target="available"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;fontStyle=1;fontFamily=Arial;" edge="1" parent="1" source="available" target="exclude-future"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" value="Sí" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=14;fontStyle=1;fontFamily=Arial;" edge="1" parent="1" source="available" target="features"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="exclude-future" target="features"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="features" target="targets"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="targets" target="dataset"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="dataset" target="split"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="split" target="ready"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;endArrow=block;endFill=1;" edge="1" parent="1" source="ready" target="end"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

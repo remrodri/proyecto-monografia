@@ -1,0 +1,4970 @@
+{
+  "meta": {
+    "count": 21,
+    "db_response_time_ms": 147,
+    "page": null,
+    "per_page": 200,
+    "next_cursor": null,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works from 2015-01-01 through 2026-11-10 with (stemmed \"tour operator dashboard\" OR stemmed \"tourism analytics dashboard\" OR stemmed \"tourism dashboard\" OR stemmed \"tourism performance dashboard\") in the title or abstract where type is ([article](article) or [review](review))",
+      "x_new_oql": "get works from 2015-01-01 through 2026-11-10 with (stemmed \"tour operator dashboard\" OR stemmed \"tourism analytics dashboard\" OR stemmed \"tourism dashboard\" OR stemmed \"tourism performance dashboard\") in the title or abstract where type is ([article](article) or [review](review))",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "from_publication_date",
+            "value": "2015-01-01"
+          },
+          {
+            "column_id": "to_publication_date",
+            "value": "2026-11-10"
+          },
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "title_and_abstract.search",
+                "value": "\"tour operator dashboard\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "title_and_abstract.search",
+                "value": "\"tourism analytics dashboard\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "title_and_abstract.search",
+                "value": "\"tourism dashboard\"",
+                "operator": "has"
+              },
+              {
+                "column_id": "title_and_abstract.search",
+                "value": "\"tourism performance dashboard\"",
+                "operator": "has"
+              }
+            ]
+          },
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "type",
+                "value": "article"
+              },
+              {
+                "column_id": "type",
+                "value": "review"
+              }
+            ]
+          }
+        ]
+      },
+      "url": "/works?filter=from_publication_date:2015-01-01,to_publication_date:2026-11-10,title_and_abstract.search:%22tour operator dashboard%22|%22tourism analytics dashboard%22|%22tourism dashboard%22|%22tourism performance dashboard%22,type:article|review&per_page=200&cursor=%2A",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4405913524",
+      "doi": "https://doi.org/10.34013/jk.v8i2.1611",
+      "display_name": "Developing Tourism Performance Dashboard for National Tourism Organisation",
+      "publication_year": 2024,
+      "publication_date": "2024-12-30",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5115711711",
+            "display_name": "Rezha Soeprawa",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210087516",
+              "display_name": "Gunadarma University",
+              "ror": "https://ror.org/0028q1g19",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210087516"
+              ]
+            }
+          ],
+          "countries": [
+            "ID"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Rezha Soeprawa",
+          "raw_affiliation_strings": [
+            "Gunadarma University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Gunadarma University",
+              "institution_ids": [
+                "https://openalex.org/I4210087516"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5042592051",
+            "display_name": "Riza Adrianti Supono",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210087516",
+              "display_name": "Gunadarma University",
+              "ror": "https://ror.org/0028q1g19",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210087516"
+              ]
+            }
+          ],
+          "countries": [
+            "ID"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Riza Supono",
+          "raw_affiliation_strings": [
+            "Gunadarma University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Gunadarma University",
+              "institution_ids": [
+                "https://openalex.org/I4210087516"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.34013/jk.v8i2.1611",
+        "doi": "https://doi.org/10.34013/jk.v8i2.1611",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.34013/jk.v8i2.1611",
+        "pdf_url": "https://journal.poltekpar-nhi.ac.id/index.php/jk/article/download/1611/414",
+        "source": {
+          "id": "https://openalex.org/S4210221737",
+          "display_name": "Jurnal Kepariwisataan Destinasi Hospitalitas dan Perjalanan",
+          "issn_l": "2477-3808",
+          "issn": [
+            "2477-3808",
+            "2721-4753"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": false,
+          "listed_in": [
+            "doaj"
+          ],
+          "host_organization": "https://openalex.org/I4405256786",
+          "host_organization_name": "Politeknik Pariwisata NHI Bandung",
+          "host_organization_lineage": [
+            "https://openalex.org/I4405256786"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by-sa",
+        "license_id": "https://openalex.org/licenses/cc-by-sa",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Jurnal Kepariwisataan: Destinasi, Hospitalitas dan Perjalanan",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://journal.poltekpar-nhi.ac.id/index.php/jk/article/download/1611/414",
+        "any_repository_has_fulltext": true
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/tourism-management",
+          "display_name": "tourism management",
+          "score": 0.4309999942779541
+        },
+        {
+          "id": "https://openalex.org/keywords/key-performance-indicators",
+          "display_name": "key performance indicators",
+          "score": 0.9459999799728394
+        },
+        {
+          "id": "https://openalex.org/keywords/data-interoperability",
+          "display_name": "data interoperability",
+          "score": 0.843999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/user-centered-design",
+          "display_name": "user-centered design",
+          "score": 0.8169999718666077
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T11891",
+          "display_name": "Big Data and Business Intelligence",
+          "score": 0.7310000061988831,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1404",
+            "display_name": "Management Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11734",
+          "display_name": "Decision Support System Applications",
+          "score": 0.1160999983549118,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1404",
+            "display_name": "Management Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.0560000017285347,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 24.119
+    },
+    {
+      "id": "https://openalex.org/W7217412055",
+      "doi": null,
+      "display_name": "Twitter Data Streaming and apturing for Tourism Dashboard application",
+      "publication_year": 2017,
+      "publication_date": "2017-04-30",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5027595715",
+            "display_name": "Hamed Saif Albusaidi",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I204409756",
+              "display_name": "Middle East College",
+              "ror": "https://ror.org/03z34n548",
+              "country_code": "OM",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204409756"
+              ]
+            }
+          ],
+          "countries": [
+            "OM"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Albusaidi, H.S.",
+          "raw_affiliation_strings": [
+            "Departmenot of PG Studies, Middle East College, Muscat, Oman"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departmenot of PG Studies, Middle East College, Muscat, Oman",
+              "institution_ids": [
+                "https://openalex.org/I204409756"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5000758249",
+            "display_name": "Prakash Kumar Udupi",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I204409756",
+              "display_name": "Middle East College",
+              "ror": "https://ror.org/03z34n548",
+              "country_code": "OM",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204409756"
+              ]
+            }
+          ],
+          "countries": [
+            "OM"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Udupi, P.K.",
+          "raw_affiliation_strings": [
+            "Department of Computing, Middle East College, Muscat, Oman"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Computing, Middle East College, Muscat, Oman",
+              "institution_ids": [
+                "https://openalex.org/I204409756"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5154888115",
+            "display_name": "V. Dattana",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I204409756",
+              "display_name": "Middle East College",
+              "ror": "https://ror.org/03z34n548",
+              "country_code": "OM",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204409756"
+              ]
+            }
+          ],
+          "countries": [
+            "OM"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Dattana, V.",
+          "raw_affiliation_strings": [
+            "Department of Computing, Middle East College, Muscat, Oman"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Computing, Middle East College, Muscat, Oman",
+              "institution_ids": [
+                "https://openalex.org/I204409756"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "pmh:oai:ijsrcse.isroset.org:article/125",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://ijsrcse.isroset.org/index.php/j/article/view/125",
+        "pdf_url": "https://ijsrcse.isroset.org/index.php/j/article/download/125/125",
+        "source": {
+          "id": "https://openalex.org/S4210199740",
+          "display_name": "International Journal of Scientific Research in Computer Sciences and Engineering",
+          "issn_l": "2320-7639",
+          "issn": [
+            "2320-7639"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "2320-7639",
+        "raw_type": "info:eu-repo/semantics/article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://ijsrcse.isroset.org/index.php/j/article/download/125/125",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/social-media-mining",
+          "display_name": "social media mining",
+          "score": 0.871999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/information-capture",
+          "display_name": "information capture",
+          "score": 0.6069999933242798
+        },
+        {
+          "id": "https://openalex.org/keywords/information-visualization",
+          "display_name": "information visualization",
+          "score": 0.5799999833106995
+        },
+        {
+          "id": "https://openalex.org/keywords/smart-tourism",
+          "display_name": "smart tourism",
+          "score": 0.925000011920929
+        },
+        {
+          "id": "https://openalex.org/keywords/tourist-information-system",
+          "display_name": "tourism information system",
+          "score": 0.5139999985694885
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T12016",
+          "display_name": "Web Data Mining and Analysis",
+          "score": 0.6265000104904175,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.13330000638961792,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T14435",
+          "display_name": "Information Retrieval and Data Mining",
+          "score": 0.06539999693632126,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "relevance_score": 18.857702
+    },
+    {
+      "id": "https://openalex.org/W4414923947",
+      "doi": "https://doi.org/10.1108/md-05-2025-1288",
+      "display_name": "Benchmarking tourism digitalization in the EU: evidence from a multi-criteria approach",
+      "publication_year": 2025,
+      "publication_date": "2025-10-07",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 7,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5076286927",
+            "display_name": "María Rosario González-Rodríguez",
+            "orcid": "https://orcid.org/0000-0002-6484-4128",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6484-4128"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79238269",
+              "display_name": "Universidad de Sevilla",
+              "ror": "https://ror.org/03yxnpp24",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79238269"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "M. Rosario González-Rodríguez",
+          "raw_affiliation_strings": [
+            "Facultad de Turismo y Finanzas, Universidad de Sevilla Department of Applied Economics I, , ,"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6484-4128",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Facultad de Turismo y Finanzas, Universidad de Sevilla Department of Applied Economics I, , ,",
+              "institution_ids": [
+                "https://openalex.org/I79238269"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5100396752",
+            "display_name": "María del Carmen Díaz Fernández",
+            "orcid": "https://orcid.org/0000-0001-8203-2150",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8203-2150"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79238269",
+              "display_name": "Universidad de Sevilla",
+              "ror": "https://ror.org/03yxnpp24",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79238269"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "M. Carmen Díaz-Fernández",
+          "raw_affiliation_strings": [
+            "Facultad de Turismo y Finanzas, Universidad de Sevilla Department of Business Management and Marketing, , ,"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-8203-2150",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Facultad de Turismo y Finanzas, Universidad de Sevilla Department of Business Management and Marketing, , ,",
+              "institution_ids": [
+                "https://openalex.org/I79238269"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1108/md-05-2025-1288",
+        "doi": "https://doi.org/10.1108/md-05-2025-1288",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1108/md-05-2025-1288",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S154010748",
+          "display_name": "Management Decision",
+          "issn_l": "0025-1747",
+          "issn": [
+            "0025-1747",
+            "1758-6070"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-b",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "fnege-3",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319811",
+          "host_organization_name": "Emerald Publishing Limited",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319811"
+          ],
+          "host_organization_lineage_names": [
+            "Emerald Publishing Limited"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Management Decision",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/digital-tourism",
+          "display_name": "digital tourism",
+          "score": 0.9990000128746033
+        },
+        {
+          "id": "https://openalex.org/keywords/eu-member-states",
+          "display_name": "EU member states",
+          "score": 0.5950000286102295
+        },
+        {
+          "id": "https://openalex.org/keywords/benchmarking",
+          "display_name": "benchmarking",
+          "score": 0.6980000138282776
+        },
+        {
+          "id": "https://openalex.org/keywords/digital-maturity",
+          "display_name": "digital maturity",
+          "score": 0.5339999794960022
+        },
+        {
+          "id": "https://openalex.org/keywords/composite-index",
+          "display_name": "composite index",
+          "score": 0.8759999871253967
+        },
+        {
+          "id": "https://openalex.org/keywords/entropy-weight-method",
+          "display_name": "entropy weight method",
+          "score": 0.9319999814033508
+        },
+        {
+          "id": "https://openalex.org/keywords/regional-disparities",
+          "display_name": "regional disparities",
+          "score": 0.7990000247955322
+        },
+        {
+          "id": "https://openalex.org/keywords/digital-skills",
+          "display_name": "digital skills",
+          "score": 0.8529999852180481
+        },
+        {
+          "id": "https://openalex.org/keywords/ict-infrastructure",
+          "display_name": "ICT infrastructure",
+          "score": 0.7490000128746033
+        },
+        {
+          "id": "https://openalex.org/keywords/e-commerce",
+          "display_name": "e-commerce",
+          "score": 0.8349999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/digital-transformation",
+          "display_name": "digital transformation",
+          "score": 0.41600000858306885
+        },
+        {
+          "id": "https://openalex.org/keywords/post-pandemic-resilience",
+          "display_name": "post-pandemic resilience",
+          "score": 0.7099999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-policy",
+          "display_name": "tourism policy",
+          "score": 0.5220000147819519
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.8804000020027161,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12958",
+          "display_name": "Digital Economy and Transformation",
+          "score": 0.047600001096725464,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1408",
+            "display_name": "Strategy and Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12885",
+          "display_name": "Digital Innovation in Industries",
+          "score": 0.025599999353289604,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1405",
+            "display_name": "Management of Technology and Innovation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.766155
+    },
+    {
+      "id": "https://openalex.org/W7165365870",
+      "doi": "https://doi.org/10.55041/isjem07971",
+      "display_name": "Indian Tourism Analysis Using Tableau",
+      "publication_year": 2026,
+      "publication_date": "2026-06-20",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5138963769",
+            "display_name": "Goru Hepsiba",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Goru Hepsiba",
+          "raw_affiliation_strings": [
+            "Department of AI & DS , Methodist College of Engineering and Technology, Hyderabad, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of AI & DS , Methodist College of Engineering and Technology, Hyderabad, India",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5139018935",
+            "display_name": "Keloth Anjali",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Keloth Anjali",
+          "raw_affiliation_strings": [
+            "Department of AI & DS , Methodist College of Engineering and Technology, Hyderabad, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of AI & DS , Methodist College of Engineering and Technology, Hyderabad, India",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5138988248",
+            "display_name": "Arupulla Sindhu Priya",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Arupulla Sindhu Priya",
+          "raw_affiliation_strings": [
+            "Department of AI & DS , Methodist College of Engineering and Technology, Hyderabad, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of AI & DS , Methodist College of Engineering and Technology, Hyderabad, India",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5138996751",
+            "display_name": ".Lakshmi Palapu",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": ".Lakshmi Palapu",
+          "raw_affiliation_strings": [
+            "Department of AI & DS , Methodist College of Engineering and Technology, Hyderabad, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of AI & DS , Methodist College of Engineering and Technology, Hyderabad, India",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.55041/isjem07971",
+        "doi": "https://doi.org/10.55041/isjem07971",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.55041/isjem07971",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4387287997",
+          "display_name": "International Scientific Journal of Engineering and Management",
+          "issn_l": "2583-6129",
+          "issn": [
+            "2583-6129"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Scientific Journal of Engineering and Management",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/indian-tourism",
+          "display_name": "Indian tourism",
+          "score": 0.9850000143051147
+        },
+        {
+          "id": "https://openalex.org/keywords/tourist-arrivals",
+          "display_name": "tourist arrivals",
+          "score": 0.9110000133514404
+        },
+        {
+          "id": "https://openalex.org/keywords/foreign-exchange-earnings",
+          "display_name": "foreign exchange earnings",
+          "score": 0.9679999947547913
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-trends",
+          "display_name": "tourism trends",
+          "score": 0.7639999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/source-countries",
+          "display_name": "source countries",
+          "score": 0.5569999814033508
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-analytics",
+          "display_name": "tourism analytics",
+          "score": 0.6290000081062317
+        },
+        {
+          "id": "https://openalex.org/keywords/interactive-dashboard",
+          "display_name": "interactive dashboard",
+          "score": 0.6050000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/data-visualization",
+          "display_name": "data visualization",
+          "score": 0.6489999890327454
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-planning",
+          "display_name": "tourism planning",
+          "score": 0.7179999947547913
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.6488999724388123,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10799",
+          "display_name": "Data Visualization and Analytics",
+          "score": 0.21230000257492065,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1704",
+            "display_name": "Computer Graphics and Computer-Aided Design"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11891",
+          "display_name": "Big Data and Business Intelligence",
+          "score": 0.08860000222921371,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1404",
+            "display_name": "Management Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.7521205
+    },
+    {
+      "id": "https://openalex.org/W2981740708",
+      "doi": null,
+      "display_name": "Smart tourism – city tourism radar : a tourism monitoring tool at the city of Lisbon",
+      "publication_year": 2019,
+      "publication_date": "2019-07-25",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 2,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5089709256",
+            "display_name": "Filipa Lobao",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Filipa Lobao",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5044712567",
+            "display_name": "Miguel de Castro Neto",
+            "orcid": "https://orcid.org/0000-0002-7265-3890",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7265-3890"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I83558840",
+              "display_name": "Universidade Nova de Lisboa",
+              "ror": "https://ror.org/02xankh89",
+              "country_code": "PT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I83558840"
+              ]
+            }
+          ],
+          "countries": [
+            "PT"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Miguel de Castro Neto",
+          "raw_affiliation_strings": [
+            "NOVA Information Management School (NOVA IMS)"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-7265-3890",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NOVA Information Management School (NOVA IMS)",
+              "institution_ids": [
+                "https://openalex.org/I83558840"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5061027683",
+            "display_name": "Manuela Aparício",
+            "orcid": "https://orcid.org/0000-0003-4261-0344",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4261-0344"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I83558840",
+              "display_name": "Universidade Nova de Lisboa",
+              "ror": "https://ror.org/02xankh89",
+              "country_code": "PT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I83558840"
+              ]
+            }
+          ],
+          "countries": [
+            "PT"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Manuela Aparício",
+          "raw_affiliation_strings": [
+            "NOVA Information Management School (NOVA IMS)"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-4261-0344",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NOVA Information Management School (NOVA IMS)",
+              "institution_ids": [
+                "https://openalex.org/I83558840"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "pmh:oai:aisel.aisnet.org:capsi2019-1034",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://aisel.aisnet.org/capsi2019/11",
+        "pdf_url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1034&context=capsi2019",
+        "source": {
+          "id": "https://openalex.org/S30879505",
+          "display_name": "Journal of the Association for Information Systems",
+          "issn_l": "1536-9323",
+          "issn": [
+            "1536-9323"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "fnege-1",
+            "jufo-3",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310321080",
+          "host_organization_name": "Association for Information Systems",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321080"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Information Systems"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "CAPSI 2019 Proceedings",
+        "raw_type": "text"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1034&context=capsi2019",
+        "any_repository_has_fulltext": true
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/smart-tourism",
+          "display_name": "smart tourism",
+          "score": 0.9929999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-monitoring",
+          "display_name": "tourism monitoring",
+          "score": 0.9160000085830688
+        },
+        {
+          "id": "https://openalex.org/keywords/smart-cities",
+          "display_name": "smart cities",
+          "score": 0.8870000243186951
+        },
+        {
+          "id": "https://openalex.org/keywords/open-data",
+          "display_name": "open data",
+          "score": 0.8019999861717224
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-indicators",
+          "display_name": "tourism indicators",
+          "score": 0.8349999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/lisbon",
+          "display_name": "Lisbon",
+          "score": 0.47600001096725464
+        },
+        {
+          "id": "https://openalex.org/keywords/urban-tourism",
+          "display_name": "urban tourism",
+          "score": 0.42100000381469727
+        },
+        {
+          "id": "https://openalex.org/keywords/visitor-management",
+          "display_name": "visitor management",
+          "score": 0.40700000524520874
+        },
+        {
+          "id": "https://openalex.org/keywords/conceptual-model",
+          "display_name": "conceptual model",
+          "score": 0.5770000219345093
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T11479",
+          "display_name": "Smart Cities and Technologies",
+          "score": 0.6606000065803528,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3322",
+            "display_name": "Urban Studies"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.30149999260902405,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11980",
+          "display_name": "Human Mobility and Location-Based Analysis",
+          "score": 0.003700000001117587,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3313",
+            "display_name": "Transportation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.6512378
+    },
+    {
+      "id": "https://openalex.org/W4409032334",
+      "doi": "https://doi.org/10.33274/2079-4819-2024-81-2-95-106",
+      "display_name": "MONITORING OF THE EUROPEAN TOURISM ECOSYSTEM GREEN TRANSITION",
+      "publication_year": 2024,
+      "publication_date": "2024-12-30",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5090633864",
+            "display_name": "Ganna O. Gorina",
+            "orcid": "https://orcid.org/0000-0003-0900-0640",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0900-0640"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210137366",
+              "display_name": "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky",
+              "ror": "https://ror.org/04hhhj520",
+              "country_code": "UA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210137366"
+              ]
+            }
+          ],
+          "countries": [
+            "UA"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "G. O. Gorina",
+          "raw_affiliation_strings": [
+            "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky (Kryvyi Rih, Ukraine)"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-0900-0640",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky (Kryvyi Rih, Ukraine)",
+              "institution_ids": [
+                "https://openalex.org/I4210137366"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022356670",
+            "display_name": "Оксана Чернега",
+            "orcid": "https://orcid.org/0000-0002-5659-3808",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5659-3808",
+              "https://orcid.org/0000-0002-8504-6299"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210137366",
+              "display_name": "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky",
+              "ror": "https://ror.org/04hhhj520",
+              "country_code": "UA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210137366"
+              ]
+            }
+          ],
+          "countries": [
+            "UA"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "O. B. Chernega",
+          "raw_affiliation_strings": [
+            "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky (Kryvyi Rih, Ukraine)"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5659-3808",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky (Kryvyi Rih, Ukraine)",
+              "institution_ids": [
+                "https://openalex.org/I4210137366"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5013100651",
+            "display_name": "T. V. Kozhukhova",
+            "orcid": "https://orcid.org/0000-0001-6758-9890",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6758-9890"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210137366",
+              "display_name": "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky",
+              "ror": "https://ror.org/04hhhj520",
+              "country_code": "UA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210137366"
+              ]
+            }
+          ],
+          "countries": [
+            "UA"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "T. V. Kozhukhova",
+          "raw_affiliation_strings": [
+            "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky (Kryvyi Rih, Ukraine)"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6758-9890",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky (Kryvyi Rih, Ukraine)",
+              "institution_ids": [
+                "https://openalex.org/I4210137366"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.33274/2079-4819-2024-81-2-95-106",
+        "doi": "https://doi.org/10.33274/2079-4819-2024-81-2-95-106",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.33274/2079-4819-2024-81-2-95-106",
+        "pdf_url": "https://visniknew.donnuet.edu.ua/index.php/visnik/article/download/120/143",
+        "source": {
+          "id": "https://openalex.org/S4210211214",
+          "display_name": "VISNYK оf Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky",
+          "issn_l": "2079-4819",
+          "issn": [
+            "2079-4819"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Visnyk of Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://visniknew.donnuet.edu.ua/index.php/visnik/article/download/120/143",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/green-transition",
+          "display_name": "green transition",
+          "score": 0.9509999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism",
+          "display_name": "sustainable tourism",
+          "score": 0.9200000166893005
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism-indicators",
+          "display_name": "sustainable tourism indicators",
+          "score": 0.7580000162124634
+        },
+        {
+          "id": "https://openalex.org/keywords/aviation-emissions",
+          "display_name": "aviation emissions",
+          "score": 0.6880000233650208
+        },
+        {
+          "id": "https://openalex.org/keywords/bathing-water-quality",
+          "display_name": "bathing water quality",
+          "score": 0.9340000152587891
+        },
+        {
+          "id": "https://openalex.org/keywords/eco-labels",
+          "display_name": "eco-labels",
+          "score": 0.7950000166893005
+        },
+        {
+          "id": "https://openalex.org/keywords/eco-management-and-audit-scheme",
+          "display_name": "EMAS",
+          "score": 0.984000027179718
+        },
+        {
+          "id": "https://openalex.org/keywords/eu-ecolabel",
+          "display_name": "EU Ecolabel",
+          "score": 0.8939999938011169
+        },
+        {
+          "id": "https://openalex.org/keywords/territorial-analysis",
+          "display_name": "territorial analysis",
+          "score": 0.3540000021457672
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.9702000021934509,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12725",
+          "display_name": "Railways and European Transport Policy",
+          "score": 0.0035000001080334187,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3313",
+            "display_name": "Transportation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12670",
+          "display_name": "Urbanism, Landscape, and Tourism Studies",
+          "score": 0.0026000000070780516,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3316",
+            "display_name": "Cultural Studies"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.5156136
+    },
+    {
+      "id": "https://openalex.org/W4389917874",
+      "doi": "https://doi.org/10.29036/jots.v14i27.651",
+      "display_name": "Sustainability Assessment of Tourism Destinations from the Lens of Green Digital Transformations",
+      "publication_year": 2023,
+      "publication_date": "2023-12-18",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 43,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5018006101",
+            "display_name": "Dalia Štreimikienė",
+            "orcid": "https://orcid.org/0000-0002-3247-9912",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3247-9912"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I188730046",
+              "display_name": "Vytautas Magnus University",
+              "ror": "https://ror.org/04y7eh037",
+              "country_code": "LT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I188730046"
+              ]
+            }
+          ],
+          "countries": [
+            "LT"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Dalia Streimikiene",
+          "raw_affiliation_strings": [
+            "Bioeconomy Research Institute, Agriculture Academy, Vytautas Magnus University, Kaunas region, Lithuania"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3247-9912",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Bioeconomy Research Institute, Agriculture Academy, Vytautas Magnus University, Kaunas region, Lithuania",
+              "institution_ids": [
+                "https://openalex.org/I188730046"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.29036/jots.v14i27.651",
+        "doi": "https://doi.org/10.29036/jots.v14i27.651",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.29036/jots.v14i27.651",
+        "pdf_url": "https://jots.cz/index.php/JoTS/article/download/651/174",
+        "source": {
+          "id": "https://openalex.org/S4210224545",
+          "display_name": "Journal of Tourism and Services",
+          "issn_l": "1804-5650",
+          "issn": [
+            "1804-5650"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [
+            "abdc-c",
+            "anvur-scientific",
+            "erih-plus",
+            "poland-20",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310314311",
+          "host_organization_name": "University of Business in Prague",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310314311"
+          ],
+          "host_organization_lineage_names": [
+            "University of Business in Prague"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Tourism and Services",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://jots.cz/index.php/JoTS/article/download/651/174",
+        "any_repository_has_fulltext": true
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism",
+          "display_name": "sustainable tourism",
+          "score": 0.9850000143051147
+        },
+        {
+          "id": "https://openalex.org/keywords/green-digital-transformation",
+          "display_name": "green digital transformation",
+          "score": 0.9509999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/visegrad-countries",
+          "display_name": "Visegrad countries",
+          "score": 0.875
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism-indicators",
+          "display_name": "sustainable tourism indicators",
+          "score": 0.6480000019073486
+        },
+        {
+          "id": "https://openalex.org/keywords/multi-criteria-decision-making",
+          "display_name": "multi-criteria decision making",
+          "score": 0.7179999947547913
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-policy",
+          "display_name": "tourism policy",
+          "score": 0.6119999885559082
+        },
+        {
+          "id": "https://openalex.org/keywords/environmental-impact-mitigation",
+          "display_name": "environmental impact mitigation",
+          "score": 0.6370000243186951
+        },
+        {
+          "id": "https://openalex.org/keywords/covid-19",
+          "display_name": "COVID-19 pandemic",
+          "score": 0.9539999961853027
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.986299991607666,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13136",
+          "display_name": "Community-based Tourism Development and Sustainability",
+          "score": 0.004000000189989805,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13562",
+          "display_name": "Cruise Tourism Development and Management",
+          "score": 0.0013000000035390258,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3313",
+            "display_name": "Transportation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.4694616
+    },
+    {
+      "id": "https://openalex.org/W7164936891",
+      "doi": "https://doi.org/10.55817/znxc3295",
+      "display_name": "Ranking of EU Countries According to SocioEconomic Tourism Indicators Using the PROMETHEE-GAIA Method",
+      "publication_year": 2025,
+      "publication_date": "2025-12-01",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5107740324",
+            "display_name": "Jovana Davidović",
+            "orcid": "https://orcid.org/0009-0004-8002-2636",
+            "observed_orcids": [
+              "https://orcid.org/0009-0004-8002-2636"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I14245010",
+              "display_name": "University of Kragujevac",
+              "ror": "https://ror.org/04f7vj627",
+              "country_code": "RS",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I14245010"
+              ]
+            }
+          ],
+          "countries": [
+            "RS"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Jovana Davidović",
+          "raw_affiliation_strings": [
+            "Faculty of Hotel Management and Tourism Vrnjacka Banja , University of Kragujevac , Vojvođanska đ 5A , 36210 Vrnjacka Banja , Serbia"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0004-8002-2636",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Hotel Management and Tourism Vrnjacka Banja , University of Kragujevac , Vojvođanska đ 5A , 36210 Vrnjacka Banja , Serbia",
+              "institution_ids": [
+                "https://openalex.org/I14245010"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101576511",
+            "display_name": "Danijela Pantović",
+            "orcid": "https://orcid.org/0000-0001-8605-8614",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8605-8614"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I14245010",
+              "display_name": "University of Kragujevac",
+              "ror": "https://ror.org/04f7vj627",
+              "country_code": "RS",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I14245010"
+              ]
+            }
+          ],
+          "countries": [
+            "RS"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Danijela Pantović",
+          "raw_affiliation_strings": [
+            "Faculty of Hotel Management and Tourism Vrnjacka Banja , University of Kragujevac , Vojvođanska đ 5A , 36210 Vrnjacka Banja , Serbia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-8605-8614",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Hotel Management and Tourism Vrnjacka Banja , University of Kragujevac , Vojvođanska đ 5A , 36210 Vrnjacka Banja , Serbia",
+              "institution_ids": [
+                "https://openalex.org/I14245010"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5054464130",
+            "display_name": "Milica S. Luković",
+            "orcid": "https://orcid.org/0000-0002-7102-0178",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7102-0178"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I14245010",
+              "display_name": "University of Kragujevac",
+              "ror": "https://ror.org/04f7vj627",
+              "country_code": "RS",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I14245010"
+              ]
+            }
+          ],
+          "countries": [
+            "RS"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Milica Luković",
+          "raw_affiliation_strings": [
+            "Faculty of Hotel Management and Tourism Vrnjacka Banja , University of Kragujevac , Vojvođanska đ 5A , 36210 Vrnjacka Banja , Serbia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-7102-0178",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Hotel Management and Tourism Vrnjacka Banja , University of Kragujevac , Vojvođanska đ 5A , 36210 Vrnjacka Banja , Serbia",
+              "institution_ids": [
+                "https://openalex.org/I14245010"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.55817/znxc3295",
+        "doi": "https://doi.org/10.55817/znxc3295",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.55817/znxc3295",
+        "pdf_url": "https://doi.org/10.55817/znxc3295",
+        "source": {
+          "id": "https://openalex.org/S4387279522",
+          "display_name": "Journal of Agronomy Technology and Engineering Management (JATEM)",
+          "issn_l": "2620-1755",
+          "issn": [
+            "2620-1755"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": false,
+          "listed_in": [
+            "doaj",
+            "erih-plus"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of Agronomy, Technology and Engineering Management",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://doi.org/10.55817/znxc3295",
+        "any_repository_has_fulltext": true
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/promethee-gaia",
+          "display_name": "PROMETHEE-GAIA",
+          "score": 0.8560000061988831
+        },
+        {
+          "id": "https://openalex.org/keywords/multi-criteria-decision-making",
+          "display_name": "multi-criteria decision making",
+          "score": 0.8029999732971191
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism",
+          "display_name": "sustainable tourism",
+          "score": 0.8460000157356262
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-employment",
+          "display_name": "tourism employment",
+          "score": 0.9330000281333923
+        },
+        {
+          "id": "https://openalex.org/keywords/social-cohesion",
+          "display_name": "social cohesion",
+          "score": 0.9440000057220459
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-vulnerability",
+          "display_name": "tourism vulnerability",
+          "score": 0.7310000061988831
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-policy",
+          "display_name": "tourism policy",
+          "score": 0.628000020980835
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10050",
+          "display_name": "Multi-Criteria Decision Making",
+          "score": 0.5282999873161316,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1803",
+            "display_name": "Management Science and Operations Research"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/18",
+            "display_name": "Decision Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.40720000863075256,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T14440",
+          "display_name": "Quality of Life Measurement",
+          "score": 0.01810000091791153,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3312",
+            "display_name": "Sociology and Political Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.4626963
+    },
+    {
+      "id": "https://openalex.org/W7166483764",
+      "doi": "https://doi.org/10.5281/zenodo.21003907",
+      "display_name": "INTERNATIONAL TOURISM RECOVERY AND STRUCTURAL TRANSFORMATION: EVIDENCE FROM 2019–2024",
+      "publication_year": 2026,
+      "publication_date": "2026-01-27",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5021354527",
+            "display_name": "Ozoda Pardayeva",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Pardayeva, Ozoda",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5112505538",
+            "display_name": "Olim Pardaev",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Pardayev, Olim",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.5281/zenodo.21003907",
+        "doi": "https://doi.org/10.5281/zenodo.21003907",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5281/zenodo.21003907",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306400562",
+          "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I67311998",
+          "host_organization_name": "European Organization for Nuclear Research",
+          "host_organization_lineage": [
+            "https://openalex.org/I67311998"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "JournalArticle"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://doi.org/10.5281/zenodo.21003907",
+        "any_repository_has_fulltext": true
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/post-pandemic-tourism",
+          "display_name": "post-pandemic tourism",
+          "score": 0.8629999756813049
+        },
+        {
+          "id": "https://openalex.org/keywords/international-tourist-arrivals",
+          "display_name": "international tourist arrivals",
+          "score": 0.7879999876022339
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-revenue",
+          "display_name": "tourism revenue",
+          "score": 0.9950000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-employment",
+          "display_name": "tourism employment",
+          "score": 0.9929999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/air-connectivity",
+          "display_name": "air connectivity",
+          "score": 0.9729999899864197
+        },
+        {
+          "id": "https://openalex.org/keywords/visa-regimes",
+          "display_name": "visa regimes",
+          "score": 0.9919999837875366
+        },
+        {
+          "id": "https://openalex.org/keywords/digital-readiness",
+          "display_name": "digital readiness",
+          "score": 0.9470000267028809
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism",
+          "display_name": "sustainable tourism",
+          "score": 0.7149999737739563
+        },
+        {
+          "id": "https://openalex.org/keywords/green-infrastructure",
+          "display_name": "green infrastructure",
+          "score": 0.8790000081062317
+        },
+        {
+          "id": "https://openalex.org/keywords/online-platforms",
+          "display_name": "digital platforms",
+          "score": 0.8679999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-competitiveness",
+          "display_name": "tourism competitiveness",
+          "score": 0.9259999990463257
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-policy",
+          "display_name": "tourism policy",
+          "score": 0.8550000190734863
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-resilience",
+          "display_name": "tourism resilience",
+          "score": 0.47999998927116394
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.9994999766349792,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11474",
+          "display_name": "Sport and Mega-Event Impacts",
+          "score": 9.999999747378752E-05,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3312",
+            "display_name": "Sociology and Political Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12584",
+          "display_name": "Hospitality and Tourism Education",
+          "score": 9.999999747378752E-05,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.4202634
+    },
+    {
+      "id": "https://openalex.org/W4404210974",
+      "doi": "https://doi.org/10.1016/j.techfore.2024.123855",
+      "display_name": "A framework for designing user-centered data visualizations in smart city technologies",
+      "publication_year": 2024,
+      "publication_date": "2024-11-10",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 11,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5041502410",
+            "display_name": "Teresa Cepero",
+            "orcid": "https://orcid.org/0000-0002-0255-4256",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0255-4256"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I147280213",
+              "display_name": "Universidad Veracruzana",
+              "ror": "https://ror.org/03efxn362",
+              "country_code": "MX",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I147280213"
+              ]
+            }
+          ],
+          "countries": [
+            "MX"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Teresa Cepero",
+          "raw_affiliation_strings": [
+            "Facultad de Estadística e Informática, Universidad Veracruzana, Xalapa, Mexico"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-0255-4256",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Facultad de Estadística e Informática, Universidad Veracruzana, Xalapa, Mexico",
+              "institution_ids": [
+                "https://openalex.org/I147280213"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5023753461",
+            "display_name": "Luis G. Montané-Jiménez",
+            "orcid": "https://orcid.org/0000-0003-2732-5430",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2732-5430"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I147280213",
+              "display_name": "Universidad Veracruzana",
+              "ror": "https://ror.org/03efxn362",
+              "country_code": "MX",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I147280213"
+              ]
+            }
+          ],
+          "countries": [
+            "MX"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Luis G. Montané-Jiménez",
+          "raw_affiliation_strings": [
+            "Facultad de Estadística e Informática, Universidad Veracruzana, Xalapa, Mexico"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2732-5430",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Facultad de Estadística e Informática, Universidad Veracruzana, Xalapa, Mexico",
+              "institution_ids": [
+                "https://openalex.org/I147280213"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5035001080",
+            "display_name": "Gina Paola Maestre-Gongora",
+            "orcid": "https://orcid.org/0000-0002-2880-9245",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2880-9245"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35961687",
+              "display_name": "Universidad de Antioquia",
+              "ror": "https://ror.org/03bp5hc83",
+              "country_code": "CO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I35961687"
+              ]
+            }
+          ],
+          "countries": [
+            "CO"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Gina Paola Maestre-Góngora",
+          "raw_affiliation_strings": [
+            "Universidad de Antioquia, Medellín, Colombia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2880-9245",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universidad de Antioquia, Medellín, Colombia",
+              "institution_ids": [
+                "https://openalex.org/I35961687"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1016/j.techfore.2024.123855",
+        "doi": "https://doi.org/10.1016/j.techfore.2024.123855",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.techfore.2024.123855",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S39307421",
+          "display_name": "Technological Forecasting and Social Change",
+          "issn_l": "0040-1625",
+          "issn": [
+            "0040-1625",
+            "1873-5509"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "erih-plus",
+            "fnege-2",
+            "jufo-3",
+            "ki-jl-2",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Technological Forecasting and Social Change",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/user-centered-design",
+          "display_name": "user-centered design",
+          "score": 0.7749999761581421
+        },
+        {
+          "id": "https://openalex.org/keywords/data-visualization",
+          "display_name": "data visualization",
+          "score": 0.8769999742507935
+        },
+        {
+          "id": "https://openalex.org/keywords/smart-cities",
+          "display_name": "smart cities",
+          "score": 0.8939999938011169
+        },
+        {
+          "id": "https://openalex.org/keywords/dashboard-design",
+          "display_name": "dashboard design",
+          "score": 0.7039999961853027
+        },
+        {
+          "id": "https://openalex.org/keywords/urban-resource-management",
+          "display_name": "urban resource management",
+          "score": 0.8399999737739563
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10799",
+          "display_name": "Data Visualization and Analytics",
+          "score": 0.9980000257492065,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1704",
+            "display_name": "Computer Graphics and Computer-Aided Design"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11479",
+          "display_name": "Smart Cities and Technologies",
+          "score": 0.0010999999940395355,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3322",
+            "display_name": "Urban Studies"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10470",
+          "display_name": "Usability and User Interface Design",
+          "score": 0.00019999999494757503,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1709",
+            "display_name": "Human-Computer Interaction"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.4139651
+    },
+    {
+      "id": "https://openalex.org/W4200293640",
+      "doi": "https://doi.org/10.5194/ica-proc-4-90-2021",
+      "display_name": "A social media-based framework for tourist behaviour analysis and characterization in urban environments",
+      "publication_year": 2021,
+      "publication_date": "2021-12-03",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5070489966",
+            "display_name": "Francisco Porras-Bernardez",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I145847075",
+              "display_name": "TU Wien",
+              "ror": "https://ror.org/04d836q62",
+              "country_code": "AT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I145847075"
+              ]
+            }
+          ],
+          "countries": [
+            "AT"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Francisco Porras-Bernardez",
+          "raw_affiliation_strings": [
+            "Research Group Cartography, TU Wien, Vienna, Austria"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Research Group Cartography, TU Wien, Vienna, Austria",
+              "institution_ids": [
+                "https://openalex.org/I145847075"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5013025902",
+            "display_name": "Georg Gärtner",
+            "orcid": "https://orcid.org/0000-0003-2002-5339",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2002-5339"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I145847075",
+              "display_name": "TU Wien",
+              "ror": "https://ror.org/04d836q62",
+              "country_code": "AT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I145847075"
+              ]
+            }
+          ],
+          "countries": [
+            "AT"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Georg Gartner",
+          "raw_affiliation_strings": [
+            "Research Group Cartography, TU Wien, Vienna, Austria"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2002-5339",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Research Group Cartography, TU Wien, Vienna, Austria",
+              "institution_ids": [
+                "https://openalex.org/I145847075"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.5194/ica-proc-4-90-2021",
+        "doi": "https://doi.org/10.5194/ica-proc-4-90-2021",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5194/ica-proc-4-90-2021",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210217746",
+          "display_name": "Proceedings of the ICA",
+          "issn_l": "2570-2092",
+          "issn": [
+            "2570-2092"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "norway-1"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the ICA",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://doi.org/10.5194/ica-proc-4-90-2021",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/tourist-behavior",
+          "display_name": "tourist behavior",
+          "score": 0.8640000224113464
+        },
+        {
+          "id": "https://openalex.org/keywords/tourist-segmentation",
+          "display_name": "tourist segmentation",
+          "score": 0.8709999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/social-media",
+          "display_name": "social media",
+          "score": 0.800000011920929
+        },
+        {
+          "id": "https://openalex.org/keywords/flickr",
+          "display_name": "Flickr",
+          "score": 0.8769999742507935
+        },
+        {
+          "id": "https://openalex.org/keywords/kernel-density-estimation",
+          "display_name": "kernel density estimation",
+          "score": 0.7919999957084656
+        },
+        {
+          "id": "https://openalex.org/keywords/hdbscan",
+          "display_name": "HDBSCAN",
+          "score": 0.7789999842643738
+        },
+        {
+          "id": "https://openalex.org/keywords/spatial-clustering",
+          "display_name": "spatial clustering",
+          "score": 0.9200000166893005
+        },
+        {
+          "id": "https://openalex.org/keywords/natural-language-processing",
+          "display_name": "natural language processing",
+          "score": 0.7910000085830688
+        },
+        {
+          "id": "https://openalex.org/keywords/points-of-interest",
+          "display_name": "points of interest",
+          "score": 0.8109999895095825
+        },
+        {
+          "id": "https://openalex.org/keywords/urban-tourism",
+          "display_name": "urban tourism",
+          "score": 0.8519999980926514
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-management",
+          "display_name": "tourism management",
+          "score": 0.7329999804496765
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T11980",
+          "display_name": "Human Mobility and Location-Based Analysis",
+          "score": 0.9804999828338623,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3313",
+            "display_name": "Transportation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.008799999952316284,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11106",
+          "display_name": "Data Management and Algorithms",
+          "score": 0.002400000113993883,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.3917245
+    },
+    {
+      "id": "https://openalex.org/W7224993485",
+      "doi": "https://doi.org/10.24874/pes08.03b.013",
+      "display_name": "ENTROPY-BASED ENVIRONMENTAL PERFORMANCE ASSESSMENT OF EU TOURISM SYSTEMS: A DECISION SUPPORT PERSPECTIVE",
+      "publication_year": 2026,
+      "publication_date": "2026-10-18",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5039415371",
+            "display_name": "Nikola Pantovič",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Nikola Pantovic",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5160244962",
+            "display_name": "Danko Milenic",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Danko Milenic",
+          "raw_affiliation_strings": [
+            "CrossRoad Adria , Belgrade , Serbia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CrossRoad Adria , Belgrade , Serbia",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5101576511",
+            "display_name": "Danijela Pantović",
+            "orcid": "https://orcid.org/0000-0001-8605-8614",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8605-8614"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Danijela Pantovic",
+          "raw_affiliation_strings": [
+            "CrossRoad Adria , Belgrade , Serbia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CrossRoad Adria , Belgrade , Serbia",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.24874/pes08.03b.013",
+        "doi": "https://doi.org/10.24874/pes08.03b.013",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.24874/pes08.03b.013",
+        "pdf_url": "https://doi.org/10.24874/pes08.03b.013",
+        "source": {
+          "id": "https://openalex.org/S4210223293",
+          "display_name": "Proceedings on Engineering Sciences",
+          "issn_l": "2620-2832",
+          "issn": [
+            "2620-2832",
+            "2683-4111"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "ddh",
+            "doaj",
+            "poland-20",
+            "russia-white-list-4"
+          ],
+          "host_organization": "https://openalex.org/P4310321452",
+          "host_organization_name": "University of Kragujevac",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321452"
+          ],
+          "host_organization_lineage_names": [
+            "University of Kragujevac"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc",
+        "license_id": "https://openalex.org/licenses/cc-by-nc",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings on Engineering Sciences",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://doi.org/10.24874/pes08.03b.013",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/entropy-method",
+          "display_name": "entropy method",
+          "score": 0.7820000052452087
+        },
+        {
+          "id": "https://openalex.org/keywords/greenhouse-gas-emissions-intensity",
+          "display_name": "greenhouse gas intensity",
+          "score": 0.7710000276565552
+        },
+        {
+          "id": "https://openalex.org/keywords/bathing-water-quality",
+          "display_name": "bathing water quality",
+          "score": 0.8209999799728394
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainability-indicators",
+          "display_name": "sustainability indicators",
+          "score": 0.625
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.8252000212669373,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12013",
+          "display_name": "Sustainable Development and Environmental Policy",
+          "score": 0.06350000202655792,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2308",
+            "display_name": "Management, Monitoring, Policy and Law"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10435",
+          "display_name": "Environmental Impact and Sustainability",
+          "score": 0.019200000911951065,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2305",
+            "display_name": "Environmental Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.3864049
+    },
+    {
+      "id": "https://openalex.org/W7110428052",
+      "doi": "https://doi.org/10.5281/zenodo.17846431",
+      "display_name": "White Paper EU Smart Destinations",
+      "publication_year": 2025,
+      "publication_date": "2025-11-01",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5093627561",
+            "display_name": "Dolores Ordóñez-Martínez",
+            "orcid": "https://orcid.org/0009-0001-1158-3956",
+            "observed_orcids": [
+              "https://orcid.org/0009-0001-1158-3956"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Ordóñez-Martínez, Dolores",
+          "raw_affiliation_strings": [
+            "AnySolution"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0001-1158-3956",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AnySolution",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": null,
+            "display_name": "Butler, Tayrne Alexandra",
+            "orcid": "https://orcid.org/0009-0000-3148-4675",
+            "observed_orcids": [
+              "https://orcid.org/0009-0000-3148-4675"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Butler, Tayrne Alexandra",
+          "raw_affiliation_strings": [
+            "AnySolution SL"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0000-3148-4675",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AnySolution SL",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.5281/zenodo.17846431",
+        "doi": "https://doi.org/10.5281/zenodo.17846431",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.5281/zenodo.17846431",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306400562",
+          "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I67311998",
+          "host_organization_name": "European Organization for Nuclear Research",
+          "host_organization_lineage": [
+            "https://openalex.org/I67311998"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "article-journal"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "green",
+        "oa_url": "https://doi.org/10.5281/zenodo.17846431",
+        "any_repository_has_fulltext": true
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/smart-tourism-destinations",
+          "display_name": "smart tourism destinations",
+          "score": 0.8560000061988831
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-transformation",
+          "display_name": "tourism transformation",
+          "score": 0.6019999980926514
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism",
+          "display_name": "sustainable tourism",
+          "score": 0.9369999766349792
+        },
+        {
+          "id": "https://openalex.org/keywords/climate-resilience",
+          "display_name": "climate resilience",
+          "score": 0.7089999914169312
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-indicators",
+          "display_name": "tourism indicators",
+          "score": 0.5910000205039978
+        },
+        {
+          "id": "https://openalex.org/keywords/destination-benchmarking",
+          "display_name": "destination benchmarking",
+          "score": 0.7850000262260437
+        },
+        {
+          "id": "https://openalex.org/keywords/destination-infrastructure",
+          "display_name": "destination infrastructure",
+          "score": 0.4909999966621399
+        },
+        {
+          "id": "https://openalex.org/keywords/visitor-satisfaction",
+          "display_name": "visitor satisfaction",
+          "score": 0.6460000276565552
+        },
+        {
+          "id": "https://openalex.org/keywords/european-union-tourism-policy",
+          "display_name": "European Union tourism policy",
+          "score": 0.4970000088214874
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.9940999746322632,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13136",
+          "display_name": "Community-based Tourism Development and Sustainability",
+          "score": 0.00139999995008111,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12670",
+          "display_name": "Urbanism, Landscape, and Tourism Studies",
+          "score": 0.00039999998989515007,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3316",
+            "display_name": "Cultural Studies"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.3818688
+    },
+    {
+      "id": "https://openalex.org/W7225632429",
+      "doi": "https://doi.org/10.1002/sd.71875",
+      "display_name": "Assessing the Synergies Between Sustainable Tourism and Sustainable Development Goals in Europe",
+      "publication_year": 2026,
+      "publication_date": "2026-11-09",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5048018013",
+            "display_name": "María Encarnación Andrés Martínez",
+            "orcid": "https://orcid.org/0000-0002-6422-5677",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6422-5677"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79189158",
+              "display_name": "University of Castilla-La Mancha",
+              "ror": "https://ror.org/05r78ng12",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79189158"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "María‐Encarnación Andrés Martínez",
+          "raw_affiliation_strings": [
+            "Faculty of Economics and Business Administration University of Castilla‐La Mancha  Albacete Spain"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6422-5677",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Economics and Business Administration University of Castilla‐La Mancha  Albacete Spain",
+              "institution_ids": [
+                "https://openalex.org/I79189158"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5002332084",
+            "display_name": "José Luis Alfaro Navarro",
+            "orcid": "https://orcid.org/0000-0002-6226-5931",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6226-5931"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79189158",
+              "display_name": "University of Castilla-La Mancha",
+              "ror": "https://ror.org/05r78ng12",
+              "country_code": "ES",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79189158"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "José‐Luis Alfaro Navarro",
+          "raw_affiliation_strings": [
+            "Faculty of Economics and Business Administration University of Castilla‐La Mancha  Albacete Spain"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6226-5931",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Faculty of Economics and Business Administration University of Castilla‐La Mancha  Albacete Spain",
+              "institution_ids": [
+                "https://openalex.org/I79189158"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.1002/sd.71875",
+        "doi": "https://doi.org/10.1002/sd.71875",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1002/sd.71875",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S165666656",
+          "display_name": "Sustainable Development",
+          "issn_l": "0968-0802",
+          "issn": [
+            "0968-0802",
+            "1099-1719"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "listed_in": [
+            "abdc-c",
+            "anvur-scientific",
+            "cwts-core",
+            "fnege-4",
+            "jufo-2",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Sustainable Development",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.7973999977111816,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12013",
+          "display_name": "Sustainable Development and Environmental Policy",
+          "score": 0.15479999780654907,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2308",
+            "display_name": "Management, Monitoring, Policy and Law"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13136",
+          "display_name": "Community-based Tourism Development and Sustainability",
+          "score": 0.007699999958276749,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.3453788
+    },
+    {
+      "id": "https://openalex.org/W4401590364",
+      "doi": "https://doi.org/10.33274/2079-4762-2024-55-1-47-57",
+      "display_name": "THEORETICAL AND METHODOLOGICAL PRINCIPLES OF RESEARCH MONITORING OF THE EUROPEAN TOURISM ECOSYSTEM GREEN AND DIGITAL TRANSITION",
+      "publication_year": 2024,
+      "publication_date": "2024-06-30",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 2,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5090633864",
+            "display_name": "Ganna O. Gorina",
+            "orcid": "https://orcid.org/0000-0003-0900-0640",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0900-0640"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210137366",
+              "display_name": "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky",
+              "ror": "https://ror.org/04hhhj520",
+              "country_code": "UA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210137366"
+              ]
+            }
+          ],
+          "countries": [
+            "UA"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "G. O. Gorina",
+          "raw_affiliation_strings": [
+            "Mykhailo Tuhan-Baranovskyi Donetsk National University of Economics and Trade"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-0900-0640",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mykhailo Tuhan-Baranovskyi Donetsk National University of Economics and Trade",
+              "institution_ids": [
+                "https://openalex.org/I4210137366"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5013100651",
+            "display_name": "T. V. Kozhukhova",
+            "orcid": "https://orcid.org/0000-0001-6758-9890",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6758-9890"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210137366",
+              "display_name": "Donetsk National University of Economics and Trade named after Mykhailo Tugan-Baranovsky",
+              "ror": "https://ror.org/04hhhj520",
+              "country_code": "UA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210137366"
+              ]
+            }
+          ],
+          "countries": [
+            "UA"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "T. V. Kozhukhova",
+          "raw_affiliation_strings": [
+            "Mykhailo Tuhan-Baranovskyi Donetsk National University of Economics and Trade"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-6758-9890",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mykhailo Tuhan-Baranovskyi Donetsk National University of Economics and Trade",
+              "institution_ids": [
+                "https://openalex.org/I4210137366"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.33274/2079-4762-2024-55-1-47-57",
+        "doi": "https://doi.org/10.33274/2079-4762-2024-55-1-47-57",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.33274/2079-4762-2024-55-1-47-57",
+        "pdf_url": "https://torgivlyan.donnuet.edu.ua/index.php/torgivlya/article/download/138/140",
+        "source": {
+          "id": "https://openalex.org/S4210176908",
+          "display_name": "TRADE AND MARKET OF UKRAINE",
+          "issn_l": "2079-4762",
+          "issn": [
+            "2079-4762",
+            "2309-2378"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "TRADE AND MARKET OF UKRAINE",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://torgivlyan.donnuet.edu.ua/index.php/torgivlya/article/download/138/140",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/green-transition",
+          "display_name": "green transition",
+          "score": 0.9639999866485596
+        },
+        {
+          "id": "https://openalex.org/keywords/digital-transition",
+          "display_name": "digital transition",
+          "score": 0.9959999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-monitoring",
+          "display_name": "tourism monitoring",
+          "score": 0.777999997138977
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-indicators",
+          "display_name": "tourism indicators",
+          "score": 0.6169999837875366
+        },
+        {
+          "id": "https://openalex.org/keywords/eu-cohesion-policy",
+          "display_name": "EU cohesion policy",
+          "score": 0.6830000281333923
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-financing",
+          "display_name": "tourism financing",
+          "score": 0.628000020980835
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism",
+          "display_name": "sustainable tourism",
+          "score": 0.6449999809265137
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.9301999807357788,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12958",
+          "display_name": "Digital Economy and Transformation",
+          "score": 0.01810000091791153,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1408",
+            "display_name": "Strategy and Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12725",
+          "display_name": "Railways and European Transport Policy",
+          "score": 0.006800000090152025,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3313",
+            "display_name": "Transportation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.2641855
+    },
+    {
+      "id": "https://openalex.org/W4404164759",
+      "doi": "https://doi.org/10.70732/tijt.v32i1.19",
+      "display_name": "Evaluating Sustainable Tourism: A Composite Index for European Destinations",
+      "publication_year": 2024,
+      "publication_date": "2024-03-18",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 8,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5045256846",
+            "display_name": "Samuele Cesarini",
+            "orcid": "https://orcid.org/0000-0001-7062-1580",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7062-1580"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I124326101",
+              "display_name": "University of Teramo",
+              "ror": "https://ror.org/01yetye73",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124326101"
+              ]
+            }
+          ],
+          "countries": [
+            "IT"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Samuele Cesarini",
+          "raw_affiliation_strings": [
+            "Department of Business Communication, University of Teramo, Campus Aurelio Saliceti, Via Renato Balzarini, 1 - Teramo, Italy, scesarini@unite.it"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-7062-1580",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Business Communication, University of Teramo, Campus Aurelio Saliceti, Via Renato Balzarini, 1 - Teramo, Italy, scesarini@unite.it",
+              "institution_ids": [
+                "https://openalex.org/I124326101"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5098932445",
+            "display_name": "Ivan Terraglia",
+            "orcid": "https://orcid.org/0009-0005-7318-7173",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-7318-7173"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I124326101",
+              "display_name": "University of Teramo",
+              "ror": "https://ror.org/01yetye73",
+              "country_code": "IT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124326101"
+              ]
+            }
+          ],
+          "countries": [
+            "IT"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Ivan Terraglia",
+          "raw_affiliation_strings": [
+            "Department of Business Communication, University of Teramo, Campus Aurelio Saliceti, Via Renato Balzarini, 1- Teramo, Italy, iterraglia@unite.it"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0005-7318-7173",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Business Communication, University of Teramo, Campus Aurelio Saliceti, Via Renato Balzarini, 1- Teramo, Italy, iterraglia@unite.it",
+              "institution_ids": [
+                "https://openalex.org/I124326101"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.70732/tijt.v32i1.19",
+        "doi": "https://doi.org/10.70732/tijt.v32i1.19",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.70732/tijt.v32i1.19",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4404670106",
+          "display_name": "Turistica.",
+          "issn_l": "1974-2207",
+          "issn": [
+            "1974-2207",
+            "3034-9842"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [
+            "anvur-scientific",
+            "erih-plus"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Turistica - Italian Journal of Tourism",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://doi.org/10.70732/tijt.v32i1.19",
+        "any_repository_has_fulltext": true
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism",
+          "display_name": "sustainable tourism",
+          "score": 0.9760000109672546
+        },
+        {
+          "id": "https://openalex.org/keywords/composite-index",
+          "display_name": "composite index",
+          "score": 0.8199999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/destination-competitiveness",
+          "display_name": "destination competitiveness",
+          "score": 0.7990000247955322
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism-indicators",
+          "display_name": "sustainable tourism indicators",
+          "score": 0.6629999876022339
+        },
+        {
+          "id": "https://openalex.org/keywords/destination-ranking",
+          "display_name": "destination ranking",
+          "score": 0.6499999761581421
+        },
+        {
+          "id": "https://openalex.org/keywords/environmental-impact",
+          "display_name": "environmental impact",
+          "score": 0.6880000233650208
+        },
+        {
+          "id": "https://openalex.org/keywords/digitalization",
+          "display_name": "digitalization",
+          "score": 0.9449999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/socioeconomic-vulnerability",
+          "display_name": "socioeconomic vulnerability",
+          "score": 0.9980000257492065
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.9911999702453613,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13136",
+          "display_name": "Community-based Tourism Development and Sustainability",
+          "score": 0.0019000000320374966,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T14440",
+          "display_name": "Quality of Life Measurement",
+          "score": 0.0008999999845400453,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3312",
+            "display_name": "Sociology and Political Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.2315474
+    },
+    {
+      "id": "https://openalex.org/W7117448287",
+      "doi": "https://doi.org/10.47709/brilliance.v5i2.7420",
+      "display_name": "Dashboard-Based Tourism Data Visualization In Jambi Province Using The Seven Stages Of Visualizing Data",
+      "publication_year": 2025,
+      "publication_date": "2025-12-22",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5121468471",
+            "display_name": "Muhammad Nabil",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I147791725",
+              "display_name": "Universitas Jambi",
+              "ror": "https://ror.org/00g1w3j30",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I147791725"
+              ]
+            }
+          ],
+          "countries": [
+            "ID"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Muhammad Nabil",
+          "raw_affiliation_strings": [
+            "Universitas Jambi"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universitas Jambi",
+              "institution_ids": [
+                "https://openalex.org/I147791725"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5091531940",
+            "display_name": "Pradita Eko Prasetyo Utomo",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I147791725",
+              "display_name": "Universitas Jambi",
+              "ror": "https://ror.org/00g1w3j30",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I147791725"
+              ]
+            }
+          ],
+          "countries": [
+            "ID"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Pradita Eko Prasetyo Utomo",
+          "raw_affiliation_strings": [
+            "Universitas Jambi"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universitas Jambi",
+              "institution_ids": [
+                "https://openalex.org/I147791725"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5055823656",
+            "display_name": "Rizqa Raaiqa Bintana",
+            "orcid": "https://orcid.org/0009-0007-1026-5052",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-1026-5052"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I147791725",
+              "display_name": "Universitas Jambi",
+              "ror": "https://ror.org/00g1w3j30",
+              "country_code": "ID",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I147791725"
+              ]
+            }
+          ],
+          "countries": [
+            "ID"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Rizqa Raaiqa Bintana",
+          "raw_affiliation_strings": [
+            "Universitas Jambi"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universitas Jambi",
+              "institution_ids": [
+                "https://openalex.org/I147791725"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.47709/brilliance.v5i2.7420",
+        "doi": "https://doi.org/10.47709/brilliance.v5i2.7420",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.47709/brilliance.v5i2.7420",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210179222",
+          "display_name": "Brilliance Research of Artificial Intelligence",
+          "issn_l": "2807-9035",
+          "issn": [
+            "2807-9035"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by-nc",
+        "license_id": "https://openalex.org/licenses/cc-by-nc",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Brilliance: Research of Artificial Intelligence",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://doi.org/10.47709/brilliance.v5i2.7420",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/dashboard-development",
+          "display_name": "dashboard development",
+          "score": 0.5929999947547913
+        },
+        {
+          "id": "https://openalex.org/keywords/tableau",
+          "display_name": "Tableau",
+          "score": 0.8059999942779541
+        },
+        {
+          "id": "https://openalex.org/keywords/jambi",
+          "display_name": "Jambi",
+          "score": 0.7540000081062317
+        },
+        {
+          "id": "https://openalex.org/keywords/tourist-arrivals",
+          "display_name": "tourist arrivals",
+          "score": 0.8159999847412109
+        },
+        {
+          "id": "https://openalex.org/keywords/tourist-attractions",
+          "display_name": "tourist attractions",
+          "score": 0.7599999904632568
+        },
+        {
+          "id": "https://openalex.org/keywords/hotel-accommodation",
+          "display_name": "hotel accommodation",
+          "score": 0.9959999918937683
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-enterprises",
+          "display_name": "tourism enterprises",
+          "score": 0.8930000066757202
+        },
+        {
+          "id": "https://openalex.org/keywords/creative-economy",
+          "display_name": "creative economy",
+          "score": 0.9649999737739563
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-policy",
+          "display_name": "tourism policy",
+          "score": 0.5479999780654907
+        },
+        {
+          "id": "https://openalex.org/keywords/open-data",
+          "display_name": "open data",
+          "score": 0.5690000057220459
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10799",
+          "display_name": "Data Visualization and Analytics",
+          "score": 0.9829000234603882,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1704",
+            "display_name": "Computer Graphics and Computer-Aided Design"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11891",
+          "display_name": "Big Data and Business Intelligence",
+          "score": 0.004000000189989805,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1404",
+            "display_name": "Management Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13373",
+          "display_name": "Data Mining and Machine Learning Applications",
+          "score": 0.0032999999821186066,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.1904432
+    },
+    {
+      "id": "https://openalex.org/W7162311219",
+      "doi": "https://doi.org/10.55041/ijcope.v2i5.739",
+      "display_name": "RoamMate: AI-Integrated Tourist Planner & Local Guide Platform",
+      "publication_year": 2026,
+      "publication_date": "2026-05-25",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5136939695",
+            "display_name": "Bapatla Ajay Babu Bapatla Ajay Babu",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405253460",
+              "display_name": "Dhanalakshmi Srinivasan University",
+              "ror": "https://ror.org/00pe60k11",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405253460"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Bapatla Ajay Babu Bapatla Ajay Babu",
+          "raw_affiliation_strings": [
+            "Department of CSE (Artificial Intelligence & Data Science) Dhanalakshmi Srinivasan University Trichy, Tamil Nadu, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of CSE (Artificial Intelligence & Data Science) Dhanalakshmi Srinivasan University Trichy, Tamil Nadu, India",
+              "institution_ids": [
+                "https://openalex.org/I4405253460"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5136991432",
+            "display_name": "Bandikattu Chandramouli Achari Bandikattu Chandramouli Achari",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405253460",
+              "display_name": "Dhanalakshmi Srinivasan University",
+              "ror": "https://ror.org/00pe60k11",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405253460"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Bandikattu Chandramouli Achari Bandikattu Chandramouli Achari",
+          "raw_affiliation_strings": [
+            "Department of CSE (Artificial Intelligence & Data Science) Dhanalakshmi Srinivasan University Trichy, Tamil Nadu, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of CSE (Artificial Intelligence & Data Science) Dhanalakshmi Srinivasan University Trichy, Tamil Nadu, India",
+              "institution_ids": [
+                "https://openalex.org/I4405253460"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5136901567",
+            "display_name": "Basireddy Hemanth Basireddy Hemanth",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405253460",
+              "display_name": "Dhanalakshmi Srinivasan University",
+              "ror": "https://ror.org/00pe60k11",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405253460"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Basireddy Hemanth Basireddy Hemanth",
+          "raw_affiliation_strings": [
+            "Department of CSE (Artificial Intelligence & Data Science) Dhanalakshmi Srinivasan University Trichy, Tamil Nadu, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of CSE (Artificial Intelligence & Data Science) Dhanalakshmi Srinivasan University Trichy, Tamil Nadu, India",
+              "institution_ids": [
+                "https://openalex.org/I4405253460"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5136928746",
+            "display_name": "VijayaLakshmi VijayaLakshmi",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405253460",
+              "display_name": "Dhanalakshmi Srinivasan University",
+              "ror": "https://ror.org/00pe60k11",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405253460"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "VijayaLakshmi VijayaLakshmi",
+          "raw_affiliation_strings": [
+            "Department of CSE (Artificial Intelligence & Data Science) Dhanalakshmi Srinivasan University Trichy, Tamil Nadu, India"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of CSE (Artificial Intelligence & Data Science) Dhanalakshmi Srinivasan University Trichy, Tamil Nadu, India",
+              "institution_ids": [
+                "https://openalex.org/I4405253460"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.55041/ijcope.v2i5.739",
+        "doi": "https://doi.org/10.55041/ijcope.v2i5.739",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.55041/ijcope.v2i5.739",
+        "pdf_url": "https://ijcope.org/wp-content/uploads/2026/05/RoamMate-AI-Integrated-Tourist-Planner-.pdf",
+        "source": {
+          "id": "https://openalex.org/S7407055479",
+          "display_name": "International Journal of Creative and Open Research in Engineering and Management",
+          "issn_l": "3108-1754",
+          "issn": [
+            "3108-1754"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by-nc",
+        "license_id": "https://openalex.org/licenses/cc-by-nc",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Journal of Creative and Open Research in Engineering and Management",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "hybrid",
+        "oa_url": "https://ijcope.org/wp-content/uploads/2026/05/RoamMate-AI-Integrated-Tourist-Planner-.pdf",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/tourism-planning",
+          "display_name": "tourism planning",
+          "score": 0.5590000152587891
+        },
+        {
+          "id": "https://openalex.org/keywords/itinerary-generation",
+          "display_name": "itinerary generation",
+          "score": 0.7770000100135803
+        },
+        {
+          "id": "https://openalex.org/keywords/recommender-systems",
+          "display_name": "recommender systems",
+          "score": 0.5429999828338623
+        },
+        {
+          "id": "https://openalex.org/keywords/constraint-satisfaction",
+          "display_name": "constraint satisfaction",
+          "score": 0.5849999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/smart-tourism",
+          "display_name": "smart tourism",
+          "score": 0.8050000071525574
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10203",
+          "display_name": "Recommender Systems and Techniques",
+          "score": 0.9785000085830688,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12799",
+          "display_name": "Mobile and Web Applications",
+          "score": 0.005900000222027302,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1710",
+            "display_name": "Information Systems"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.005100000184029341,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.1314123
+    },
+    {
+      "id": "https://openalex.org/W7167084201",
+      "doi": "https://doi.org/10.35774/econa2026.01.379",
+      "display_name": "Digital tools for development of the tourism sphere in the lines of European integration",
+      "publication_year": 2026,
+      "publication_date": "2026-03-25",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5112916671",
+            "display_name": "Андрій Грібіник",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405252692",
+              "display_name": "State Biotechnological University",
+              "ror": "https://ror.org/02fcqqz87",
+              "country_code": "UA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405252692"
+              ]
+            }
+          ],
+          "countries": [
+            "UA"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Andrii Hribinyk",
+          "raw_affiliation_strings": [
+            "State Biotechnological University"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-0266-3006",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "State Biotechnological University",
+              "institution_ids": [
+                "https://openalex.org/I4405252692"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.35774/econa2026.01.379",
+        "doi": "https://doi.org/10.35774/econa2026.01.379",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.35774/econa2026.01.379",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210231090",
+          "display_name": "Economic Analysis",
+          "issn_l": "1993-0259",
+          "issn": [
+            "1993-0259",
+            "2219-4649"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4404661706",
+          "host_organization_name": "West Ukrainian National University",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404661706"
+          ],
+          "host_organization_lineage_names": [
+            "West Ukrainian National University"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc",
+        "license_id": "https://openalex.org/licenses/cc-by-nc",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Economic analysis",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://doi.org/10.35774/econa2026.01.379",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/digital-transformation-in-tourism",
+          "display_name": "digital transformation of tourism",
+          "score": 0.7559999823570251
+        },
+        {
+          "id": "https://openalex.org/keywords/european-integration",
+          "display_name": "European integration",
+          "score": 0.871999979019165
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-competitiveness",
+          "display_name": "tourism competitiveness",
+          "score": 0.7839999794960022
+        },
+        {
+          "id": "https://openalex.org/keywords/tourist-destination-management",
+          "display_name": "destination management",
+          "score": 0.6380000114440918
+        },
+        {
+          "id": "https://openalex.org/keywords/digital-maturity",
+          "display_name": "digital maturity",
+          "score": 0.5929999947547913
+        },
+        {
+          "id": "https://openalex.org/keywords/online-booking-platforms",
+          "display_name": "online booking platforms",
+          "score": 0.781000018119812
+        },
+        {
+          "id": "https://openalex.org/keywords/digital-maps",
+          "display_name": "digital maps",
+          "score": 0.6330000162124634
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainable-destination-development",
+          "display_name": "sustainable destination development",
+          "score": 0.7089999914169312
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.9355000257492065,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12885",
+          "display_name": "Digital Innovation in Industries",
+          "score": 0.03020000085234642,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1405",
+            "display_name": "Management of Technology and Innovation"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12958",
+          "display_name": "Digital Economy and Transformation",
+          "score": 0.007499999832361937,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1408",
+            "display_name": "Strategy and Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 1.0401654
+    },
+    {
+      "id": "https://openalex.org/W7204851413",
+      "doi": "https://doi.org/10.32782/2708-4949.3(21).2026.1",
+      "display_name": "МЕТОДИЧНИЙ ПІДХІД ДО ОЦІНЮВАННЯ ЕФЕКТИВНОСТІ РЕАЛІЗАЦІЇ СТРАТЕГІЇ РОЗВИТКУ ПОДІЄВОГО ТУРИЗМУ РЕГІОНУ",
+      "publication_year": 2026,
+      "publication_date": "2026-08-31",
+      "type": "article",
+      "language": "uk",
+      "cited_by_count": 1,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5120009536",
+            "display_name": "Оксана Любомирівна Горяча",
+            "orcid": "https://orcid.org/0000-0001-9211-4547",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9211-4547"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210104452",
+              "display_name": "Bogdan Khmelnitsky Melitopol State Pedagogical University",
+              "ror": "https://ror.org/01by48y20",
+              "country_code": "UA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210104452"
+              ]
+            }
+          ],
+          "countries": [
+            "UA"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Оксана Горяча",
+          "raw_affiliation_strings": [
+            "Мелітопольський державний педагогічний університет імені Богдана Хмельницького"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-9211-4547",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Мелітопольський державний педагогічний університет імені Богдана Хмельницького",
+              "institution_ids": [
+                "https://openalex.org/I4210104452"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.32782/2708-4949.3(21).2026.1",
+        "doi": "https://doi.org/10.32782/2708-4949.3(21).2026.1",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.32782/2708-4949.3(21).2026.1",
+        "pdf_url": "https://journals.chdtu.ck.ua/index.php/itsf/article/download/290/274",
+        "source": {
+          "id": "https://openalex.org/S4210195212",
+          "display_name": "Innovations and Technologies in the Service Sphere and Food Industry",
+          "issn_l": "2708-4949",
+          "issn": [
+            "2708-4949",
+            "2709-9776"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310321243",
+          "host_organization_name": "Cherkasy State Technological University",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321243"
+          ],
+          "host_organization_lineage_names": [
+            "Cherkasy State Technological University"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Innovations and Technologies in the Service Sphere and Food Industry",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "bronze",
+        "oa_url": "https://journals.chdtu.ck.ua/index.php/itsf/article/download/290/274",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/event-tourism",
+          "display_name": "event tourism",
+          "score": 0.9890000224113464
+        },
+        {
+          "id": "https://openalex.org/keywords/regional-tourism-strategy",
+          "display_name": "regional tourism strategy",
+          "score": 0.8069999814033508
+        },
+        {
+          "id": "https://openalex.org/keywords/strategy-effectiveness-evaluation",
+          "display_name": "strategy effectiveness evaluation",
+          "score": 0.6449999809265137
+        },
+        {
+          "id": "https://openalex.org/keywords/key-performance-indicators",
+          "display_name": "key performance indicators",
+          "score": 0.75
+        },
+        {
+          "id": "https://openalex.org/keywords/sustainable-tourism",
+          "display_name": "sustainable tourism",
+          "score": 0.7049999833106995
+        },
+        {
+          "id": "https://openalex.org/keywords/digital-transformation",
+          "display_name": "digital transformation",
+          "score": 0.7059999704360962
+        },
+        {
+          "id": "https://openalex.org/keywords/institutional-capacity",
+          "display_name": "institutional capacity",
+          "score": 0.8629999756813049
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-destination-resilience",
+          "display_name": "tourism destination resilience",
+          "score": 0.6919999718666077
+        },
+        {
+          "id": "https://openalex.org/keywords/post-conflict-reconstruction",
+          "display_name": "post-conflict reconstruction",
+          "score": 0.7710000276565552
+        },
+        {
+          "id": "https://openalex.org/keywords/data-spaces",
+          "display_name": "data spaces",
+          "score": 0.5600000023841858
+        },
+        {
+          "id": "https://openalex.org/keywords/tourist-destination-management",
+          "display_name": "destination management",
+          "score": 0.3019999861717224
+        },
+        {
+          "id": "https://openalex.org/keywords/regional-development",
+          "display_name": "regional development",
+          "score": 0.3059999942779541
+        },
+        {
+          "id": "https://openalex.org/keywords/european-integration",
+          "display_name": "European integration",
+          "score": 0.5040000081062317
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-product-diversification",
+          "display_name": "tourism product diversification",
+          "score": 0.32600000500679016
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-product-promotion",
+          "display_name": "tourism product promotion",
+          "score": 0.3869999945163727
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.8198000192642212,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11474",
+          "display_name": "Sport and Mega-Event Impacts",
+          "score": 0.03819999843835831,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3312",
+            "display_name": "Sociology and Political Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13136",
+          "display_name": "Community-based Tourism Development and Sustainability",
+          "score": 0.032600000500679016,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 0.96629936
+    },
+    {
+      "id": "https://openalex.org/W2808966216",
+      "doi": "https://doi.org/10.24135/hi.v2i1.30",
+      "display_name": "Hospitality and tourism as a subject in secondary schools: A worthwhile choice or a ‘dumping ground’?",
+      "publication_year": 2018,
+      "publication_date": "2018-06-18",
+      "type": "article",
+      "language": "en",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5027705011",
+            "display_name": "Helen Andreassen",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I39854758",
+              "display_name": "Auckland University of Technology",
+              "ror": "https://ror.org/01zvqw119",
+              "country_code": "NZ",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I39854758"
+              ]
+            }
+          ],
+          "countries": [
+            "NZ"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Helen Andreassen",
+          "raw_affiliation_strings": [
+            "Auckland University of Technology , New Zealand",
+            "Auckland University of Technology "
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Auckland University of Technology , New Zealand",
+              "institution_ids": [
+                "https://openalex.org/I39854758"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Auckland University of Technology ",
+              "institution_ids": [
+                "https://openalex.org/I39854758"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.24135/hi.v2i1.30",
+        "doi": "https://doi.org/10.24135/hi.v2i1.30",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.24135/hi.v2i1.30",
+        "pdf_url": "https://ojs.aut.ac.nz/hospitality-insights/article/download/30/9",
+        "source": {
+          "id": "https://openalex.org/S4210190599",
+          "display_name": "Hospitality Insights",
+          "issn_l": "2537-9267",
+          "issn": [
+            "2537-9267"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310318609",
+          "host_organization_name": "Tuwhera Open Access Publisher",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310318609"
+          ],
+          "host_organization_lineage_names": [
+            "Tuwhera Open Access Publisher"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Hospitality Insights",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://ojs.aut.ac.nz/hospitality-insights/article/download/30/9",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/hospitality-and-tourism-education",
+          "display_name": "tourism and hospitality education",
+          "score": 0.9509999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/secondary-school-curriculum",
+          "display_name": "secondary school curriculum",
+          "score": 0.9330000281333923
+        },
+        {
+          "id": "https://openalex.org/keywords/career-perceptions",
+          "display_name": "career perceptions",
+          "score": 0.6200000047683716
+        },
+        {
+          "id": "https://openalex.org/keywords/vocational-education",
+          "display_name": "vocational education",
+          "score": 0.4729999899864197
+        },
+        {
+          "id": "https://openalex.org/keywords/ncea",
+          "display_name": "NCEA",
+          "score": 0.5619999766349792
+        },
+        {
+          "id": "https://openalex.org/keywords/university-admission",
+          "display_name": "university admission",
+          "score": 0.7260000109672546
+        },
+        {
+          "id": "https://openalex.org/keywords/unit-standards",
+          "display_name": "unit standards",
+          "score": 0.5920000076293945
+        },
+        {
+          "id": "https://openalex.org/keywords/academic-rigor",
+          "display_name": "academic rigor",
+          "score": 0.7009999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/student-aspirations",
+          "display_name": "student aspirations",
+          "score": 0.3659999966621399
+        },
+        {
+          "id": "https://openalex.org/keywords/teacher-attitudes",
+          "display_name": "teacher attitudes",
+          "score": 0.5370000004768372
+        },
+        {
+          "id": "https://openalex.org/keywords/career-guidance",
+          "display_name": "career guidance",
+          "score": 0.4189999997615814
+        },
+        {
+          "id": "https://openalex.org/keywords/skilled-labor-shortage",
+          "display_name": "skilled labor shortage",
+          "score": 0.3889999985694885
+        },
+        {
+          "id": "https://openalex.org/keywords/student-well-being",
+          "display_name": "student well-being",
+          "score": 0.3100000023841858
+        },
+        {
+          "id": "https://openalex.org/keywords/student-satisfaction",
+          "display_name": "student satisfaction",
+          "score": 0.7279999852180481
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T12584",
+          "display_name": "Hospitality and Tourism Education",
+          "score": 0.9976000189781189,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13532",
+          "display_name": "Education Systems and Policy",
+          "score": 0.002099999925121665,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3304",
+            "display_name": "Education"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13872",
+          "display_name": "Vocational and Entrepreneurial Education",
+          "score": 9.999999747378752E-05,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3304",
+            "display_name": "Education"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 0.63192344
+    }
+  ],
+  "group_by": []
+}

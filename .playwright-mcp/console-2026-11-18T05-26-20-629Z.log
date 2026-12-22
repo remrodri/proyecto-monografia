@@ -1,0 +1,13 @@
+[      52ms] [LOG] %c Console Ninja extension is connected to Vite, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :1
+[   48185ms] [LOG] %c Console Ninja extension is connected to Vite, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :1
+[   51063ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=0e95b55f:20103
+[   52734ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[   52736ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[   52737ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[   52737ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[   52739ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[   54393ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[   55175ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[   71742ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:5173/:1
+[   80914ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[   81411ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69

@@ -1,0 +1,1686 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 24071,
+    "items": [
+      {
+        "abstract": "<jats:p> Institutions or companies must indirectly be ready to face the era of digitalization in presenting company information, especially to see employee performance. Many companies have not used an application that can help in the process of monitoring employees so far. The problem that occurs is that the company has been monitoring the process using a Spreadsheet which consists of inputting employee performance and reporting employee performance results with a predetermined target. In the process it takes a long time and tools to assist in monitoring and measuring employee performance. Dashboard monitoring is designed using the Key Performance Indicator (KPI) method that will help management and then focus on performance aspects that are used as a measure of company performance, which in turn the dashboard application with KPI will facilitate division heads and managers in conducting the analysis process, monitoring and evaluation. From the results of this research, the use of dashboard monitoring can facilitate the user in monitoring and measuring the KPI of each employee.</jats:p>",
+        "DOI": "10.32877/bt.v2i2.107",
+        "type": "journal-article",
+        "is-referenced-by-count": 6,
+        "title": [
+          "Designing Employee Performance Monitoring Dashboard Using Key Performance Indicator (KPI)"
+        ],
+        "author": [
+          {
+            "given": "Yance",
+            "family": "Gusnadi",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Aditiya",
+            "family": "Hermawan",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "bit-Tech"
+        ],
+        "link": [
+          {
+            "URL": "https://jurnal.kdi.or.id/index.php/bt/article/download/107/63",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://jurnal.kdi.or.id/index.php/bt/article/download/107/63",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.32877/bt.v2i2.107",
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              12,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>&lt;p&gt;Peningkatan kinerja suatu perusahaan merupakan faktor yang sangat dipertimbangkan dalam menghadapi persaingan yang semakin ketat dalam industri yang sama. PT Kebayoran Pharma sudah mengerti hal tersebut, tetapi belum memiliki cara untuk mengukur kinerja dari usahanya itu tersebut. Oleh karena itu, peneliti ingin membahas bagaimana meningkatkan kinerja perusahaan dengan merancang &lt;em&gt;Performance&lt;/em&gt; &lt;em&gt;Dashboard&lt;/em&gt; dan &lt;em&gt;Key&lt;/em&gt; &lt;em&gt;Performance&lt;/em&gt; &lt;em&gt;Indicator&lt;/em&gt; (KPI) dari Visi, Misi dan tujuan perusahaan PT Kebayoran Pharma sampai unit kerja Divisi Hospital &amp;amp; Laboratory (Hoslab) sehingga memperoleh KPI untuk setiap karyawan di divisi Hoslab dengan menggunakan metode unit &lt;em&gt;Balanced&lt;/em&gt; &lt;em&gt;Scorecard&lt;/em&gt;. Dalam rangka meningkatkan kinerja karyawan pada perusahaan dan memberikan nilai tambah (&lt;em&gt;value-add&lt;/em&gt;) kepada konsumen, setiap unit bisnis perlu meninjau kembali strategi yang diterapkan dalam mencapai sasaran perusahaan. Tidak hanya dilihat dari ukuran keunggulan operasi saja, tetapi orientasi pelanggan, kontribusi perusahaan dan orientasi kedepan merupakan faktor yang perlu dipertimbangkan dalam rangka mencapai tujuan jangka panjang perusahaan.Hal ini perlu untuk dilakukan dikarenakan berbagai alasan seperti salah satu tahap strategi perusahaan yang telah usang, unit manajemen yang tidak bekerja dengan optimal atau beberapa fenomena lain yang dapat menghambat perkembangan perusahaan.&lt;strong&gt;&lt;/strong&gt;&lt;/p&gt;</jats:p>",
+        "DOI": "10.30813/.v1i2.1256",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Kesiapan Organisasi Terhadap Key Performance Indicator (KPI) Dengan Pera ncangan Performance Dashboard"
+        ],
+        "author": [
+          {
+            "given": "M. Fauzi",
+            "family": "Isputrawan",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "JBASE - Journal of Business and Audit Information Systems"
+        ],
+        "link": [
+          {
+            "URL": "https://journal.ubm.ac.id/index.php/jbase/article/viewFile/1256/1083",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.30813/.v1i2.1256",
+        "published": {
+          "date-parts": [
+            [
+              2018,
+              9,
+              7
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  10,
+                  27
+                ]
+              ],
+              "date-time": "2026-10-27T00:00:00Z",
+              "timestamp": 1793059200000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ],
+        "abstract": "<jats:p>Competition in the automotive manufacturing industry requires companies to monitor production performance quickly, accurately, and in an integrated manner. Common problems include fragmented production data, periodic reporting, and limited visualization of production achievement, productivity, quality, and downtime. This study aims to design a production performance monitoring dashboard based on Key Performance Indicators (KPIs) to support management in monitoring production conditions and determining improvement priorities. The research method consists of information-needs identification, data collection, KPI determination, data processing, dashboard design, and evaluation. The selected KPIs include production achievement, productivity, defect rate, downtime, and Overall Equipment Effectiveness (OEE). Six-month simulated data are used to demonstrate the application of the method. The results show an average production achievement of 95.45%, productivity of 95.83%, defect rate of 2.02%, and OEE of 78.33%. The proposed dashboard presents key indicators, performance trends, target-versus-actual comparisons, defect Pareto analysis, and downtime information. The design provides a concise visualization of production conditions and supports data-driven decision making. The data in this study are simulated and can be replaced with actual company data without changing the methodological framework.\nKeywords: Automotive Industry, Dashboard, KPI, OEE, Production Performance</jats:p>",
+        "DOI": "10.37090/gy826w72",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Perancangan Dashboard Monitoring Kinerja Produksi Berbasis Key Performance Indicator (KPI) pada Perusahaan Manufaktur Otomotif"
+        ],
+        "author": [
+          {
+            "given": "Muhammad",
+            "family": "Nashiruddin",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Susanti",
+            "family": "Sundari",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Industrika : Jurnal Ilmiah Teknik Industri"
+        ],
+        "link": [
+          {
+            "URL": "https://jurnal.utb.ac.id/index.php/indstrk/article/download/4288/1887",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://jurnal.utb.ac.id/index.php/indstrk/article/download/4288/1887",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.37090/gy826w72",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              27
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2025,
+                  12,
+                  3
+                ]
+              ],
+              "date-time": "2025-12-03T00:00:00Z",
+              "timestamp": 1764720000000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://scholar.google.co.id/citations?user=vuCuKlEAAAAJ&hl=en"
+          }
+        ],
+        "abstract": "<jats:p>This study aims to optimize the tourism evaluation process through the design and implementation of a website-based analytic dashboard at Travelogin Tour and Travel. The research was motivated by the inefficiency of conventional methods such as Google Forms, which often result in low response rates and slow data processing. Data was collected through user feedback submitted directly on the newly developed dashboard interface, replacing the previous manual collection via Google Forms. The system was developed using the Waterfall model, consisting of stages including requirement analysis, system design, implementation, and testing. The dashboard was built using Laravel, Bootstrap, and MySQL, and features Net Promoter Score (NPS) visualizations, participant statistics, and automated summaries of feedback. The main results show that the dashboard significantly streamlines the evaluation process, facilitates faster complaint resolution, and enables more effective data-driven decision making. These improvements contribute to better tracking of customer satisfaction, enhanced service quality, and increased competitiveness for Travelogin in the tourism sector. This research demonstrates that integrating website-based analytic tools in tourism operations can support more efficient evaluation mechanisms and improve organizational performance.</jats:p>",
+        "DOI": "10.31940/ijaste.v9i2.97-108",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Optimization of tourism evaluation through a website analytics dashboard at Travelogin Tour and Travel"
+        ],
+        "author": [
+          {
+            "given": "Nilam",
+            "family": "Chanthika",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Esya",
+            "family": "Alhadi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Hadi",
+            "family": "Jauhari",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "International Journal of Applied Sciences in Tourism and Events"
+        ],
+        "link": [
+          {
+            "URL": "https://ojs2.pnb.ac.id/index.php/IJASTE/article/download/2733/1263",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://ojs2.pnb.ac.id/index.php/IJASTE/article/download/2733/1263",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.31940/ijaste.v9i2.97-108",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              12,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  8,
+                  25
+                ]
+              ],
+              "date-time": "2026-08-25T00:00:00Z",
+              "timestamp": 1787616000000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "abstract": "<jats:p>The hotel industry is highly competitive, with hotels seeking new ways to increase market share and boost direct bookings against the dominance of online travel agencies. While previous research has established that hotel website quality influences booking behavior, the role of website aesthetics, specifically dimensions such as photography, design, and text, has remained insufficiently theorized and tested. This paper addresses that gap by proposing and testing a model that is theoretically grounded by integrating the stimulus–organism–response framework, the elaboration likelihood model, and signaling theory to explain how website aesthetic dimensions relate to hotel features and direct booking share. This study employs a content analysis of 201 categorized Croatian hotel websites combined with chi-square analysis and Cramer’s V effect-size estimation. The findings confirm significant associations between hotel features (rating, chain, and consortia membership) and website aesthetic dimensions and between aesthetic dimensions and direct booking share, with photography and text showing the strongest associations within the sample. These results extend our theoretical understanding of website aesthetics as an antecedent of booking behavior and offer hoteliers evidence to prioritize content investment. This study also addresses methodological concerns by reporting effect sizes alongside significance levels and a structured coding protocol. Future research should explore the directionality of these relationships, which is identified as a limitation of this study. This study is deliberately scoped to the aesthetic dimension of hotel websites within the Croatian market; broader website-quality characteristics (e.g., navigation, usability, booking-interface design, page-load speed) and more recent, post-pandemic data are identified as important directions for future research.</jats:p>",
+        "DOI": "10.3390/tourhosp7090262",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "From Looking to Booking: The Relationship of Hotel Website Aesthetics, Hotel Features and Direct Booking"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-1345-0241",
+            "authenticated-orcid": false,
+            "given": "Berislav",
+            "family": "Andrlić",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Faculty of Tourism and Rural Development in Požega, Josip Juraj Strossmayer University Osijek, Vukovarska 17, 34000 Požega, Croatia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-9679-8448",
+            "authenticated-orcid": false,
+            "given": "Tamara",
+            "family": "Ćurlin",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Faculty of Economics and Business Zagreb, University of Zagreb, Trg J.F. Kennedyja 6, 10000 Zagreb, Croatia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Božidar",
+            "family": "Jaković",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Faculty of Economics and Business Zagreb, University of Zagreb, Trg J.F. Kennedyja 6, 10000 Zagreb, Croatia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism and Hospitality"
+        ],
+        "link": [
+          {
+            "URL": "https://www.mdpi.com/2673-5768/7/9/262/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.3390/tourhosp7090262",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              25
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  10,
+                  20
+                ]
+              ],
+              "date-time": "2026-10-20T00:00:00Z",
+              "timestamp": 1792454400000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+          }
+        ],
+        "abstract": "<jats:p>Divisional performance monitoring that still relies on spreadsheets prevents key performance indicator (KPI) achievements from being presented in a centralized manner, requires manual data processing, and slows down evaluation and decision-making. This condition was found at Macwish Indonesia, a macaroni-based food and beverage business that originated from a campus entrepreneurship program. This study aims to develop and evaluate a no-code KPI dashboard built on the Base44 platform to monitor divisional performance. The study employed a Research and Development (R&amp;D) approach with the Waterfall model, comprising problem identification, literature review, data collection, design and implementation, testing, and evaluation. User requirements were elicited through observation and semi-structured interviews with three division heads. The resulting dashboard provides login, division and KPI management, performance input, a monitoring dashboard, and quarterly evaluation features. Testing was conducted using Black Box Testing and User Acceptance Testing (UAT) with a four-point Likert scale. All 18 Black Box Testing items passed in the functional scenarios tested, which did not cover access rights, data security, or system resilience. The UAT, involving three division heads and one expert practitioner, yielded scores of 96.25% for system functionality, 97.50% for ease of use, 98.75% for performance and reliability, and 96.25% for user satisfaction, with an overall mean of 97.19% (\"Very Good\" category). These results are an initial indication of user acceptance in a single case study with four respondents and therefore cannot be generalized, and the advantage over spreadsheets was not measured quantitatively. This study has so far demonstrated only functional feasibility and initial user acceptance, not an improvement in monitoring effectiveness. It contributes to the literature on the use of no-code platforms for performance monitoring systems and presents a replicable implementation example for small and medium-sized food and beverage businesses.</jats:p>",
+        "DOI": "10.47709/cnahpc.v8i4.9803",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Development and Evaluation of a No-Code Key Performance Indicator (KPI) Dashboard Using Base44 for Divisional Performance Monitoring (Case Study: Macwish Indonesia)"
+        ],
+        "author": [
+          {
+            "family": "Amalia",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Muhammad Akhyar Abdan",
+            "family": "Syakuron",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Amalia",
+            "family": "Rahmah",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Computer Networks, Architecture and High Performance Computing"
+        ],
+        "link": [
+          {
+            "URL": "https://jurnal.itscience.org/index.php/CNAPC/article/download/9803/6568",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://jurnal.itscience.org/index.php/CNAPC/article/download/9803/6568",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.47709/cnahpc.v8i4.9803",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              20
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>Employee performance is one of the most important factors influencing a company's success in achieving its organizational goals. Therefore, companies need to measure employee performance objectively to determine the level of work achievement and provide a basis for performance evaluation and improvement. This study aims to analyze the employee performance at CV Orlindo using the Key Performance Indicators (KPI) method. This research employed a non-statistical quantitative method with a descriptive approach. The population consisted of all 20 employees of CV Orlindo; therefore, the sampling technique used was saturated sampling. Data were collected through observation, interviews, documentation, and questionnaires using a Likert scale. The data were analyzed using the Statistical Package for the Social Sciences (SPSS) through descriptive statistical analysis by calculating the mean value for each KPI indicator, namely work quality, work quantity, work discipline, timeliness, responsibility, and teamwork. The results showed that the overall mean score was 4.00, which falls into the good category. The teamwork indicator obtained the highest mean score of 4.19, while the work quantity indicator obtained the lowest mean score of 3.84. These findings indicate that the overall performance of employees at CV Orlindo is categorized as good. Therefore, the company is expected to maintain its current performance while improving aspects that have not yet reached the optimal level. The implication of this study is that the company can use KPI measurement results as a basis for periodic performance evaluation, particularly in establishing and monitoring work quantity targets, while maintaining the existing good level of teamwork performance.</jats:p>",
+        "DOI": "10.67183/jmac.v1i2.112",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Analisis Tingkat Kinerja Karyawan Dengan Metode Key Performance Indicator (KPI) Pada CV Orlindo"
+        ],
+        "author": [
+          {
+            "given": "Andika Rachman",
+            "family": "Hakim",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Jurnal Manajemen dan Akuntansi Cakrawarti"
+        ],
+        "link": [
+          {
+            "URL": "https://ejournal.ceproksi.id/jmac/article/download/112/55",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://ejournal.ceproksi.id/jmac/article/download/112/55",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.67183/jmac.v1i2.112",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              22
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.33168/jliss.2024.0411",
+        "title": [
+          "Customer Relationship Management Dashboard with Descriptive  Analytics for Effective Recommendation"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              30
+            ]
+          ]
+        },
+        "container-title": [
+          "Journal of Logistics, Informatics and Service Science"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.33168/jliss.2024.0411",
+        "is-referenced-by-count": 0
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2018,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "2018-06-01T00:00:00Z",
+              "timestamp": 1527811200000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          }
+        ],
+        "DOI": "10.1016/j.tourman.2017.11.004",
+        "type": "journal-article",
+        "is-referenced-by-count": 55,
+        "title": [
+          "Modeling and forecasting hotel room demand based on advance booking information"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-1842-3071",
+            "authenticated-orcid": false,
+            "given": "Misuk",
+            "family": "Lee",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism Management"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0261517717302431?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0261517717302431?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.tourman.2017.11.004",
+        "published": {
+          "date-parts": [
+            [
+              2018,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  8,
+                  31
+                ]
+              ],
+              "date-time": "2022-08-31T00:00:00Z",
+              "timestamp": 1661904000000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by-nc/4.0"
+          }
+        ],
+        "abstract": "<jats:p>Tourism enterprises, products and experiences, market environments, and destinations have all undergone major transformations due to digital technologies. The traditional roles of tourism producers and customers have also been changed by digitalisation, with the emerging new roles, partnerships, business models, and competencies. Therefore, it is essential to pay attention to these developments to make Sri Lanka a better tourist destination. As such, the present study explores the digital presence of tourist accommodation establishments in Sri Lanka with the intention of providing insights for a National Digital Strategy. The study is exploratory in nature and internet-based research methodology and reviewing of relevant literature. The study found that most Star Class, Unclassified and Boutique Hotels in Sri Lanka have a website and facilitate their customers to book their accommodation through the website equipped with a booking engine. In comparison, most Guest Houses, Heritage Bungalows, Heritage Homes, Home Stay Units, Hostels, Rented Apartments and Rented Homes do not have a website. It was also found that a large and growing proportion of tourist accommodation service providers who provide their services through third party Online Booking Platforms are not registered with the Sri Lanka Tourism Development Authority. This trend has been identified as a standard and compliance risk for all stakeholders in the industry. This study would be helpful for policymakers to understand the growing importance of these platforms and introduce incentives and appropriate guidelines for the sustainability of the tourism industry. </jats:p>",
+        "DOI": "10.31098/tsdr.v3i2.68",
+        "type": "journal-article",
+        "is-referenced-by-count": 3,
+        "title": [
+          "Platformization of Travel and Tourism Real Estate: A Study on the Operation of Online Tourist Accommodation Booking Platforms in Sri Lanka"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-1051-6110",
+            "authenticated-orcid": false,
+            "given": "Lasika Madhawa",
+            "family": "Munasinghe",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3345-6488",
+            "authenticated-orcid": false,
+            "given": "Terans",
+            "family": "Gunawardhana",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8206-1514",
+            "authenticated-orcid": false,
+            "given": "N.C.",
+            "family": "Wickramaarachchi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-6404-7006",
+            "authenticated-orcid": false,
+            "given": "R.G.",
+            "family": "Ariyawansa",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism and Sustainable Development Review"
+        ],
+        "link": [
+          {
+            "URL": "http://tsdr.psdku.unpad.ac.id/index.php/journal/article/viewFile/68/44",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://tsdr.psdku.unpad.ac.id/index.php/journal/article/viewFile/68/44",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.31098/tsdr.v3i2.68",
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              8,
+              31
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:title>Summary</jats:title>\n          <jats:p>Small inbound tour operators, around the world, live in a competitive environment. They fight to carve out a profitable business niche. The success of this normally depends on collaboration with other operators and good relations with their local tourism authority. Experience Jordan Adventures (EJA), based in Amman, moved beyond this, reaching out to international organizations for support. In particular, they have taken advantage of their membership of the Adventure Travel and Tourism Association (ATTA) to make contacts and establish relationships with funding bodies such as the United States Agency for International Development (USAID) and the Jordanian Action for the Development of Enterprises (JADE). With their partners’ help, EJA has become a driver and developer of new adventure products, such as the Jordan Trail, a long-distance walking route, and the Jordan Bike Trail. These have brought economic value to remoter communities in Jordan.</jats:p>\n          <jats:sec>\n            <jats:title>Information</jats:title>\n            <jats:p>© The Authors 2023</jats:p>\n          </jats:sec>",
+        "DOI": "10.1079/tourism.2023.0023",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "A Small Jordanian Adventure Tourism Tour Operator with Big Ambitions"
+        ],
+        "author": [
+          {
+            "given": "Magali Perez",
+            "family": "Pia",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Universidad Nacional de Cuyo, Instituto de Investigaciones en Turismo e Identidad. Facultad de Filosofía y Letras, Mendoza, AR"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Jakeline Cibelle Santos",
+            "family": "Seixas",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Universidade do Estado do Amazonas, Escola Superior de Artes e Turismo, Manaus, Amazonas, BR"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism Cases"
+        ],
+        "URL": "https://doi.org/10.1079/tourism.2023.0023",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              18
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.33168/jliss.2024.0219",
+        "title": [
+          "Customer Relationship Management Dashboard with Descriptive  Analytics for Effective Recommendation"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              2,
+              28
+            ]
+          ]
+        },
+        "container-title": [
+          "Journal of Logistics, Informatics and Service Science"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.33168/jliss.2024.0219",
+        "is-referenced-by-count": 0
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  7,
+                  28
+                ]
+              ],
+              "date-time": "2026-07-28T00:00:00Z",
+              "timestamp": 1785196800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "abstract": "<jats:p>Since its founding in 2007, Airbnb has articulated its corporate identity around the mission “Belong Anywhere”, anchoring its brand promise in peer-to-peer hospitality, host empowerment, and authentic local experience. While this declared mission has remained stable, the platform’s economic, operational, and symbolic architecture has changed substantially: by 2026 it incorporates boutique hotels, car rentals, grocery delivery, and global sporting experiences while launching rural campaigns framed as territorial revitalization. This paper introduces the Authenticity Commodification Cycle (ACC), a conceptual framework that traces Airbnb’s discursive evolution across six phases (2007–2026) through the lens of corporate authenticity discourse and platform financialization. Drawing on a qualitative content analysis of a purpose-built corpus of 23 coded documentary units (derived from 33 retrieved source captures, with 3 contextual sources), and supported by an interpretive Ratio A/F index, the findings suggest that authenticity is not abandoned as the platform financializes but preserved and strategically redeployed as narrative capital. This dynamic is interpreted as a proposed form of “authenticity washing”—a symbolic legitimacy mechanism analogous to greenwashing in hospitality. The ACC contributes to research on platform tourism, brand authenticity, the collaborative economy, and destination governance, with implications for the regulation of platform-based tourism.</jats:p>",
+        "DOI": "10.3390/tourhosp7080220",
+        "type": "journal-article",
+        "is-referenced-by-count": 1,
+        "title": [
+          "From Belonging to Booking: The Authenticity Commodification Cycle in Platform-Based Tourism—The Case of Airbnb (2007–2026)"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-0959-7694",
+            "authenticated-orcid": false,
+            "given": "Andrés",
+            "family": "Romero Montero",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Faculty of Economics and Business, International University of La Rioja (UNIR), 26006 Logroño, Spain"
+              },
+              {
+                "name": "Asiri Marketing SL, 28013 Madrid, Spain"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism and Hospitality"
+        ],
+        "link": [
+          {
+            "URL": "https://www.mdpi.com/2673-5768/7/8/220/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.3390/tourhosp7080220",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              7,
+              28
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>This study quantitatively assessed the relationships among Customer Relationship Management (CRM) analytics, key performance indicator (KPI) dashboard maturity, customer segmentation, logistics service performance, and enterprise revenue conversion within emerging-market logistics platforms. A quantitative longitudinal observational design was applied to an analytical dataset comprising 18,640 customer accounts, 42,780 leads, 16,934 qualified opportunities, 11,286 quotations, 5,148 confirmed bookings, 96,420 shipment transactions, and 214 sales personnel across 8 logistics platforms, 7 service categories, and 12 geographical markets. CRM record completeness reached 94.6%, transaction-history coverage 93.8%, system integration 81.7%, and regular analytics utilization 76.8%, while dashboard data accuracy reached 95.1% and managerial adoption 82.4%. Baseline lead-to-booking conversion was 12.0%, customer retention was 78.6%, and total realized revenue reached $519.7 million. Significant performance differences were identified across analytics and dashboard maturity levels. Lead-to-opportunity conversion increased from 28.7% under low maturity to 51.6% under high maturity, quote-to-booking conversion increased from 32.9% to 59.4%, and annual revenue per customer increased from $20,460 to $36,780. Sales-cycle duration decreased from 31.8 to 18.9 days, while retention increased from 67.9% to 88.7%. High-value customers represented 19.6% of accounts but generated 51.8% of account revenue. High logistics service performance was associated with 91.2% retention compared with 61.6% under low performance. Multivariable analysis showed that CRM analytics maturity (β = 0.34) and dashboard maturity (β = 0.27) independently predicted customer revenue, with the model explaining 47.8% of variance. Gradient boosting achieved ROC-AUC values of 0.921 for conversion and 0.934 for churn and holdout R² values of 0.782 for annual account revenue and 0.806 for customer lifetime value. Overall, the findings demonstrated that integrated CRM analytics, mature KPI dashboards, differentiated customer management, reliable logistics performance, and validated predictive modeling were strongly associated with greater conversion efficiency, retention, commercial productivity, and enterprise revenue performance.</jats:p>",
+        "DOI": "10.63125/315bge15",
+        "type": "journal-article",
+        "is-referenced-by-count": 5,
+        "title": [
+          "A Quantitative Assessment of CRM Analytics and KPI Dashboard Design on Enterprise Revenue Conversion in Emerging Market Logistics Platforms"
+        ],
+        "author": [
+          {
+            "given": "H C H Raiyan",
+            "family": "Ahmed",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Lead Growth Manager, Shopfront Limited (ShopUp / REDX Logistics), Dhaka, Bangladesh"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Nuzhat Sadia",
+            "family": "Prova",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "MBA in International Business, University of Dhaka, Bangladesh"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "American Journal of Data Science and Analytics"
+        ],
+        "URL": "https://doi.org/10.63125/315bge15",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              9,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  10,
+                  1
+                ]
+              ],
+              "date-time": "2026-10-01T00:00:00Z",
+              "timestamp": 1790812800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  10,
+                  1
+                ]
+              ],
+              "date-time": "2026-10-01T00:00:00Z",
+              "timestamp": 1790812800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "abstract": "<jats:p>Digital booking platforms have transformed how tourists evaluate and select accommodation providers, yet the mechanisms through which platform attributes shape trust and booking intention remain insufficiently examined in emerging tourism markets. This study investigates the relationships among four digital platform attributes—Website Functionality, Website Usability, Social Presence, and Product Variety—Trust, and Online Hotel Booking Intention, while also comparing trust perceptions between users of official hotel websites and third-party online travel agencies (OTAs) in the Philippines. Drawing on the Stimulus–Organism–Response (S-O-R) framework, the study employed a quantitative cross-sectional design involving 378 respondents, equally distributed between official hotel website users and OTA users. Confirmatory factor analysis produced a six-construct measurement model comprising 26 indicators. Structural analysis revealed that Website Usability (β = 0.194, p = 0.008), Social Presence (β = 0.400, p &lt; 0.001), and Product Variety (β = 0.330, p &lt; 0.001) were significantly associated with Trust, whereas Website Functionality was not significant (β = 0.136, p = 0.106). Trust showed a very strong association with Online Hotel Booking Intention (β = 0.922, p &lt; 0.001). OTA users also reported significantly higher trust than official hotel website users (M = 4.015 vs. 3.700; t(376) = −3.760, p &lt; 0.001, d = −0.387). The model explained 94.1% of the variance in Trust and 85.1% in Online Hotel Booking Intention. The findings position Trust as a central mechanism in online hotel-booking behavior and highlight the importance of usability and social presence in digital booking environments. However, substantial predictor overlap, elevated structural-model RMSEA, and residual conceptual overlap in the Product Variety indicators require cautious interpretation of the structural associations and preclude causal claims. The study extends S-O-R-based tourism research by integrating digital platform attributes with trust and booking intention while providing empirical evidence from the Philippine online hotel-booking context.</jats:p>",
+        "DOI": "10.3390/tourhosp7100322",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Digital Platform Attributes and Online Hotel Booking Intention: A Stimulus–Organism–Response Model of Trust in Hotel Booking"
+        ],
+        "author": [
+          {
+            "given": "Edwina Lyn D.",
+            "family": "Dulay",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Panpacific Business School, Panpacific University, Urdaneta City 2428, Pangasinan, Philippines"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Marjorie S.",
+            "family": "Fernandez",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Panpacific Business School, Panpacific University, Urdaneta City 2428, Pangasinan, Philippines"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Nilna",
+            "family": "Muna",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Faculty of Economics and Business, Universitas Pendidikan Nasional, Denpasar 80225, Indonesia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              },
+              {
+                "role": "methodology",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "validation",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "writing-original-draft",
+                "vocabulary": "credit"
+              }
+            ]
+          },
+          {
+            "given": "Amirosa Ria",
+            "family": "Satiadji",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Food & Beverage Services Department, Politeknik Pariwisata Lombok, Praya 83561, Indonesia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              },
+              {
+                "role": "conceptualization",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "resources",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "project-administration",
+                "vocabulary": "credit"
+              }
+            ]
+          },
+          {
+            "given": "Karunavani",
+            "family": "Sarukunaselan",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Faculty of Economics and Business, Universitas Pendidikan Ganesha, Bali 81116, Indonesia"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              },
+              {
+                "role": "methodology",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "validation",
+                "vocabulary": "credit"
+              },
+              {
+                "role": "writing-original-draft",
+                "vocabulary": "credit"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism and Hospitality"
+        ],
+        "link": [
+          {
+            "URL": "https://www.mdpi.com/2673-5768/7/10/322/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.3390/tourhosp7100322",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  9,
+                  6
+                ]
+              ],
+              "date-time": "2026-09-06T00:00:00Z",
+              "timestamp": 1788652800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  9,
+                  6
+                ]
+              ],
+              "date-time": "2026-09-06T00:00:00Z",
+              "timestamp": 1788652800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+          }
+        ],
+        "abstract": "<jats:p>AI-mediated search systems are introducing a new intermediation layer at the discovery stage of travel planning by generating bounded recommendation sets in response to natural language queries. Unlike traditional search engines, which present ranked lists for user-driven exploration, these systems produce pre-constructed choice sets that may partially substitute for travelers’ own search processes. This paper argues that this shift raises underexamined economic questions concerning consumer welfare, pricing transparency, market access, vertical distribution structure, and the allocation of tourism demand across destinations. We advance the central proposition that AI-mediated discovery functions as a demand-allocation mechanism, shaping where visitor demand is directed, how concentrated it becomes, and how much spending is retained within host economies. We also introduce constraint amplification, whereby more specific traveler queries may produce narrower and less price-diverse outputs. The paper develops a conceptual framework for these dynamics and outlines a research agenda for tourism economics.</jats:p>",
+        "DOI": "10.1177/13548166261488140",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Before the booking: AI-mediated discovery, demand allocation, and destination competitiveness in tourism markets"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-7020-3733",
+            "authenticated-orcid": false,
+            "given": "Irem",
+            "family": "Onder",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "University of Massachusetts"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yue",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Singapore University of Social Sciences"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ding",
+            "family": "Ding",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Singapore University of Social Sciences"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Willie",
+            "family": "Shi",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Singapore University of Social Sciences"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism Economics"
+        ],
+        "link": [
+          {
+            "URL": "https://journals.sagepub.com/doi/pdf/10.1177/13548166261488140",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://journals.sagepub.com/doi/full-xml/10.1177/13548166261488140",
+            "content-type": "application/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://journals.sagepub.com/doi/pdf/10.1177/13548166261488140",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.1177/13548166261488140",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              9,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>The article examines the Key Performance Indicator (KPI) system as a tool for improving the efficiency of an organization's personnel management. The essence of KPIs is revealed, and the difference between this approach and traditional performance appraisal is shown. The necessity of cascading strategic goals to the level of individual employees, as well as compliance with requirements for indicators (specific, measurable, achievable, time-bound), is substantiated. The key areas for setting KPIs in the HR sphere are identified: recruitment and vacancy closure, staff turnover, training and development, employee satisfaction, and the economic return of the HR function. Special attention is paid to the integration of KPIs with the motivation and remuneration system, as well as typical implementation errors (excessive number of indicators, bias toward financial metrics, insufficient flexibility, lack of staff involvement).</jats:p>",
+        "DOI": "10.26118/2782-4586-2026-464-469",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "The Key Performance Indicator (KPI) System as a Tool for Improving the Efficiency of the Personnel Management System"
+        ],
+        "author": [
+          {
+            "given": "Aminat",
+            "family": "Gamzatova",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Dagestan State University"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "JOURNAL OF MONETARY ECONOMICS AND MANAGEMENT"
+        ],
+        "URL": "https://doi.org/10.26118/2782-4586-2026-464-469",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              23
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  8,
+                  19
+                ]
+              ],
+              "date-time": "2026-08-19T00:00:00Z",
+              "timestamp": 1787097600000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licences/by/4.0/"
+          }
+        ],
+        "abstract": "<jats:p>This paper aims to examine how major tour operators function as gatekeepers of demand in hotel-tour operator contracting. Its aim is to critique how control over market access, demand information and contractual conditions creates power asymmetries for small and medium-sized accommodation providers. Drawing on qualitative evidence from the Mediterranean tourism context, the study identifies the main sources of negotiation conflict, the strategies hotels use to rebalance weaker bargaining positions and the theoretical implications for tourism distribution. The paper also develops a negotiation base and negotiation model to clarify how more balanced contracting relationships may be achieved.</jats:p>",
+        "DOI": "10.1108/trc-01-2026-0002",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Gatekeepers of demand: lessons from Pre-COVID Hotel-Tour operator contracting in the post-pandemic digital age"
+        ],
+        "author": [
+          {
+            "given": "Lemonia",
+            "family": "Papadopoulou-Kelidou",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "CITY College, University of York Europe Campus Business Administration and Economics Department, , Thessaloniki, , and Hellenic Ministry of Maritime Affairs and Insular Policy, Directorate for Maritime Investments and Sea Tourism, Piraeus, Greece",
+                "place": [
+                  "Greece"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0904-3678",
+            "authenticated-orcid": true,
+            "given": "Nikolaos",
+            "family": "Antonakakis",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Business, University of Nicosia – UNIC Athens Department of Accounting, Economics and Finance, , Nicosia,",
+                "place": [
+                  "Cyprus"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Stephen J.",
+            "family": "Page",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Hertfordshire Hertfordshire Business School, , Hatfield,",
+                "place": [
+                  "UK"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism Critiques: Practice and Theory"
+        ],
+        "link": [
+          {
+            "URL": "https://www.emerald.com/trc/article-pdf/doi/10.1108/TRC-01-2026-0002/11798990/trc-01-2026-0002en.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "https://www.emerald.com/trc/article-pdf/doi/10.1108/TRC-01-2026-0002/11798990/trc-01-2026-0002en.pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.1108/trc-01-2026-0002",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              8,
+              20
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2023,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2023-09-01T00:00:00Z",
+              "timestamp": 1693526400000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2023,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2023-09-01T00:00:00Z",
+              "timestamp": 1693526400000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2023,
+                  7,
+                  4
+                ]
+              ],
+              "date-time": "2023-07-04T00:00:00Z",
+              "timestamp": 1688428800000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ],
+        "DOI": "10.1016/j.sca.2023.100026",
+        "type": "journal-article",
+        "is-referenced-by-count": 127,
+        "title": [
+          "A new key performance indicator model for demand forecasting in inventory management considering supply chain reliability and seasonality"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-1333-1517",
+            "authenticated-orcid": false,
+            "given": "Yasin",
+            "family": "Tadayonrad",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Alassane Balle",
+            "family": "Ndiaye",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Supply Chain Analytics"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S2949863523000250?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S2949863523000250?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.sca.2023.100026",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>Introduction\n. In the context of the increasingly complex drug abuse situation and growing demands on the\n\nefficacy of rehabilitation programs, record-keeping systems based on retrospective reporting are proving insufficient for\n\nmanagerial decisions.\n \nAim\n \nof this study is to present a cybernetically oriented dashboard of key performance indicators\n\n(KPIs) for monitoring drug user rehabilitation, enabling adaptive management at the service and throughout the region.\n\nTheoretically, the dashboard is based on S. Beer’s concept of the Viable System Model and W. Ashby’s law of requisite\n\nvariety, allowing for the structuring of indicators across three management levels (L1–L3): Leading triggers, tactical\n\nretention indicators, and strategic clinical and social outcomes.\n \nMaterials and Methods\n. Methodological framework\n\nincludes a cohort design with a standardized index date, registry deduplication, watch time windows, censoring rules,\n\nand a flip-flop alert system. The digital implementation is represented by a three-layer architecture: A data layer\n\nbased on FHIR events, a rule layer for calculating KPIs, and a web dashboard for displaying L1–L3 metrics.\n \nResults\n\nand Discussion\n. KPI dashboard is interpreted as a sensory circuit of a cybernetic system, doing the groundwork for\n\npredictive control and integrated into the PDCA (Plan–Do–Check–Act) cycle.\n \nConclusions.\n \nThe proposed model is\n\nshown to improve the manageability of the rehabilitation process, contribute to the reduction of blind spots in the care pathway, and it is consistent with international guidelines from the World Health Organization (WHO) and UNODC for\n\nmonitoring the efficacy of drug addiction treatment and rehabilitation programs.</jats:p>",
+        "DOI": "10.20969/vskm.2026.19(2).90-99",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Drug addict rehabilitation monitoring system:  Key performance indicator (KPI) dashboard  as a cybernetic control tool"
+        ],
+        "author": [
+          {
+            "given": "Azis V.",
+            "family": "Akhokhova",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Kabardino-Balkarian State University, Nalchik"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Aminat R.",
+            "family": "Bechelova",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Kabardino-Balkarian State University, Nalchik"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Maria M.",
+            "family": "Thabisimova",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Kabardino-Balkarian State University, Nalchik"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Salima R.",
+            "family": "Koichueva",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Kabardino-Balkarian State University, Nalchik"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Yulia V.",
+            "family": "Chuvakina",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Kabardino-Balkarian State University, Nalchik"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Dana A.",
+            "family": "Kardanova",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Kabardino-Balkarian State University, Nalchik"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Farida A.",
+            "family": "Pshukova",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Kabardino-Balkarian State University, Nalchik"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Tamila T.",
+            "family": "Kumakhova",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Kabardino-Balkarian State University, Nalchik"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "The Bulletin of Contemporary Clinical Medicine"
+        ],
+        "URL": "https://doi.org/10.20969/vskm.2026.19(2).90-99",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              4
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 20,
+    "query": {
+      "start-index": 0,
+      "search-terms": null
+    }
+  }
+}

@@ -1,0 +1,1518 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 4211968,
+    "items": [
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  4,
+                  4
+                ]
+              ],
+              "date-time": "2021-04-04T00:00:00Z",
+              "timestamp": 1617494400000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by-sa/4.0"
+          }
+        ],
+        "abstract": "<jats:p>O turismo é um setor altamente vulnerável às crises externas e dependente de políticas públicas. Desde março de 2020, com a declaração pela Organização Mundial da Saúde do estado de pandemia do COVID-19, o setor enfrenta uma severa crise econômica. Apesar das ações de suporte que foram anunciadas pelos governos o cenário ainda é muito negativo. O Sebrae tem monitorado os impactos do Coronavírus nos pequenos negócios, que representam mais de 94% da cadeia produtiva do turismo no Brasil. A partir dos dados secundários oriundos da pesquisa on-line realizada pela instituição, o presente artigo apresenta, analisa e propõe uma reflexão crítica sobre os principais resultados registrados em doze variáveis. Nos sete meses avaliados, observou-se uma lenta recuperação dos pequenos negócios de turismo, notada pela alta quantidade de estabelecimentos ainda fechados, o que resultou em demissões; pela grande busca por empréstimos; e pelo alto número de empresas inadimplentes. Para reverter este quadro, para além das medidas genéricas em curso, são necessárias políticas públicas específicas para o setor.</jats:p>",
+        "DOI": "10.11606/issn.1984-4867.v32i1p79-99",
+        "type": "journal-article",
+        "is-referenced-by-count": 1,
+        "title": [
+          "Os impactos do coronavírus nos pequenos negócios de turismo no Brasil: uma análise a partir dos dados do Sebrae"
+        ],
+        "author": [
+          {
+            "given": "Ana Clévia",
+            "family": "Guerreiro",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Graziele",
+            "family": "Vilela",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Revista Turismo em Análise"
+        ],
+        "link": [
+          {
+            "URL": "https://www.revistas.usp.br/rta/article/download/180694/174028",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.revistas.usp.br/rta/article/download/180694/174028",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.11606/issn.1984-4867.v32i1p79-99",
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              4,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2020,
+                  2,
+                  21
+                ]
+              ],
+              "date-time": "2020-02-21T00:00:00Z",
+              "timestamp": 1582243200000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "abstract": "<jats:p>O objetivo deste artigo foi gerar previsões de curto, médio e longo prazos e comparar a precisão dos modelos em cada horizonte de previsão. Para atender o objetivo foram aplicados os modelos univariados e rede neural (NNAR) nos dados da demanda turística do estado de Mato Grosso do Sul (MS). A amostra foi coletada na ferramenta base de dados extrator do Instituto Brasileiro de Turismo (Embratur) referente as chegadas turísticas por todas as vias registradas no MS entre janeiro de 2007 a dezembro de 2017. As previsões dos modelos de previsão ARIMA, Holt-Winters (HW) versões aditiva e multiplicativa e NNAR foram projetadas, por meio da linguagem de programação R, com uso do software R Studio. O procedimento empírico de execução dos scripts de todos os modelos foi disponibilizado. As predições fora da amostra da procura do turismo abrangeram o intervalo de janeiro até dezembro de 2018, sendo então comparadas aos dados reais do mesmo período. As previsões dos modelos foram comparadas no curto, médio e longo prazo mediante os critérios Mea Absolute Percentage Error (MAPE), Mean Absolute Deviation (MAD) e Mean Squared Error (MSD). A rede neural (NNAR) superou os modelos testados em diferentes horizontes de previsão e as medidas de erros mostraram que a NNAR é altamente precisa. Em segundo lugar no ranking de acuracidade destacou-se ARIMA. Os resultados mostraram que as previsões da rede neural auxiliam na tomada de decisão dos planejadores turísticos de MS. Para pesquisas futuras recomenda-se realizar previsões fora da amostra num amplo número de séries temporais.</jats:p>",
+        "DOI": "10.18472/cvt.19n3.2019.1520",
+        "type": "journal-article",
+        "is-referenced-by-count": 1,
+        "title": [
+          "Previsão dos modelos univariados e rede neural da demanda turística do estado de Mato Grosso do Sul"
+        ],
+        "author": [
+          {
+            "given": "Bruno Matos",
+            "family": "Porto",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Daniela Althoff",
+            "family": "Philippi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Vanessa Aline Wagner",
+            "family": "Leite",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Caderno Virtual de Turismo"
+        ],
+        "link": [
+          {
+            "URL": "http://www.ivt.coppe.ufrj.br/caderno/index.php/caderno/article/viewFile/1520/641",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://www.ivt.coppe.ufrj.br/caderno/index.php/caderno/article/viewFile/1520/641",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.18472/cvt.19n3.2019.1520",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              2,
+              21
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2019,
+                  10,
+                  17
+                ]
+              ],
+              "date-time": "2019-10-17T00:00:00Z",
+              "timestamp": 1571270400000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "abstract": "<jats:p>Apesar do reconhecimento do trabalho feminino para o setor de turismo, pouca ênfase é dedicada aos estudos sobre a mulher empreendedora nesse setor. O objetivo principal deste estudo é analisar as intenções das empreendedoras de empresas turísticas acerca do crescimento de seus negócios. Esta pesquisa é de natureza qualitativa e a estratégia adotada foi o estudo de casos múltiplos. Foram analisados cinco casos: três agências de viagem, uma pousada e um hostel. Observou-se que as empreendedoras têm a intenção de promover o crescimento dos seus negócios, porém, a forma de promovê-lo é distinta. De forma geral, percebe-se, com base nos casos analisados, que a ênfase não é apenas no retorno financeiro, mas em outros fatores, também identificados em outros estudos, como a autonomia, a qualidade de vida, o equilíbrio entre o negócio e a família. A preocupação com o impacto negativo do crescimento na família pode ser também destacada como típico de empreendedoras, além do reconhecimento da falta de preparação gerencial. Revelaram-se essas empreendedoras também cautelosas na medida em que se preocupam em administrar múltiplos papéis, além da capacidade administrativa e financeira.</jats:p>",
+        "DOI": "10.18472/cvt.19n2.2019.1465",
+        "type": "journal-article",
+        "is-referenced-by-count": 3,
+        "title": [
+          "Empreendedorismo Feminino em Empresas de Turismo e Intenções de Crescimento dos Negócios"
+        ],
+        "author": [
+          {
+            "given": "Lea Cristina Silva",
+            "family": "Bomfim",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Rivanda Meira",
+            "family": "Teixeira",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ludmilla Meyer",
+            "family": "Montenegro",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Caderno Virtual de Turismo"
+        ],
+        "link": [
+          {
+            "URL": "http://www.ivt.coppe.ufrj.br/caderno/index.php/caderno/article/viewFile/1465/626",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://www.ivt.coppe.ufrj.br/caderno/index.php/caderno/article/viewFile/1465/626",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.18472/cvt.19n2.2019.1465",
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              10,
+              17
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>El objetivo de este trabajo ha sido la realización de un diagnóstico exhaustivo del turismo en el Parque Nacional y la Reserva de la Biosfera de Monfragüe1. Para ello se han analizado algunos indicadores como el perfil del visitante, los alojamientos utilizados o a las actividades que se han llevado a cabo. Los datos, obtenidos a partir de las encuestas realizadas al efecto, han posibilitado una evaluación objetiva y precisa del perfil del turista en este espacio protegido, exponiendo las fortalezas y oportunidades de este territorio y subrayando la valoración afectiva o la fidelidad de los usuarios hacia este espacio protegido.</jats:p>",
+        "DOI": "10.6018/turismo.35.221591",
+        "type": "journal-article",
+        "is-referenced-by-count": 4,
+        "title": [
+          "Estudio de la demanda del turismo en el Parque Nacional y Reserva de la Biosfera de Monfragüe"
+        ],
+        "author": [
+          {
+            "given": "Felipe",
+            "family": "Leco Berrocal",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Ana Beatriz",
+            "family": "Mateos Rodríguez",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Antonio",
+            "family": "Pérez Díaz",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Cuadernos de Turismo"
+        ],
+        "link": [
+          {
+            "URL": "http://revistas.um.es/turismo/article/viewFile/221591/173091",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://revistas.um.es/turismo/article/viewFile/221591/173101",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.6018/turismo.35.221591",
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  4,
+                  30
+                ]
+              ],
+              "date-time": "2022-04-30T00:00:00Z",
+              "timestamp": 1651276800000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "abstract": "<jats:p>Ao praticar o turismo, as pessoas têm a oportunidade de garantir experiências valiosas e transformadoras: as experiências turísticas memoráveis. Além disso, o turismo também é ocasião para a prática da sustentabilidade e respeito ao meio ambiente e todos os seres vivos. Esta pesquisa visa identificar aprendizados a partir das experiências turísticas memoráveis com vistas ao turismo sustentável, e se baseia nas dimensões da experiência turística memorável de Kim (2009). O estudo tem abordagem qualitativa, analisada por meio das respostas de duas perguntas abertas sobre aprendizados, a partir das experiências dos turistas e mudanças no comportamento após a viagem. Em uma amostra de 421 participantes, sendo que 271 respondentes, eles indicaram mudança no comportamento e, destes, 241 descreveram aprendizados. Os aprendizados mais significativos envolveram o autoconhecimento, o interesse por novas culturas, a preocupação com o meio ambiente, a valorização das diferenças socioculturais, as mudanças de comportamento após a experiência turística, o apreço pela novidade e a relevância às pessoas que fazem parte da viagem. A sustentabilidade esteve presente nos depoimentos de muitos respondentes, especialmente com relação ao cuidado com o meio ambiente, preservação da natureza e respeito às diferenças. Palavras-chave: viagens turísticas memoráveis, aprendizados, turismo sustentável.</jats:p>",
+        "DOI": "10.18472/cvt.22n1.2022.1916",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Aprendizados a partir de experiências turísticas memoráveis com vistas ao turismo sustentável"
+        ],
+        "author": [
+          {
+            "given": "Valéria",
+            "family": "Garlet",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Camila Pascotini",
+            "family": "Grellmann",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Lúcia Rejane da Rosa Gama",
+            "family": "Madruga",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Caderno Virtual de Turismo"
+        ],
+        "link": [
+          {
+            "URL": "http://www.ivt.coppe.ufrj.br/caderno/index.php/caderno/article/viewFile/1916/780",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://www.ivt.coppe.ufrj.br/caderno/index.php/caderno/article/viewFile/1916/780",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.18472/cvt.22n1.2022.1916",
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              4,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>Neste trabalho, nos propomos a refletir sobre as especificidades, limitações e desafios inerentes às pesquisas de demanda direcionadas a viajantes interessados em vivenciar experiências de turismo de base comunitária. Tal objetivo teve como inspiração a experiência de uma pesquisa de demanda realizada no âmbito do Projeto de Turismo Comunitário Vale das Conquistas, município de Brumadinho, MG. Os procedimentos metodológicos envolveram o levantamento bibliográfico sobre turismo de base comunitária, segmentação de mercado e perfis de demanda turística e, também, análises de pesquisas secundárias, com vistas ao estabelecimento de parâmetros de investigação que subsidiaram a elaboração do modelo de questionário utilizado para a realização das pesquisas com demanda potencial em localidades turísticas próximas à área de abrangência do projeto. Os resultados estimularam importantes debates sobre os desafios de se realizar pesquisas de demanda potencial para esse público. Ao mesmo tempo, indicaram que os processos de formatação e comercialização de propostas de turismo de base comunitária devem priorizar estratégias voltadas à divulgação em mercados regionais, realização de pesquisas de demanda periódicas e investimento na disponibilização de informações de qualidade aos visitantes.</jats:p>",
+        "DOI": "10.11606/issn.1984-4867.v26i1p38-67",
+        "type": "journal-article",
+        "is-referenced-by-count": 1,
+        "title": [
+          "Pesquisa de Demanda para Turismo de Base Comunitária: desafios à promoção do encontro entre comunidades e viajantes"
+        ],
+        "author": [
+          {
+            "given": "Altair",
+            "family": "Sancho",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Guilherme",
+            "family": "Malta",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Revista Turismo em Análise"
+        ],
+        "link": [
+          {
+            "URL": "https://www.revistas.usp.br/rta/article/download/89160/93329",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.revistas.usp.br/rta/article/download/89160/93329",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.11606/issn.1984-4867.v26i1p38-67",
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              3,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>O artigo apresenta uma análise descritiva da introdução das inovações: produto, processo, organização e comercialização nas micro, pequenas e médias empresas de turismo na cidade de Cuenca (Equador), no período de gestão 2011 e 2012. Foi aplicado um questionário para 90 empresas do setor, com indicadores qualitativos. Os resultados das análises indicaram que as inovações incrementais são mais do que as radicais, principalmente com melhorias no produto e a introdução de novos processos, melhorias nas práticas empresariais de negócios e na incorporação de mecanismos de promoção dentro da comercialização. As inovações incrementais e radicais mostram uma associação com o tamanho da empresa e as vendas anuais.</jats:p>",
+        "DOI": "10.18472/cvt.17n3.2017.1112",
+        "type": "journal-article",
+        "is-referenced-by-count": 5,
+        "title": [
+          "Empresas turísticas y factores de innovación: Evidencias a partir del caso de estudio de Cuenca (Ecuador)"
+        ],
+        "author": [
+          {
+            "given": "Silvana",
+            "family": "Astudillo",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Jose",
+            "family": "Prada-Trigo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Caderno Virtual de Turismo"
+        ],
+        "link": [
+          {
+            "URL": "http://www.ivt.coppe.ufrj.br/caderno/index.php/caderno/article/viewFile/1112/533",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://www.ivt.coppe.ufrj.br/caderno/index.php/caderno/article/viewFile/1112/533",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.18472/cvt.17n3.2017.1112",
+        "published": {
+          "date-parts": [
+            [
+              2018,
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2025,
+                  8,
+                  30
+                ]
+              ],
+              "date-time": "2025-08-30T00:00:00Z",
+              "timestamp": 1756512000000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "abstract": "<jats:p>Experiências virtualizadas de turismo não são um fenômeno novo, haja vista que museus já utilizavam visitas virtuais como estratégia de divulgação e preservação de seus acervos. Contudo, durante a pandemia da COVID-19, observou-se uma ampliação das experiências virtuais em turismo, com a oferta de novos formatos e interações virtuais. Este estudo analisa os diferentes formatos e plataformas de tours virtuais desenvolvidos no Brasil durante o enfrentamento da pandemia (2020-2022) e discute as transformações no período imediatamente após (2023-2024). A análise indica que, durante a pandemia, experiências de acervo virtual e guiamento virtual foram aprimoradas continuamente. Entretanto, no pós-pandemia, as experiências virtuais se consolidaram principalmente em acervos digitais. Iniciativas de guiamento virtual gradualmente descontinuaram seus serviços. Conclui-se que as experiências virtuais de turismo desempenharam um papel importante durante e após o isolamento social. Elas seguem evoluindo para se tornarem complementos ao turismo regular, na organização e antecipação da experiência, especialmente por meio dos acervos virtuais. Seu futuro aponta para uma expansão contínua, impulsionada por avanços tecnológicos que ampliam possibilidades de interação virtual.\nPalavras-chave: Tour virtual; Mobilidades Turísticas; Mobilidades Virtuais; Pandemia; COVID-19. </jats:p>",
+        "DOI": "10.18472/cvt.25n2.2025.2235",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "“Viajando sem passaporte, sem passagem de avião e sem bagagem”",
+          "\"Traveling without a passport, plane ticket, and luggage\": an analysis of virtual tourism experiences",
+          "\"Viajando sin pasaporte, sin billete de avión y sin equipaje\": un análisis de experiencias turísticas virtuales"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-0425-8282",
+            "authenticated-orcid": false,
+            "given": "Bernardo",
+            "family": "De La Vega",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-3367-8243",
+            "authenticated-orcid": false,
+            "given": "Camila Maria dos Santos",
+            "family": "Moraes",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Caderno Virtual de Turismo"
+        ],
+        "link": [
+          {
+            "URL": "https://www.ivt.coppe.ufrj.br/caderno/article/download/2235/915",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.ivt.coppe.ufrj.br/caderno/article/download/2235/915",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.18472/cvt.25n2.2025.2235",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              8,
+              30
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>  O estudo tem como objetivo desenvolver uma análise da pesquisa qualitativa em turismo, sob o ponto de vista de efeitos e mudanças são percebidos no período de pandemia global Covis19, dos instrumentos de coleta de dados, considerando o recorte temporal dos anos 2019 a 2022. Para tanto, utiliza-se os mecanismos de busca em repositórios de programas de pós-graduação em turismo de várias instituições universitárias, incluindo PPGTUR, USP, UFR e UNIVALI. Caracteriza-se como estudo descritivo e exploratório, com abordagem quali-quantitativa. O fluxograma de trabalho se refere à metodologia de análise de conteúdo aplicada para fechamento da categorização dos trabalhos levantados. Constata o uso predominante na pesquisa em turismo voltada para a dimensão qualitativa, que busca o significado e sentidos do fenômeno. Mostra por conseguinte a escolha do instrumento entrevista como mais evidente para os pesquisadores e estudantes de pós-graduação em Turismo. A dimensão do impacto do Covid-19 para as pesquisas em Turismo, onde se pode considerar a problematização na adequação sobre os instrumentos de coletas, tendo alguma reformulação e realizados outros procedimentos para ter continuidade o ato de pesquisar. Conclui que houve um efeito relativamente sensível nas pesquisa, e confirmando o uso e tendência de ser um momento para fortalecer as pesquisas considerando a natureza da abordagem para o além de um método único para o entendimento, interpretação e continuidade da modalidade do estudo em questão. A existência de não somente um, e sim a pluralidade de instrumentos como forma de proporcionar um teor cientifico e um maior consistência às hipóteses levantadas de forma a contribuir essa multiplicidade das formas de coleta de dados.</jats:p>",
+        "DOI": "10.59776/2764-5835.2023.5225",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "ANÁLISE DA PESQUISA QUALITATIVA EM TURISMO: REFLEXÃO SOBRE OS INSTRUMENTOS DE COLETA DE DADOS"
+        ],
+        "author": [
+          {
+            "given": "Mauro Lemuel de Oliveira",
+            "family": "Alexandre",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Márcia Maria Bezerra de",
+            "family": "Sousa",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "REVISTA BRASILEIRA DOS OBSERVATÓRIOS DE TURISMO - ReBOT"
+        ],
+        "link": [
+          {
+            "URL": "https://periodicos.apps.uern.br/index.php/ReBOT/article/download/5225/3795",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://periodicos.apps.uern.br/index.php/ReBOT/article/download/5225/3795",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.59776/2764-5835.2023.5225",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              7,
+              31
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.19137/huellas-2024-2826",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Turismo y movimiento LGBTI+: exploración de prácticas turísticas de personas gays y lesbianas de la ciudad de  La Plata"
+        ],
+        "author": [
+          {
+            "name": "Universidad Nacional de La Plata",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Rocío",
+            "family": "Casiano",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "name": "Argentina.",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Huellas"
+        ],
+        "link": [
+          {
+            "URL": "https://cerac.unlpam.edu.ar/index.php/huellas/article/download/8485/9611",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.19137/huellas-2024-2826",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              8
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2020,
+                  8,
+                  25
+                ]
+              ],
+              "date-time": "2020-08-25T00:00:00Z",
+              "timestamp": 1598313600000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by-nc-sa/4.0"
+          }
+        ],
+        "abstract": "<jats:p>Este artigo apresenta a experiência do Estado do Espírito Santo na obtenção de dados turísticos a partir de informações de uso de telefonia móvel. O avanço tecnológico do setor de comunicação móvel, o aumento nas taxas de penetração nos mercados, sejam estes desenvolvidos ou em desenvolvimento, tornaram os telefones móveis parte da vida cotidiana. Em todo mundo é crescente o número de pesquisas relacionadas ao turismo em que são utilizados dados de telefonia móvel. Neste sentido, o objetivo principal deste estudo é apresentar a metodologia utilizada para a obtenção e análise de dados turísticos, de viagens domésticas, por meio de Big Data através de registros de telefonia móvel no Estado do Espírito Santo, sudeste do Brasil. Para tal, a Secretaria de Estado do Turismo do Espírito Santo firmou um contrato com a empresa Telefônica Data S.A., utilizando a tecnologia denominada “Smart Steps”, para a realização de pesquisas turísticas em 20 municípios e uma análise de todo o estado. Os dados utilizados correspondem a temporada de verão (janeiro) dos anos de 2016 e 2017. Com os resultados será possível auxiliar e orientar a gestão do turismo.</jats:p>",
+        "DOI": "10.11606/issn.1984-4867.v30i3p562-580",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Uso de Dados de Telefonia Móvel para Obtenção de Informações Turísticas"
+        ],
+        "author": [
+          {
+            "given": "Rafael Granvilla",
+            "family": "Oliveira",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8148-956X",
+            "authenticated-orcid": false,
+            "given": "Gutemberg Hespanha",
+            "family": "Brasil",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "David Theodore",
+            "family": "O’Keefe",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Revista Turismo em Análise"
+        ],
+        "link": [
+          {
+            "URL": "https://www.revistas.usp.br/rta/article/download/156428/163002",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.revistas.usp.br/rta/article/download/156428/163002",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.11606/issn.1984-4867.v30i3p562-580",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              8,
+              25
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.25145/j.pasos.2017.15.039",
+        "title": [
+          "El turismo doméstico ¿Demanda potencial de los centros de turismo comunitario en Ecuador?"
+        ],
+        "author": [
+          {
+            "given": "Enrique",
+            "family": "Cabanilla",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Xavier Bolivar",
+            "family": "Lastra Bravo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Juan",
+            "family": "Pazmiño",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2017
+            ]
+          ]
+        },
+        "container-title": [
+          "PASOS Revista de turismo y patrimonio cultural"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.25145/j.pasos.2017.15.039",
+        "is-referenced-by-count": 5
+      },
+      {
+        "abstract": "<jats:p xml:lang=\"es\">El presente trabajo pretende analizar la opinión que los estudiantes universitarios de Turismo tienen respecto a desarrollar su futuro laboral en el área comercial de empresas turísticas, la que más oferta de puestos de trabajo genera en España. En concreto, se pretende conocer cuál es su percepción sobre este tipo de trabajo, tanto desde un punto de vista personal como profesional. Para alcanzar estos objetivos, se ha encuestado a 348 estudiantes de diferentes cursos, de grado y posgrado, que han sido clasificados en función de su interés por trabajar como vendedores en el sector turístico. Los resultados muestran que, en general, la valoración de una futura actividad de tipo comercial es positiva.</jats:p>\n          <jats:p xml:lang=\"en\">The current research intends to analyze the opinion that the tourism university students have regarding to develop their future labor in the commercial management area of tourist companies, the one that more offer of jobs generates in Spain. Specifically, we want to know what the perception of this type of work is, both from a personal and professional point of view. To achieve these objectives, 348 students, from different undergraduate and postgraduate courses, have been surveyed, who have been classified according to their interest in working as sellers in the tourism sector. The results show that, in general, the valuation of a future commercial activity is positive.</jats:p>",
+        "DOI": "10.6018/turismo.43.10",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "La actividad comercial en empresas turísticas. Percepción de los estudiantes de turismo"
+        ],
+        "author": [
+          {
+            "given": "Pedro",
+            "family": "Canales Ronda",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Asunción",
+            "family": "Hernández Fernández",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Cuadernos de Turismo"
+        ],
+        "link": [
+          {
+            "URL": "https://revistas.um.es/turismo/article/download/374781/261941",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://revistas.um.es/turismo/article/download/374781/261951",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://revistas.um.es/turismo/article/download/374781/261941",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.6018/turismo.43.10",
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              5,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2025,
+                  6,
+                  24
+                ]
+              ],
+              "date-time": "2025-06-24T00:00:00Z",
+              "timestamp": 1750723200000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by-nc-sa/4.0"
+          }
+        ],
+        "abstract": "<jats:p>Diante do exposto, parte-se da seguinte problemática: como está o atual cenário sobre a interseção entre a governança de dados, soberania digital, capitalismo de dados e turismo? Para apresentar o cenário sobre a interseção entre a governança de dados, soberania digital, capitalismo de dados e turismo, foi realizada uma revisão sistemática de literatura em artigos científicos disponíveis nas bases de dados Scielo, Science Direct, Web of Science e Scopus, no período 2010 a 2024. A partir do cenário encontrado buscou-se identificar desafios e oportunidades na governança de dados, soberania digital e capitalismo de dados no setor de turismo. Isso envolve destacar melhores práticas e identificar áreas de melhoria para consolidar a soberania digital no turismo. Ao analisar a transformação do colonialismo histórico para as atuais práticas digitais, enfatiza-se a importância do debate para uma governança de dados que proteja contra a exploração digital, respeitando as liberdades individuais e que promova a inclusão por meio da tecnologia. Tudo isso em um contexto marcado pelo capitalismo de dados.</jats:p>",
+        "DOI": "10.59776/2764-5835.2025.7200",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Governança de dados e soberania digital : O turismo na era do capitalismo  de dados"
+        ],
+        "author": [
+          {
+            "family": "Lucivan Macena de Carvalho",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "family": "Sarah Marroni Minasi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "REVISTA BRASILEIRA DOS OBSERVATÓRIOS DE TURISMO - ReBOT"
+        ],
+        "link": [
+          {
+            "URL": "https://periodicos.apps.uern.br/index.php/ReBOT/article/download/7200/4860",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://periodicos.apps.uern.br/index.php/ReBOT/article/download/7200/4860",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.59776/2764-5835.2025.7200",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              6,
+              24
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>Este trabajo analiza el rendimiento de la industria turística de Tanzania, que depende de la escena turística patrimonio natural recursos naturales en particular mediante la evaluación de la tendencia y la previsión de la demanda turística internacional. El número de llegadas de turistas internacionales en Tanzania se utiliza como aproximación para medir la demanda turística internacional. El uso de los datos para el período de 2001q1- 2010q4 y utilizando el modelo ARIMA, el estudio afirma que la demanda turística internacional en Tanzania está creciendo aunque de muy bajo ritmo de alrededor de 1% por año. Esto es menos que el crecimiento promedio mundial que se ha informado por la Organización Mundial del Turismo (OMT) en 2012 para llegar a 5.4% anual. Por otra parte, la demanda turística internacional Tanzania es cada vez menos competitiva y ha estado fluctuando con los años. Así, para obtener lo suficiente del mundo crece la demanda turística internacional el desarrollo de la escena artificial turismo para complementar el patrimonio natural y el desarrollo de nuevos productos turísticos se debe dar más atención en el desarrollo de la industria turística de Tanzania. </jats:p>",
+        "DOI": "10.1344/ara.v5i1.19059",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Análisis de del Rendimiento de la Demanda del Turismo Internacional en Tanzania"
+        ],
+        "author": [
+          {
+            "given": "Benson Otieno",
+            "family": "Ndiege",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Ara: Revista de Investigación en Turismo"
+        ],
+        "link": [
+          {
+            "URL": "https://revistes.ub.edu/index.php/ara/article/download/19059/21537",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://revistes.ub.edu/index.php/ara/article/download/19059/21537",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.1344/ara.v5i1.19059",
+        "published": {
+          "date-parts": [
+            [
+              2017,
+              5,
+              15
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2025,
+                  11,
+                  12
+                ]
+              ],
+              "date-time": "2025-11-12T00:00:00Z",
+              "timestamp": 1762905600000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "abstract": "<jats:p>O presente artigo, ao inicialmente apresentar pesquisas que promovem o diálogo teórico entre o turismo e os Estudos Culturais, busca amplificar essa interlocução ao refletir sobre os conceitos de Pedagogias Turísticas do Turismo e Pedagogias Furtivas do Turismo, considerando a proposta turística da cidade de Gramado (RS). Tomam-se como objeto de análise os atrativos Praça das Etnias e Rua Coberta, especialmente informações veiculadas pelas placas interativas neles instaladas e avaliações na plataforma de viagens TripAdvisor. Dentre os achados transitórios advindos da bricolagem metodológica empreendida nesta pesquisa, destaca-se a profusão de pedagogias disseminadas aos turistas, reforçando as particularidades europeias e os grandes eventos desse destino, a fim de asseverar sua atratividade e tacitamente instrumentalizar os modos de vivenciar a atividade turística, em consonância a certos preceitos e manifestações características da contemporaneidade.</jats:p>",
+        "DOI": "10.51359/2525-7668.2025.267447",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Turismo e Estudos Culturais em conexão: uma análise da cidade de Gramado por meio das pedagogias turísticas do destino e pedagogias furtivas do turismo",
+          "Tourism and Cultural Studies in connection: an analysis of the city of Gramado through destination tourism pedagogies and stealth tourism pedagogies",
+          "Turismo y Estudios Culturales en conexión: un análisis de la ciudad de gramado a través de las pedagogías turísticas del destino y las pedagogías sigilosas del turismo"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-0274-6338",
+            "authenticated-orcid": false,
+            "given": "Manoela",
+            "family": "Barbacovi",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7024-6116",
+            "authenticated-orcid": false,
+            "given": "Rodrigo Lemos",
+            "family": "Simões",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Interritórios"
+        ],
+        "link": [
+          {
+            "URL": "https://periodicos.ufpe.br/revistas/interritorios/article/download/267447/50729",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://periodicos.ufpe.br/revistas/interritorios/article/download/267447/50729",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.51359/2525-7668.2025.267447",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              11,
+              12
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2020,
+                  5,
+                  10
+                ]
+              ],
+              "date-time": "2020-05-10T00:00:00Z",
+              "timestamp": 1589068800000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "abstract": "<jats:p>Este artigo, resultado de pesquisa de cunho exploratório bibliográfico, tem como objeto de estudo o conceito de Turismo Pedagógico (TP) depreendido de artigos publicados em periódicos científicos brasileiros e/ou apresentados em eventos científicos consolidados na área do Turismo, no período de 2005 a 2017. Com uma abordagem hermenêutica, focaliza relações conceituais que emergem da análise desse binômio, considerando o fato de «turismo» configurar-se como termo nuclear da expressão. Busca assim responder à questão: Na adjetivação do turismo como pedagógico, que concepções de turismo e que pressupostos epistemológico-pedagógicos estariam aí subjacentes? A análise textual leva a uma discussão conceitual sobre a própria denominação da atividade no âmbito escolar, trazendo à reflexão, na relação binomial, o caráter contingencial do pedagógico ou este como característica substantiva do turismo.</jats:p>",
+        "DOI": "10.14198/inturi2020.19.07",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Turismo pedagógico ou Atividade pedagógica pelo turismo? O binômio “turismo pedagógico”: concepções de turismo e pressupostos epistemológico-pedagógicos subjacentes"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-0439-4225",
+            "authenticated-orcid": false,
+            "given": "Francielle",
+            "family": "De Lima",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-1720-4523",
+            "authenticated-orcid": false,
+            "given": "Marcia Maria",
+            "family": "Cappellano Dos Santos",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0129-7761",
+            "authenticated-orcid": false,
+            "given": "Jose Carlos",
+            "family": "Köche",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Investigaciones Turísticas"
+        ],
+        "link": [
+          {
+            "URL": "http://rua.ua.es/dspace/bitstream/10045/106754/6/Investigaciones-Turisticas_19_07.pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://rua.ua.es/dspace/bitstream/10045/106754/6/Investigaciones-Turisticas_19_07.pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.14198/inturi2020.19.07",
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              5,
+              10
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  5,
+                  4
+                ]
+              ],
+              "date-time": "2026-05-04T00:00:00Z",
+              "timestamp": 1777852800000
+            },
+            "content-version": "unspecified",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0"
+          }
+        ],
+        "abstract": "<jats:p>Este artigo examina a aplicação da análise preditiva na gestão de pequenos negócios, com ênfase na previsão de demanda como instrumento para a redução de desperdícios, a prevenção de rupturas de estoque e a melhoria da eficiência operacional. A pesquisa adota uma abordagem qualitativa, exploratória e aplicada, fundamentada em revisão bibliográfica sobre Business Analytics, séries temporais, machine learning, gestão de estoques, safety stock e ajustes gerenciais em previsões. Discute-se como restaurantes, varejos locais e empresas de serviços podem utilizar dados transacionais, sistemas POS, planilhas e métodos estatísticos acessíveis para qualificar decisões de compra, produção, reposição e alocação de pessoal. Conclui-se que previsões integradas a custos, sazonalidade, confiabilidade de suprimento e julgamento gerencial controlado ampliam a precisão decisória e reduzem improvisações operacionais.</jats:p>",
+        "DOI": "10.51473/rcmos.v1i1.2026.2305",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Análise preditiva na gestão de pequenos negócios: previsão de demanda, redução de desperdícios e otimização operacional"
+        ],
+        "author": [
+          {
+            "given": "José Cordeiro Pereira de",
+            "family": "Sá",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "RCMOS - Revista Científica Multidisciplinar O Saber"
+        ],
+        "link": [
+          {
+            "URL": "https://submissoesrevistarcmos.com.br/rcmos/article/download/2305/5266",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://submissoesrevistarcmos.com.br/rcmos/article/download/2305/5264",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.51473/rcmos.v1i1.2026.2305",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>Este artigo tem como objetivo avaliar os impactos sobre o mercado de trabalho, em doze atividades turísticas em seis municípios da Região Metropolitana da Grande Vitória-ES, a partir da estimação de coeficientes de demanda.A metodologia usada sugere o uso de indicadores do mercado de trabalho como um meio para avaliar estes impactos a partir da combinação de dados primários originais e estatísticas oficiais. Suas principais contribuições para o estágio atual das pesquisas acadêmicas são a proposta de delimitação de oferta turística compatível com a definição da Organização Mundial do Turismo e o próprio ineditismo da pesquisa de campo para estimação da participação do consumo turístico em relação ao total da oferta turística no âmbito municipal.</jats:p>",
+        "DOI": "10.11606/issn.1984-4867.v26i3p518-540",
+        "type": "journal-article",
+        "is-referenced-by-count": 1,
+        "title": [
+          "Impactos do Turismo sobre o Emprego na Região Metropolitana de Vitória-ES: uma aplicação de coeficientes de demanda"
+        ],
+        "author": [
+          {
+            "given": "Eduardo Reis",
+            "family": "Araujo",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Leandro de Souza",
+            "family": "Lino",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Paulo Henrique Assis",
+            "family": "Feitosa",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Revista Turismo em Análise"
+        ],
+        "link": [
+          {
+            "URL": "https://www.revistas.usp.br/rta/article/download/89494/107460",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://www.revistas.usp.br/rta/article/download/89494/107460",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.11606/issn.1984-4867.v26i3p518-540",
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              12,
+              28
+            ]
+          ]
+        }
+      },
+      {
+        "abstract": "<jats:p>A região do Baixo Rio Branco está localizada ao sul do município de Caracaraí, no estado de Roraima, Brasil, onde há mais de uma década vem se desenvolvendo atividades de turismo de pesca, dentro da Área de Proteção Ambiental (APA) Xeriuini. A Vila Terra Preta está inserida nessa APA e tem seus moradores contratados para trabalharem como guias de pesca na atividade turística. Este estudo tem como objetivo: analisar, sob a ótica da comunidade de Vila Terra Preta, as interferências da atividade de turismo de pesca na região do Baixo Rio Branco, município de Caracaraí. Fez-se uso de questionário como instrumento de pesquisa exploratória com abordagem quantitativa e qualitativa, chegando a resultados que mostram interferências positivas quanto à geração de empregos e complemento de renda, mesmo que esses postos de trabalhos sejam temporários. Mas, por outro lado interferências prejudiciais à população de peixes devido aos equipamentos usados por turistas/pescadores, percebidas por alguns moradores. Também o turismo não tem contribuído para melhorias na infraestrutura da comunidade e em relação à gestão os entrevistados consideram-se excluídos dos processos de decisão e participação na organização da atividade turística.</jats:p>",
+        "DOI": "10.18472/cvt.16n2.2016.1164",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Turismo de base comunitária: análise quanto às interferências do turismo de pesca no baixo Rio Branco, Roraima, Brasil"
+        ],
+        "author": [
+          {
+            "given": "Luciana De Souza",
+            "family": "Vitório",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Silvio Luiz Gonçalves",
+            "family": "Vianna",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Caderno Virtual de Turismo"
+        ],
+        "link": [
+          {
+            "URL": "http://www.ivt.coppe.ufrj.br/caderno/index.php/caderno/article/viewFile/1164/482",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "http://www.ivt.coppe.ufrj.br/caderno/index.php/caderno/article/viewFile/1164/482",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.18472/cvt.16n2.2016.1164",
+        "published": {
+          "date-parts": [
+            [
+              2016,
+              11,
+              5
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 20,
+    "query": {
+      "start-index": 0,
+      "search-terms": null
+    }
+  }
+}

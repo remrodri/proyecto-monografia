@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="960" viewBox="0 0 1800 960">
+  <rect width="1800" height="960" fill="#ffffff"/>
+  <style>.title{font:700 34px Arial;fill:#17324d}.head{font:700 20px Arial;fill:#17324d}.text{font:17px Arial;fill:#243746}.note{font:16px Arial;fill:#4d6172}.a{fill:#e8f2fb;stroke:#3973a5;stroke-width:3}.b{fill:#eaf6ee;stroke:#3f8053;stroke-width:3}.c{fill:#fff1cf;stroke:#b47b12;stroke-width:3}.line{stroke:#607b8b;stroke-width:5;fill:none}.arrow{fill:#607b8b}</style>
+  <text x="900" y="58" text-anchor="middle" class="title">Trazabilidad desde el resultado hasta el aprendizaje</text>
+  <rect x="70" y="180" width="240" height="180" rx="22" class="a"/><text x="190" y="230" text-anchor="middle" class="head">KR</text><text x="190" y="275" text-anchor="middle" class="text"><tspan x="190">Resultado y meta</tspan><tspan x="190" dy="28">del ciclo</tspan></text>
+  <rect x="350" y="180" width="240" height="180" rx="22" class="b"/><text x="470" y="230" text-anchor="middle" class="head">Evidencia</text><text x="470" y="275" text-anchor="middle" class="text"><tspan x="470">KPI · tendencia</tspan><tspan x="470" dy="28">predicción</tspan></text>
+  <rect x="630" y="180" width="240" height="180" rx="22" class="c"/><text x="750" y="230" text-anchor="middle" class="head">Señal</text><text x="750" y="275" text-anchor="middle" class="text"><tspan x="750">Brecha · riesgo</tspan><tspan x="750" dy="28">suficiencia</tspan></text>
+  <rect x="910" y="180" width="240" height="180" rx="22" class="a"/><text x="1030" y="230" text-anchor="middle" class="head">Iniciativa</text><text x="1030" y="275" text-anchor="middle" class="text"><tspan x="1030">Hipótesis de</tspan><tspan x="1030" dy="28">acción priorizada</tspan></text>
+  <rect x="1190" y="180" width="240" height="180" rx="22" class="b"/><text x="1310" y="230" text-anchor="middle" class="head">Decisión humana</text><text x="1310" y="275" text-anchor="middle" class="text"><tspan x="1310">Mantener · ajustar</tspan><tspan x="1310" dy="28">detener · escalar</tspan></text>
+  <rect x="1470" y="180" width="240" height="180" rx="22" class="c"/><text x="1590" y="230" text-anchor="middle" class="head">Aprendizaje</text><text x="1590" y="275" text-anchor="middle" class="text"><tspan x="1590">Check-in y</tspan><tspan x="1590" dy="28">retrospectiva</tspan></text>
+  <path d="M310 270H350 M590 270H630 M870 270H910 M1150 270H1190 M1430 270H1470" class="line"/>
+  <polygon points="350,270 330,258 330,282" class="arrow"/><polygon points="630,270 610,258 610,282" class="arrow"/><polygon points="910,270 890,258 890,282" class="arrow"/><polygon points="1190,270 1170,258 1170,282" class="arrow"/><polygon points="1470,270 1450,258 1450,282" class="arrow"/>
+  <path d="M1590 360V520H190V360" class="line"/><polygon points="190,360 178,380 202,380" class="arrow"/>
+  <rect x="360" y="610" width="1080" height="140" rx="24" class="a"/><text x="900" y="655" text-anchor="middle" class="head">Guardrails en todas las etapas</text><text x="900" y="700" text-anchor="middle" class="text">Capacidad · margen · seguridad · calidad · privacidad · evidencia vigente</text>
+  <text x="900" y="880" text-anchor="middle" class="note">Nota. Elaboración propia. Una señal inicia revisión; no ejecuta decisiones automáticas.</text>
+</svg>

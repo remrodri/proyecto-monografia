@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#ffffff"/>
+  <style>
+    .title{font:700 34px Arial;fill:#18324a}.level{font:700 25px Arial;fill:#18324a}.txt{font:20px Arial;fill:#263746}.box{fill:#f3f7fa;stroke:#56788f;stroke-width:3;rx:16}.core{fill:#dceaf3;stroke:#18324a;stroke-width:4;rx:18}.line{stroke:#56788f;stroke-width:4;fill:none}.note{font:18px Arial;fill:#465d6c}
+  </style>
+  <text x="800" y="52" text-anchor="middle" class="title">Árbol de problemas</text>
+  <text x="80" y="155" class="level">EFECTOS POTENCIALES</text>
+  <rect x="120" y="185" width="400" height="125" class="box"/><text x="320" y="225" text-anchor="middle" class="txt">Comparación limitada del desempeño</text><text x="320" y="258" text-anchor="middle" class="txt">entre productos, periodos y salidas</text><text x="320" y="291" text-anchor="middle" class="txt">bajo reglas consistentes</text>
+  <rect x="600" y="185" width="400" height="125" class="box"/><text x="800" y="225" text-anchor="middle" class="txt">Menor capacidad para identificar</text><text x="800" y="258" text-anchor="middle" class="txt">salidas que requieren promoción,</text><text x="800" y="291" text-anchor="middle" class="txt">ajuste o seguimiento</text>
+  <rect x="1080" y="185" width="400" height="125" class="box"/><text x="1280" y="225" text-anchor="middle" class="txt">Dificultad para anticipar demanda</text><text x="1280" y="258" text-anchor="middle" class="txt">y relacionarla con la capacidad</text><text x="1280" y="291" text-anchor="middle" class="txt">planificada de cada salida</text>
+  <line x1="320" y1="310" x2="320" y2="390" class="line"/><line x1="800" y1="310" x2="800" y2="390" class="line"/><line x1="1280" y1="310" x2="1280" y2="390" class="line"/><line x1="320" y1="390" x2="1280" y2="390" class="line"/><line x1="800" y1="390" x2="800" y2="430" class="line"/>
+  <rect x="315" y="430" width="970" height="145" class="core"/><text x="800" y="472" text-anchor="middle" class="level">PROBLEMA CENTRAL</text><text x="800" y="515" text-anchor="middle" class="txt">La información generada por reservas y productos turísticos no se transforma</text><text x="800" y="548" text-anchor="middle" class="txt">sistemáticamente en indicadores descriptivos ni estimaciones predictivas que apoyen la planificación.</text>
+  <line x1="800" y1="575" x2="800" y2="640" class="line"/><line x1="320" y1="640" x2="1280" y2="640" class="line"/><line x1="320" y1="640" x2="320" y2="690" class="line"/><line x1="800" y1="640" x2="800" y2="690" class="line"/><line x1="1280" y1="640" x2="1280" y2="690" class="line"/>
+  <text x="80" y="665" class="level">CAUSAS DIRECTAS</text>
+  <rect x="120" y="690" width="400" height="150" class="box"/><text x="320" y="732" text-anchor="middle" class="txt">Modelo de información incompleto:</text><text x="320" y="765" text-anchor="middle" class="txt">salida implícita, fechas en texto</text><text x="320" y="798" text-anchor="middle" class="txt">y capacidad no registrada</text>
+  <rect x="600" y="690" width="400" height="150" class="box"/><text x="800" y="732" text-anchor="middle" class="txt">Procesamiento analítico disperso:</text><text x="800" y="765" text-anchor="middle" class="txt">reglas e indicadores sin una</text><text x="800" y="798" text-anchor="middle" class="txt">capa centralizada</text>
+  <rect x="1080" y="690" width="400" height="150" class="box"/><text x="1280" y="732" text-anchor="middle" class="txt">Capacidad predictiva ausente:</text><text x="1280" y="765" text-anchor="middle" class="txt">historial insuficiente y sin proceso</text><text x="1280" y="798" text-anchor="middle" class="txt">de estimación por salida</text>
+  <text x="800" y="930" text-anchor="middle" class="note">Nota. Elaboración propia. Los efectos se expresan como limitaciones potenciales del sistema de información, no como impactos empresariales medidos.</text>
+</svg>

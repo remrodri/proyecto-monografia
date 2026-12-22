@@ -1,0 +1,405 @@
+- generic [ref=f10e1]:
+  - generic [ref=f10e6]:
+    - generic [ref=f10e8]:
+      - button "open drawer" [ref=f10e10] [cursor=pointer]
+      - separator [ref=f10e13]
+      - list [ref=f10e14]:
+        - button "En este modulo puedes gestionar el personal registrado de la operadora que incluye administradores, operadores de venta, guias de turismo" [ref=f10e15] [cursor=pointer]
+        - paragraph [ref=f10e20]: Personal
+      - separator [ref=f10e21]
+      - list [ref=f10e22]:
+        - button "En este modulo puedes crear y gestionar los paquetes turisticos registrados, tambien gestionar su disponibilidad y sus fechas disponibles" [ref=f10e23] [cursor=pointer]
+        - paragraph [ref=f10e28]: Paquetes
+        - button "En este modulo puedes gestionar los tipos de tour registrados" [ref=f10e29] [cursor=pointer]
+        - paragraph [ref=f10e36]: Tipos
+        - button "En este modulo puedes crear nuevos destinos turisticos y gestionar los destinos existentes" [ref=f10e37] [cursor=pointer]
+        - paragraph [ref=f10e42]: Destinos
+        - button "En este modulo puedes crear, gestionar y buscar las reservas registradas, ademas puedes gestionar pagos y cancelaciones de los mismos" [ref=f10e43] [cursor=pointer]
+        - paragraph [ref=f10e48]: Reservas
+      - separator [ref=f10e49]
+      - list [ref=f10e50]:
+        - button "En este modulo puedes crear, gestionar y buscar los turistas registrados" [active] [ref=f10e51] [cursor=pointer]
+        - paragraph [ref=f10e56]: Turistas
+      - separator [ref=f10e57]
+      - list [ref=f10e58]:
+        - button "En este modulo puedes visualizar reportes sobre datos relevantes de la operadora de turismo" [ref=f10e59] [cursor=pointer]
+        - paragraph [ref=f10e64]: Reportes
+      - separator [ref=f10e284]
+      - list [ref=f10e285]:
+        - button "En este módulo puedes consultar la planificación comercial y operativa de salidas turísticas con analítica descriptiva y predictiva" [ref=f10e286] [cursor=pointer]
+        - paragraph [ref=f10e292]: Analítica
+    - generic [ref=f10e65]:
+      - banner [ref=f10e67]:
+        - generic [ref=f10e68]:
+          - generic [ref=f10e69]:
+            - generic [ref=f10e70]: MARÍA FERNANDA QUIROGA SALAZAR
+            - generic [aria-hidden] [ref=f10e71]: MARÍA FERNANDA QUIROGA SALAZAR
+          - button [ref=f10e73] [cursor=pointer]
+      - generic [ref=f10e971]:
+        - generic [ref=f10e974]:
+          - heading "_" [level=4] [ref=f10e975]
+          - generic [ref=f10e979]:
+            - generic: Nombre o documento
+            - generic [ref=f10e980]:
+              - textbox "Nombre o documento" [ref=f10e981]
+              - button [ref=f10e984] [cursor=pointer]
+              - group [aria-hidden]:
+                - generic: Nombre o documento
+        - generic [ref=f10e988]:
+          - generic [ref=f10e990]:
+            - paragraph [ref=f10e991]: Documento
+            - paragraph [ref=f10e992]: Nombre
+            - paragraph [ref=f10e993]: Edad
+            - paragraph [ref=f10e994]: Viajes realizados
+          - generic [ref=f10e995]:
+            - generic [ref=f10e998]:
+              - generic [ref=f10e999]:
+                - generic [ref=f10e1000]: 1. SIM-CI-FF60B02C9A7D
+                - paragraph [ref=f10e1002]: Turista Simulado Registro FF60B02C9A7D
+                - paragraph [ref=f10e1004]: "0"
+                - paragraph [ref=f10e1006]: "1"
+              - button "more" [ref=f10e1008] [cursor=pointer]
+            - generic [ref=f10e1013]:
+              - generic [ref=f10e1014]:
+                - generic [ref=f10e1015]: 2. SIM-CI-EAB38764FF59
+                - paragraph [ref=f10e1017]: Turista Simulado Registro EAB38764FF59
+                - paragraph [ref=f10e1019]: "0"
+                - paragraph [ref=f10e1021]: "1"
+              - button "more" [ref=f10e1023] [cursor=pointer]
+            - generic [ref=f10e1028]:
+              - generic [ref=f10e1029]:
+                - generic [ref=f10e1030]: 3. SIM-CI-E17A11F0923E
+                - paragraph [ref=f10e1032]: Turista Simulado Registro E17A11F0923E
+                - paragraph [ref=f10e1034]: "0"
+                - paragraph [ref=f10e1036]: "1"
+              - button "more" [ref=f10e1038] [cursor=pointer]
+            - generic [ref=f10e1043]:
+              - generic [ref=f10e1044]:
+                - generic [ref=f10e1045]: 4. SIM-CI-DB074957BB9F
+                - paragraph [ref=f10e1047]: Turista Simulado Registro DB074957BB9F
+                - paragraph [ref=f10e1049]: "0"
+                - paragraph [ref=f10e1051]: "1"
+              - button "more" [ref=f10e1053] [cursor=pointer]
+            - generic [ref=f10e1058]:
+              - generic [ref=f10e1059]:
+                - generic [ref=f10e1060]: 5. SIM-CI-DA62D299EFEB
+                - paragraph [ref=f10e1062]: Turista Simulado Registro DA62D299EFEB
+                - paragraph [ref=f10e1064]: "0"
+                - paragraph [ref=f10e1066]: "1"
+              - button "more" [ref=f10e1068] [cursor=pointer]
+            - generic [ref=f10e1073]:
+              - generic [ref=f10e1074]:
+                - generic [ref=f10e1075]: 6. SIM-CI-D48ABFDB8E93
+                - paragraph [ref=f10e1077]: Turista Simulado Registro D48ABFDB8E93
+                - paragraph [ref=f10e1079]: "0"
+                - paragraph [ref=f10e1081]: "1"
+              - button "more" [ref=f10e1083] [cursor=pointer]
+            - generic [ref=f10e1088]:
+              - generic [ref=f10e1089]:
+                - generic [ref=f10e1090]: 7. SIM-CI-CE6DBB528B32
+                - paragraph [ref=f10e1092]: Turista Simulado Registro CE6DBB528B32
+                - paragraph [ref=f10e1094]: "0"
+                - paragraph [ref=f10e1096]: "1"
+              - button "more" [ref=f10e1098] [cursor=pointer]
+            - generic [ref=f10e1103]:
+              - generic [ref=f10e1104]:
+                - generic [ref=f10e1105]: 8. SIM-CI-C3D431A5C509
+                - paragraph [ref=f10e1107]: Turista Simulado Registro C3D431A5C509
+                - paragraph [ref=f10e1109]: "0"
+                - paragraph [ref=f10e1111]: "1"
+              - button "more" [ref=f10e1113] [cursor=pointer]
+            - generic [ref=f10e1118]:
+              - generic [ref=f10e1119]:
+                - generic [ref=f10e1120]: 9. SIM-CI-C0A026DCDA2E
+                - paragraph [ref=f10e1122]: Turista Simulado Registro C0A026DCDA2E
+                - paragraph [ref=f10e1124]: "0"
+                - paragraph [ref=f10e1126]: "1"
+              - button "more" [ref=f10e1128] [cursor=pointer]
+            - generic [ref=f10e1133]:
+              - generic [ref=f10e1134]:
+                - generic [ref=f10e1135]: 10. SIM-CI-BBCDE69186F9
+                - paragraph [ref=f10e1137]: Turista Simulado Registro BBCDE69186F9
+                - paragraph [ref=f10e1139]: "0"
+                - paragraph [ref=f10e1141]: "1"
+              - button "more" [ref=f10e1143] [cursor=pointer]
+            - generic [ref=f10e1148]:
+              - generic [ref=f10e1149]:
+                - generic [ref=f10e1150]: 11. SIM-CI-BB6CED7614C9
+                - paragraph [ref=f10e1152]: Turista Simulado Registro BB6CED7614C9
+                - paragraph [ref=f10e1154]: "0"
+                - paragraph [ref=f10e1156]: "1"
+              - button "more" [ref=f10e1158] [cursor=pointer]
+            - generic [ref=f10e1163]:
+              - generic [ref=f10e1164]:
+                - generic [ref=f10e1165]: 12. SIM-CI-B3ED63498DC5
+                - paragraph [ref=f10e1167]: Turista Simulado Registro B3ED63498DC5
+                - paragraph [ref=f10e1169]: "0"
+                - paragraph [ref=f10e1171]: "1"
+              - button "more" [ref=f10e1173] [cursor=pointer]
+            - generic [ref=f10e1178]:
+              - generic [ref=f10e1179]:
+                - generic [ref=f10e1180]: 13. SIM-CI-A6468F53935A
+                - paragraph [ref=f10e1182]: Turista Simulado Registro A6468F53935A
+                - paragraph [ref=f10e1184]: "0"
+                - paragraph [ref=f10e1186]: "1"
+              - button "more" [ref=f10e1188] [cursor=pointer]
+            - generic [ref=f10e1193]:
+              - generic [ref=f10e1194]:
+                - generic [ref=f10e1195]: 14. SIM-CI-A2660D36A5CD
+                - paragraph [ref=f10e1197]: Turista Simulado Registro A2660D36A5CD
+                - paragraph [ref=f10e1199]: "0"
+                - paragraph [ref=f10e1201]: "1"
+              - button "more" [ref=f10e1203] [cursor=pointer]
+            - generic [ref=f10e1208]:
+              - generic [ref=f10e1209]:
+                - generic [ref=f10e1210]: 15. SIM-CI-9E46C883C180
+                - paragraph [ref=f10e1212]: Turista Simulado Registro 9E46C883C180
+                - paragraph [ref=f10e1214]: "0"
+                - paragraph [ref=f10e1216]: "1"
+              - button "more" [ref=f10e1218] [cursor=pointer]
+            - generic [ref=f10e1223]:
+              - generic [ref=f10e1224]:
+                - generic [ref=f10e1225]: 16. SIM-CI-9D177FF0EE02
+                - paragraph [ref=f10e1227]: Turista Simulado Registro 9D177FF0EE02
+                - paragraph [ref=f10e1229]: "0"
+                - paragraph [ref=f10e1231]: "1"
+              - button "more" [ref=f10e1233] [cursor=pointer]
+            - generic [ref=f10e1238]:
+              - generic [ref=f10e1239]:
+                - generic [ref=f10e1240]: 17. SIM-CI-94A06EDE82F3
+                - paragraph [ref=f10e1242]: Turista Simulado Registro 94A06EDE82F3
+                - paragraph [ref=f10e1244]: "0"
+                - paragraph [ref=f10e1246]: "1"
+              - button "more" [ref=f10e1248] [cursor=pointer]
+            - generic [ref=f10e1253]:
+              - generic [ref=f10e1254]:
+                - generic [ref=f10e1255]: 18. SIM-CI-6F80DA8CF635
+                - paragraph [ref=f10e1257]: Turista Simulado Registro 6F80DA8CF635
+                - paragraph [ref=f10e1259]: "0"
+                - paragraph [ref=f10e1261]: "1"
+              - button "more" [ref=f10e1263] [cursor=pointer]
+            - generic [ref=f10e1268]:
+              - generic [ref=f10e1269]:
+                - generic [ref=f10e1270]: 19. SIM-CI-6DEC95198FDF
+                - paragraph [ref=f10e1272]: Turista Simulado Registro 6DEC95198FDF
+                - paragraph [ref=f10e1274]: "0"
+                - paragraph [ref=f10e1276]: "1"
+              - button "more" [ref=f10e1278] [cursor=pointer]
+            - generic [ref=f10e1283]:
+              - generic [ref=f10e1284]:
+                - generic [ref=f10e1285]: 20. SIM-CI-6BC314F1976B
+                - paragraph [ref=f10e1287]: Turista Simulado Registro 6BC314F1976B
+                - paragraph [ref=f10e1289]: "0"
+                - paragraph [ref=f10e1291]: "1"
+              - button "more" [ref=f10e1293] [cursor=pointer]
+            - generic [ref=f10e1298]:
+              - generic [ref=f10e1299]:
+                - generic [ref=f10e1300]: 21. SIM-CI-67283CA5D471
+                - paragraph [ref=f10e1302]: Turista Simulado Registro 67283CA5D471
+                - paragraph [ref=f10e1304]: "0"
+                - paragraph [ref=f10e1306]: "1"
+              - button "more" [ref=f10e1308] [cursor=pointer]
+            - generic [ref=f10e1313]:
+              - generic [ref=f10e1314]:
+                - generic [ref=f10e1315]: 22. SIM-CI-60155FA9D998
+                - paragraph [ref=f10e1317]: Turista Simulado Registro 60155FA9D998
+                - paragraph [ref=f10e1319]: "0"
+                - paragraph [ref=f10e1321]: "1"
+              - button "more" [ref=f10e1323] [cursor=pointer]
+            - generic [ref=f10e1328]:
+              - generic [ref=f10e1329]:
+                - generic [ref=f10e1330]: 23. SIM-CI-5F8994ADE78E
+                - paragraph [ref=f10e1332]: Turista Simulado Registro 5F8994ADE78E
+                - paragraph [ref=f10e1334]: "0"
+                - paragraph [ref=f10e1336]: "1"
+              - button "more" [ref=f10e1338] [cursor=pointer]
+            - generic [ref=f10e1343]:
+              - generic [ref=f10e1344]:
+                - generic [ref=f10e1345]: 24. SIM-CI-59FE376C1963
+                - paragraph [ref=f10e1347]: Turista Simulado Registro 59FE376C1963
+                - paragraph [ref=f10e1349]: "0"
+                - paragraph [ref=f10e1351]: "1"
+              - button "more" [ref=f10e1353] [cursor=pointer]
+            - generic [ref=f10e1358]:
+              - generic [ref=f10e1359]:
+                - generic [ref=f10e1360]: 25. SIM-CI-539F9CB4F121
+                - paragraph [ref=f10e1362]: Turista Simulado Registro 539F9CB4F121
+                - paragraph [ref=f10e1364]: "0"
+                - paragraph [ref=f10e1366]: "1"
+              - button "more" [ref=f10e1368] [cursor=pointer]
+            - generic [ref=f10e1373]:
+              - generic [ref=f10e1374]:
+                - generic [ref=f10e1375]: 26. SIM-CI-4B15A2E2CBD6
+                - paragraph [ref=f10e1377]: Turista Simulado Registro 4B15A2E2CBD6
+                - paragraph [ref=f10e1379]: "0"
+                - paragraph [ref=f10e1381]: "1"
+              - button "more" [ref=f10e1383] [cursor=pointer]
+            - generic [ref=f10e1388]:
+              - generic [ref=f10e1389]:
+                - generic [ref=f10e1390]: 27. SIM-CI-49F2A16EA3DC
+                - paragraph [ref=f10e1392]: Turista Simulado Registro 49F2A16EA3DC
+                - paragraph [ref=f10e1394]: "0"
+                - paragraph [ref=f10e1396]: "1"
+              - button "more" [ref=f10e1398] [cursor=pointer]
+            - generic [ref=f10e1403]:
+              - generic [ref=f10e1404]:
+                - generic [ref=f10e1405]: 28. SIM-CI-47CCEB6EF1CA
+                - paragraph [ref=f10e1407]: Turista Simulado Registro 47CCEB6EF1CA
+                - paragraph [ref=f10e1409]: "0"
+                - paragraph [ref=f10e1411]: "1"
+              - button "more" [ref=f10e1413] [cursor=pointer]
+            - generic [ref=f10e1418]:
+              - generic [ref=f10e1419]:
+                - generic [ref=f10e1420]: 29. SIM-CI-479E33AD50F2
+                - paragraph [ref=f10e1422]: Turista Simulado Registro 479E33AD50F2
+                - paragraph [ref=f10e1424]: "0"
+                - paragraph [ref=f10e1426]: "1"
+              - button "more" [ref=f10e1428] [cursor=pointer]
+            - generic [ref=f10e1433]:
+              - generic [ref=f10e1434]:
+                - generic [ref=f10e1435]: 30. SIM-CI-458295CD6674
+                - paragraph [ref=f10e1437]: Turista Simulado Registro 458295CD6674
+                - paragraph [ref=f10e1439]: "0"
+                - paragraph [ref=f10e1441]: "1"
+              - button "more" [ref=f10e1443] [cursor=pointer]
+            - generic [ref=f10e1448]:
+              - generic [ref=f10e1449]:
+                - generic [ref=f10e1450]: 31. SIM-CI-4237B5944C94
+                - paragraph [ref=f10e1452]: Turista Simulado Registro 4237B5944C94
+                - paragraph [ref=f10e1454]: "0"
+                - paragraph [ref=f10e1456]: "1"
+              - button "more" [ref=f10e1458] [cursor=pointer]
+            - generic [ref=f10e1463]:
+              - generic [ref=f10e1464]:
+                - generic [ref=f10e1465]: 32. SIM-CI-421B79CEFA97
+                - paragraph [ref=f10e1467]: Turista Simulado Registro 421B79CEFA97
+                - paragraph [ref=f10e1469]: "0"
+                - paragraph [ref=f10e1471]: "1"
+              - button "more" [ref=f10e1473] [cursor=pointer]
+            - generic [ref=f10e1478]:
+              - generic [ref=f10e1479]:
+                - generic [ref=f10e1480]: 33. SIM-CI-391238840945
+                - paragraph [ref=f10e1482]: Turista Simulado Registro 391238840945
+                - paragraph [ref=f10e1484]: "0"
+                - paragraph [ref=f10e1486]: "1"
+              - button "more" [ref=f10e1488] [cursor=pointer]
+            - generic [ref=f10e1493]:
+              - generic [ref=f10e1494]:
+                - generic [ref=f10e1495]: 34. SIM-CI-2C37777C0C1A
+                - paragraph [ref=f10e1497]: Turista Simulado Registro 2C37777C0C1A
+                - paragraph [ref=f10e1499]: "0"
+                - paragraph [ref=f10e1501]: "1"
+              - button "more" [ref=f10e1503] [cursor=pointer]
+            - generic [ref=f10e1508]:
+              - generic [ref=f10e1509]:
+                - generic [ref=f10e1510]: 35. SIM-CI-283A48322D39
+                - paragraph [ref=f10e1512]: Turista Simulado Registro 283A48322D39
+                - paragraph [ref=f10e1514]: "0"
+                - paragraph [ref=f10e1516]: "1"
+              - button "more" [ref=f10e1518] [cursor=pointer]
+            - generic [ref=f10e1523]:
+              - generic [ref=f10e1524]:
+                - generic [ref=f10e1525]: 36. SIM-CI-281F6AF85853
+                - paragraph [ref=f10e1527]: Turista Simulado Registro 281F6AF85853
+                - paragraph [ref=f10e1529]: "0"
+                - paragraph [ref=f10e1531]: "1"
+              - button "more" [ref=f10e1533] [cursor=pointer]
+            - generic [ref=f10e1538]:
+              - generic [ref=f10e1539]:
+                - generic [ref=f10e1540]: 37. SIM-CI-26E9E03D6C85
+                - paragraph [ref=f10e1542]: Turista Simulado Registro 26E9E03D6C85
+                - paragraph [ref=f10e1544]: "0"
+                - paragraph [ref=f10e1546]: "1"
+              - button "more" [ref=f10e1548] [cursor=pointer]
+            - generic [ref=f10e1553]:
+              - generic [ref=f10e1554]:
+                - generic [ref=f10e1555]: 38. SIM-CI-263ABAD4F395
+                - paragraph [ref=f10e1557]: Turista Simulado Registro 263ABAD4F395
+                - paragraph [ref=f10e1559]: "0"
+                - paragraph [ref=f10e1561]: "1"
+              - button "more" [ref=f10e1563] [cursor=pointer]
+            - generic [ref=f10e1568]:
+              - generic [ref=f10e1569]:
+                - generic [ref=f10e1570]: 39. SIM-CI-211A4EDC847C
+                - paragraph [ref=f10e1572]: Turista Simulado Registro 211A4EDC847C
+                - paragraph [ref=f10e1574]: "0"
+                - paragraph [ref=f10e1576]: "1"
+              - button "more" [ref=f10e1578] [cursor=pointer]
+            - generic [ref=f10e1583]:
+              - generic [ref=f10e1584]:
+                - generic [ref=f10e1585]: 40. SIM-CI-1D2D703DFA2F
+                - paragraph [ref=f10e1587]: Turista Simulado Registro 1D2D703DFA2F
+                - paragraph [ref=f10e1589]: "0"
+                - paragraph [ref=f10e1591]: "1"
+              - button "more" [ref=f10e1593] [cursor=pointer]
+            - generic [ref=f10e1598]:
+              - generic [ref=f10e1599]:
+                - generic [ref=f10e1600]: 41. SIM-CI-14CDD979AFC0
+                - paragraph [ref=f10e1602]: Turista Simulado Registro 14CDD979AFC0
+                - paragraph [ref=f10e1604]: "0"
+                - paragraph [ref=f10e1606]: "1"
+              - button "more" [ref=f10e1608] [cursor=pointer]
+            - generic [ref=f10e1613]:
+              - generic [ref=f10e1614]:
+                - generic [ref=f10e1615]: 42. SIM-CI-0903AD3F8404
+                - paragraph [ref=f10e1617]: Turista Simulado Registro 0903AD3F8404
+                - paragraph [ref=f10e1619]: "0"
+                - paragraph [ref=f10e1621]: "1"
+              - button "more" [ref=f10e1623] [cursor=pointer]
+            - generic [ref=f10e1628]:
+              - generic [ref=f10e1629]:
+                - generic [ref=f10e1630]: 43. SIM-CI-060523D1BF15
+                - paragraph [ref=f10e1632]: Turista Simulado Registro 060523D1BF15
+                - paragraph [ref=f10e1634]: "0"
+                - paragraph [ref=f10e1636]: "1"
+              - button "more" [ref=f10e1638] [cursor=pointer]
+            - generic [ref=f10e1643]:
+              - generic [ref=f10e1644]:
+                - generic [ref=f10e1645]: 44. SIM-CI-033E47F291A8
+                - paragraph [ref=f10e1647]: Turista Simulado Registro 033E47F291A8
+                - paragraph [ref=f10e1649]: "0"
+                - paragraph [ref=f10e1651]: "1"
+              - button "more" [ref=f10e1653] [cursor=pointer]
+            - generic [ref=f10e1658]:
+              - generic [ref=f10e1659]:
+                - generic [ref=f10e1660]: 45. SIM-CI-2E9FA1578D61
+                - paragraph [ref=f10e1662]: Turista Simulado Registro 2E9FA1578D61
+                - paragraph [ref=f10e1664]: "0"
+                - paragraph [ref=f10e1666]: "1"
+              - button "more" [ref=f10e1668] [cursor=pointer]
+            - generic [ref=f10e1673]:
+              - generic [ref=f10e1674]:
+                - generic [ref=f10e1675]: 46. SIM-CI-F22B1CDCF7DB
+                - paragraph [ref=f10e1677]: Turista Simulado Registro F22B1CDCF7DB
+                - paragraph [ref=f10e1679]: "0"
+                - paragraph [ref=f10e1681]: "1"
+              - button "more" [ref=f10e1683] [cursor=pointer]
+            - generic [ref=f10e1688]:
+              - generic [ref=f10e1689]:
+                - generic [ref=f10e1690]: 47. SIM-CI-B9F1739A7B8B
+                - paragraph [ref=f10e1692]: Turista Simulado Registro B9F1739A7B8B
+                - paragraph [ref=f10e1694]: "0"
+                - paragraph [ref=f10e1696]: "1"
+              - button "more" [ref=f10e1698] [cursor=pointer]
+            - generic [ref=f10e1703]:
+              - generic [ref=f10e1704]:
+                - generic [ref=f10e1705]: 48. SIM-CI-AC53542224D8
+                - paragraph [ref=f10e1707]: Turista Simulado Registro AC53542224D8
+                - paragraph [ref=f10e1709]: "0"
+                - paragraph [ref=f10e1711]: "1"
+              - button "more" [ref=f10e1713] [cursor=pointer]
+            - generic [ref=f10e1718]:
+              - generic [ref=f10e1719]:
+                - generic [ref=f10e1720]: 49. SIM-CI-723184248826
+                - paragraph [ref=f10e1722]: Turista Simulado Registro 723184248826
+                - paragraph [ref=f10e1724]: "0"
+                - paragraph [ref=f10e1726]: "1"
+              - button "more" [ref=f10e1728] [cursor=pointer]
+            - generic [ref=f10e1733]:
+              - generic [ref=f10e1734]:
+                - generic [ref=f10e1735]: 50. SIM-CI-4C2260F5FC2A
+                - paragraph [ref=f10e1737]: Turista Simulado Registro 4C2260F5FC2A
+                - paragraph [ref=f10e1739]: "0"
+                - paragraph [ref=f10e1741]: "1"
+              - button "more" [ref=f10e1743] [cursor=pointer]
+  - tooltip "En este modulo puedes crear, gestionar y buscar los turistas registrados" [ref=f10e1747]

@@ -1,0 +1,136 @@
+{
+  "database": "tourOperatorAPIDB",
+  "checkedAt": "2026-11-20T01:03:27.360Z",
+  "controlDepartureId": "b74b1d3525c393ceca26e99a",
+  "summary": {
+    "httpStatus": 200,
+    "contractVersion": "1.1.0",
+    "release": "t809-v1",
+    "status": "descriptive",
+    "dataOrigin": "simulated",
+    "summary": {
+      "departures": 424,
+      "tourists": 2898,
+      "bookings": 1295,
+      "averageGroupSize": 2.24,
+      "averageGroupSizeStatus": "available",
+      "reservedRevenue": 1570740,
+      "registeredPayments": 1438714,
+      "pendingBalance": 132026,
+      "pendingBalanceStatus": "pending",
+      "capacity": 5793,
+      "availableSlots": 2895,
+      "occupancy": 50.03,
+      "capacityStatus": "valid",
+      "invalidCapacityDepartures": 0,
+      "overcapacityDepartures": 0,
+      "overpaidDepartures": 0
+    },
+    "warnings": [
+      "Datos ficticios: el conjunto incluye registros simulados y legados preservados; no representan observaciones reales de una empresa."
+    ]
+  },
+  "list": {
+    "httpStatus": 200,
+    "contractVersion": "1.1.0",
+    "release": "t809-v1",
+    "status": "descriptive",
+    "dataOrigin": "simulated",
+    "pagination": {
+      "limit": 3,
+      "hasMore": true,
+      "nextCursor": "eyJzdGFydERhdGUiOiIyMDI0LTAxLTA1VDAwOjAwOjAwLjAwMFoiLCJpZCI6IjkzOTI4NGRhODlkNTUxMjgxNDQ2NWJhNiJ9"
+    },
+    "itemCount": 3,
+    "items": [
+      {
+        "id": "61af91189f6657cea305cb92",
+        "startDate": "2024-01-01T00:00:00.000Z",
+        "tourPackage": {
+          "id": "140260d8619444439a910127",
+          "name": "Paquete simulado incachaca-cultural"
+        },
+        "destination": {
+          "id": "690d242b48e72f6cd5c06c37",
+          "name": "Incachaca"
+        },
+        "dataOrigin": "simulated",
+        "capacityStatus": "valid",
+        "bookings": 4,
+        "tourists": 10
+      },
+      {
+        "id": "8097f4bd67e738e4561a0675",
+        "startDate": "2024-01-03T00:00:00.000Z",
+        "tourPackage": {
+          "id": "58cae71045d7cc6f0b1f4a51",
+          "name": "Paquete simulado uyuni-aventura"
+        },
+        "destination": {
+          "id": "690d25a448e72f6cd5c06c39",
+          "name": "Salar de Uyuni"
+        },
+        "dataOrigin": "simulated",
+        "capacityStatus": "valid",
+        "bookings": 3,
+        "tourists": 8
+      },
+      {
+        "id": "939284da89d5512814465ba6",
+        "startDate": "2024-01-05T00:00:00.000Z",
+        "tourPackage": {
+          "id": "8e79169cf72dfacb9ef4eb0c",
+          "name": "Paquete simulado corani-eco"
+        },
+        "destination": {
+          "id": "690e4dcf4a93776353e4b3e5",
+          "name": "Laguna Corani"
+        },
+        "dataOrigin": "simulated",
+        "capacityStatus": "valid",
+        "bookings": 2,
+        "tourists": 3
+      }
+    ],
+    "warnings": [
+      "Datos ficticios: el conjunto incluye registros simulados y legados preservados; no representan observaciones reales de una empresa."
+    ]
+  },
+  "detail": {
+    "httpStatus": 200,
+    "contractVersion": "1.1.0",
+    "release": "t809-v1",
+    "status": "descriptive",
+    "dataOrigin": "simulated",
+    "departure": {
+      "id": "b74b1d3525c393ceca26e99a",
+      "startDate": "2026-11-28T00:00:00.000Z",
+      "endDate": "2026-11-29T00:00:00.000Z",
+      "state": "pending",
+      "dataOrigin": "simulated",
+      "tourPackage": {
+        "id": "adf14207b066ab5f71cb1182",
+        "name": "Paquete simulado uyuni-cultural"
+      },
+      "destination": {
+        "id": "690d25a448e72f6cd5c06c39",
+        "name": "Salar de Uyuni"
+      },
+      "capacity": 14,
+      "tourists": 5,
+      "bookings": 2,
+      "averageGroupSize": 2.5,
+      "averageGroupSizeStatus": "available",
+      "reservedRevenue": 3500,
+      "registeredPayments": 3043,
+      "pendingBalance": 457,
+      "pendingBalanceStatus": "pending",
+      "availableSlots": 9,
+      "occupancy": 35.71,
+      "capacityStatus": "valid"
+    },
+    "warnings": [
+      "Datos ficticios: el conjunto incluye registros simulados y legados preservados; no representan observaciones reales de una empresa."
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+- generic [ref=f8e1]:
+  - generic [ref=f8e356]:
+    - banner [ref=f8e359]:
+      - generic [ref=f8e360]:
+        - button [ref=f8e361] [cursor=pointer]
+        - generic [ref=f8e364]: Rembert Rodrigo
+        - button [ref=f8e366] [cursor=pointer]
+    - heading [level=6] [ref=f8e372]: Tours asignados
+  - dialog "Aviso cerrar" [ref=f8e375]:
+    - heading [level=2] [ref=f8e376]:
+      - generic [ref=f8e377]:
+        - heading "Aviso" [level=6] [ref=f8e378]
+        - button "cerrar" [ref=f8e379] [cursor=pointer]
+    - paragraph [ref=f8e383]: Elige un tour asignado para habilitar tu menú
+    - button "Entiendo" [ref=f8e385] [cursor=pointer]

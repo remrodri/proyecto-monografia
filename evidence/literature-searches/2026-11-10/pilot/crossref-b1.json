@@ -1,0 +1,1812 @@
+{
+  "status": "ok",
+  "message-type": "work-list",
+  "message-version": "1.0.0",
+  "message": {
+    "facets": {},
+    "total-results": 788037,
+    "items": [
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  7,
+                  1
+                ]
+              ],
+              "date-time": "2021-07-01T00:00:00Z",
+              "timestamp": 1625097600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  7,
+                  1
+                ]
+              ],
+              "date-time": "2021-07-01T00:00:00Z",
+              "timestamp": 1625097600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  7,
+                  1
+                ]
+              ],
+              "date-time": "2021-07-01T00:00:00Z",
+              "timestamp": 1625097600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-017"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  7,
+                  1
+                ]
+              ],
+              "date-time": "2021-07-01T00:00:00Z",
+              "timestamp": 1625097600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-037"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  7,
+                  1
+                ]
+              ],
+              "date-time": "2021-07-01T00:00:00Z",
+              "timestamp": 1625097600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-012"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  7,
+                  1
+                ]
+              ],
+              "date-time": "2021-07-01T00:00:00Z",
+              "timestamp": 1625097600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-029"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  7,
+                  1
+                ]
+              ],
+              "date-time": "2021-07-01T00:00:00Z",
+              "timestamp": 1625097600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-004"
+          }
+        ],
+        "DOI": "10.1016/j.dss.2021.113560",
+        "type": "journal-article",
+        "is-referenced-by-count": 104,
+        "title": [
+          "Reconciling business intelligence, analytics and decision support systems: More data, deeper insight"
+        ],
+        "author": [
+          {
+            "given": "Gloria",
+            "family": "Phillips-Wren",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Mary",
+            "family": "Daly",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Frada",
+            "family": "Burstein",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Decision Support Systems"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0167923621000701?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0167923621000701?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.dss.2021.113560",
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              7
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "2022-06-01T00:00:00Z",
+              "timestamp": 1654041600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "2022-06-01T00:00:00Z",
+              "timestamp": 1654041600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "2022-06-01T00:00:00Z",
+              "timestamp": 1654041600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-017"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "2022-06-01T00:00:00Z",
+              "timestamp": 1654041600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-037"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "2022-06-01T00:00:00Z",
+              "timestamp": 1654041600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-012"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "2022-06-01T00:00:00Z",
+              "timestamp": 1654041600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-029"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  6,
+                  1
+                ]
+              ],
+              "date-time": "2022-06-01T00:00:00Z",
+              "timestamp": 1654041600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-004"
+          }
+        ],
+        "DOI": "10.1016/j.tourman.2021.104484",
+        "type": "journal-article",
+        "is-referenced-by-count": 160,
+        "title": [
+          "Travel inspiration in tourist decision making"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-7519-467X",
+            "authenticated-orcid": false,
+            "given": "Fengwei",
+            "family": "Dai",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Dan",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7375-5071",
+            "authenticated-orcid": false,
+            "given": "Ksenia",
+            "family": "Kirillova",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism Management"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S026151772100203X?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S026151772100203X?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.tourman.2021.104484",
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.34218/ijbir_04_01_001",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "FROM DATA TO DECISION: A CONVERSATIONAL BUSINESS INTELLIGENCE PLATFORM FOR AUTOMATED ANALYTICS AND DECISION SUPPORT"
+        ],
+        "author": [
+          {
+            "given": "Varad V.",
+            "family": "Choudhari",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Anand",
+            "family": "Kulkarni",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "INTERNATIONAL JOURNAL OF BUSINESS INTELLIGENCE RESEARCH"
+        ],
+        "link": [
+          {
+            "URL": "https://iaeme.com/MasterAdmin/Journal_uploads/IJBIR/VOLUME_4_ISSUE_1/IJBIR_04_01_001.pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.34218/ijbir_04_01_001",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.62441/actainnovations.vi.2507",
+        "title": [
+          "GENERATIVE AI AND TOURIST DECISION-MAKING IN TRAVEL PLANNING: A SYSTEMATIC REVIEW OF EMERGING TOURISM EVIDENCE"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              10,
+              26
+            ]
+          ]
+        },
+        "container-title": [
+          "Acta Innovations"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.62441/actainnovations.vi.2507",
+        "is-referenced-by-count": 0
+      },
+      {
+        "abstract": "<jats:p>The multifold increase in digital information created by enterprise applications, social media, Internet of Things (IoT) operational apparatus, and transactional software applications has altered the way organizations gain strategic intelligence. The scope, speed, diversity, accuracy and worth of the present-day big data cannot be dealt with by traditional data processing and decision supporting systems. Cloud computing stands out as a paradigm shift that comes with more scalable, elastic, and cost-effective infrastructures that can fulfill the large-scale data analytics. To this end, big data analytics frameworks in the form of clouds have been enablers of core strategy business intelligence (BI) and decision support systems (DSS). This essay is a thorough and methodical discussion of cloud-based big data analytics designs and their implication on improving strategic business intelligence and business decision-making. The paper will examine the architecture features, analytics tiers, and processing frameworks that can allow organizations to transform raw and heterogeneous data into actionable insights. The combination of distributed storage system, parallel processing engines, real time streaming analytics, and advanced machine learning models in the cloud environment is discussed in detail. Special consideration is made as to how these frameworks aid descriptive, diagnostic, predictive and prescriptive analytics in several business areas, such as finance, marketing, supply chain management and customer relationship management. The fine literature review encompasses previous research before 2024, which shows the development of the framework of big data analytics, the model of cloud services, and the business intelligence system. The survey explains why traditional on-premise analytics systems have serious drawbacks like the lack of scalability, the high cost of purchasing and installing systems and poor flexibility that cloud-based systems can handle. Moreover, issues regarding data security, privacy, governance, latency, and interoperability are also discussed its most critical. The team of the proposed methodology presents a layer-based cloud-based analytics system that encompasses the data ingestion, storage, processing, analytics, visualization and decision-support layers. The key features proposed in mathematical models and performance metrics are aimed at checking the efficiency of the system, its scalability and accuracy rate of decision making. The analysis of the effect of the cloud-based analytics on strategic decision-making is presented in the results and the discussion sections, where the authors observe the increase in the agility and accuracy in forecasting and responsiveness of the organization. The paper will end up by summarizing the important findings and explaining the future research directions of cloud-native analytics, explainable AI and intelligent decision support.</jats:p>",
+        "DOI": "10.63282/3050-9416.ijaibdcms-v5i3p118",
+        "type": "journal-article",
+        "is-referenced-by-count": 0,
+        "title": [
+          "Cloud-Based Big Data Analytics Frameworks for Strategic Business Intelligence and Decision Support"
+        ],
+        "author": [
+          {
+            "given": "Shashank",
+            "family": "Thota",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "International Journal of AI, BigData, Computational and Management Studies"
+        ],
+        "link": [
+          {
+            "URL": "https://ijaibdcms.com/index.php/ijaibdcms/article/view/18/15",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.63282/3050-9416.ijaibdcms-v5i3p118",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2015,
+                  12,
+                  1
+                ]
+              ],
+              "date-time": "2015-12-01T00:00:00Z",
+              "timestamp": 1448928000000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2015,
+                  12,
+                  1
+                ]
+              ],
+              "date-time": "2015-12-01T00:00:00Z",
+              "timestamp": 1448928000000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          }
+        ],
+        "DOI": "10.1016/j.dss.2015.08.010",
+        "type": "journal-article",
+        "is-referenced-by-count": 58,
+        "title": [
+          "An ambidextrous perspective on business intelligence and analytics support in decision processes: Insights from a multiple case study"
+        ],
+        "author": [
+          {
+            "given": "Martin",
+            "family": "Kowalczyk",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Peter",
+            "family": "Buxmann",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Decision Support Systems"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0167923615001633?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0167923615001633?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.dss.2015.08.010",
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              12
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  12,
+                  1
+                ]
+              ],
+              "date-time": "2022-12-01T00:00:00Z",
+              "timestamp": 1669852800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  12,
+                  1
+                ]
+              ],
+              "date-time": "2022-12-01T00:00:00Z",
+              "timestamp": 1669852800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  9,
+                  14
+                ]
+              ],
+              "date-time": "2022-09-14T00:00:00Z",
+              "timestamp": 1663113600000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "DOI": "10.1016/j.dajour.2022.100130",
+        "type": "journal-article",
+        "is-referenced-by-count": 17,
+        "title": [
+          "A decision support system for extracting artificial intelligence-driven insights from live twitter feeds on natural disasters"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-9683-0839",
+            "authenticated-orcid": false,
+            "given": "Fahim",
+            "family": "Sufi",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Decision Analytics Journal"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S2772662222000613?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S2772662222000613?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.dajour.2022.100130",
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              12
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.33545/27076571.2022.v3.i1a.44",
+        "title": [
+          "Data analytics application in cognitive system, planning and decision support"
+        ],
+        "author": [
+          {
+            "given": "Mohammad",
+            "family": "Atif",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              1,
+              1
+            ]
+          ]
+        },
+        "container-title": [
+          "International Journal of Computing and Artificial Intelligence"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.33545/27076571.2022.v3.i1a.44",
+        "is-referenced-by-count": 0
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2023,
+                  12,
+                  1
+                ]
+              ],
+              "date-time": "2023-12-01T00:00:00Z",
+              "timestamp": 1701388800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2023,
+                  12,
+                  1
+                ]
+              ],
+              "date-time": "2023-12-01T00:00:00Z",
+              "timestamp": 1701388800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2023,
+                  10,
+                  24
+                ]
+              ],
+              "date-time": "2023-10-24T00:00:00Z",
+              "timestamp": 1698105600000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+          }
+        ],
+        "DOI": "10.1016/j.dajour.2023.100347",
+        "type": "journal-article",
+        "is-referenced-by-count": 49,
+        "title": [
+          "From data to value in smart waste management: Optimizing solid waste collection with a digital twin-based decision support system"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-7779-8482",
+            "authenticated-orcid": false,
+            "given": "Linard",
+            "family": "Barth",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-3344-1788",
+            "authenticated-orcid": false,
+            "given": "Lukas",
+            "family": "Schweiger",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Rodolfo",
+            "family": "Benedech",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0003-1921-5490",
+            "authenticated-orcid": false,
+            "given": "Matthias",
+            "family": "Ehrat",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Decision Analytics Journal"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S277266222300187X?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S277266222300187X?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.dajour.2023.100347",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              12
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.33168/jsms.2024.0822",
+        "title": [
+          "Data-Driven Decision-Making Under Uncertainty: Investigating OLAP's Mediating Role to Leverage Business Intelligence Analytics for Entrepreneurship"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              6,
+              10
+            ]
+          ]
+        },
+        "container-title": [
+          "Journal of System and Management Sciences"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.33168/jsms.2024.0822",
+        "is-referenced-by-count": 3
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  3,
+                  1
+                ]
+              ],
+              "date-time": "2024-03-01T00:00:00Z",
+              "timestamp": 1709251200000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  3,
+                  1
+                ]
+              ],
+              "date-time": "2024-03-01T00:00:00Z",
+              "timestamp": 1709251200000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2024,
+                  1,
+                  8
+                ]
+              ],
+              "date-time": "2024-01-08T00:00:00Z",
+              "timestamp": 1704672000000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "http://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "DOI": "10.1016/j.dss.2023.114133",
+        "type": "journal-article",
+        "is-referenced-by-count": 44,
+        "title": [
+          "Complex business ecosystem intelligence using AI-powered visual analytics"
+        ],
+        "author": [
+          {
+            "given": "Rahul C.",
+            "family": "Basole",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-9818-217X",
+            "authenticated-orcid": false,
+            "given": "Hyunwoo",
+            "family": "Park",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "C. David",
+            "family": "Seuss",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Decision Support Systems"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0167923623002087?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0167923623002087?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.dss.2023.114133",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.21275/sr25908201535",
+        "title": [
+          "A Modern Cloud-Native, Business Intelligence, Scalable Decision-Making in Data Analytics"
+        ],
+        "author": [
+          {
+            "given": "V",
+            "family": "Subrahmanyam",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "M",
+            "family": "V Siva Prasad",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              9,
+              11
+            ]
+          ]
+        },
+        "container-title": [
+          "International Journal of Science and Research (IJSR)"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.21275/sr25908201535",
+        "is-referenced-by-count": 0
+      },
+      {
+        "abstract": "<jats:p>This study examines the role of artificial intelligence in project and business operations management in the United States, with particular emphasis on AI-driven decision-support models that improve managerial effectiveness across cloud-enabled and enterprise case contexts. The problem addressed is the fragmented understanding of how AI supports interconnected project and operational decisions in real organizational environments, despite rising adoption across digitally intensive sectors. Accordingly, the purpose of the study is to synthesize how AI capabilities, predictive models, and intelligent decision-support systems influence planning, scheduling, forecasting, workflow coordination, risk control, and organizational performance. The research adopted a quantitative cross-sectional, case-based review design grounded in 50 selected studies representing cloud and enterprise-oriented cases from sectors such as construction, logistics, manufacturing, finance, information technology, and general management. Key variables included AI capability, decision-support model effectiveness, project management function improvement, business operations improvement, managerial decision quality, and organizational or implementation barriers. Data were organized through a structured extraction matrix and analyzed using descriptive frequency, percentage distribution, cross-case comparison, and literature-based 5-point Likert aggregation. The findings show strong overall support for the study framework, with an overall literature support score of 4.32 out of 5. AI capability recorded 4.37, decision-support effectiveness 4.34, managerial function improvement 4.36, project management improvement 4.28, business operations improvement 4.41, and decision quality and risk control 4.35, while implementation barriers also remained substantial at 4.09. Approximately 72% of the reviewed studies reported strong or very strong positive contributions of AI, 18% reported moderate or conditional support, and 10% emphasized limitations more than benefits. Cross-case results further showed the strongest outcomes in logistics and supply chain with a mean of 4.45 and manufacturing with 4.42. The study concludes that AI has become a significant decision-support infrastructure in US management practice, but its benefits depend on governance, data quality, explainability, readiness, and strategic alignment for sustainable organizational value.</jats:p>",
+        "DOI": "10.63125/z6c3b737",
+        "type": "journal-article",
+        "is-referenced-by-count": 2,
+        "title": [
+          "Artificial Intelligence in Project and Business Operations Management in US: A Systematic Review of Decision-Support Models"
+        ],
+        "author": [
+          {
+            "given": "Kazi Rakib Hasan",
+            "family": "Saurav",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "PhD Candidate in Marketing, University at Buffalo, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "American Journal of Data Science and Analytics"
+        ],
+        "URL": "https://doi.org/10.63125/z6c3b737",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  1
+                ]
+              ],
+              "date-time": "2022-02-01T00:00:00Z",
+              "timestamp": 1643673600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  1
+                ]
+              ],
+              "date-time": "2022-02-01T00:00:00Z",
+              "timestamp": 1643673600000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  1
+                ]
+              ],
+              "date-time": "2022-02-01T00:00:00Z",
+              "timestamp": 1643673600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-017"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  1
+                ]
+              ],
+              "date-time": "2022-02-01T00:00:00Z",
+              "timestamp": 1643673600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-037"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  1
+                ]
+              ],
+              "date-time": "2022-02-01T00:00:00Z",
+              "timestamp": 1643673600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-012"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  1
+                ]
+              ],
+              "date-time": "2022-02-01T00:00:00Z",
+              "timestamp": 1643673600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-029"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2022,
+                  2,
+                  1
+                ]
+              ],
+              "date-time": "2022-02-01T00:00:00Z",
+              "timestamp": 1643673600000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-004"
+          }
+        ],
+        "DOI": "10.1016/j.tourman.2021.104428",
+        "type": "journal-article",
+        "is-referenced-by-count": 205,
+        "title": [
+          "Travel decision determinants during and after COVID-19: The role of tourist trust, travel constraints, and attitudinal factors"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-9209-7430",
+            "authenticated-orcid": false,
+            "given": "Hakseung",
+            "family": "Shin",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0048-2823",
+            "authenticated-orcid": false,
+            "given": "Juan Luis",
+            "family": "Nicolau",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8659-6970",
+            "authenticated-orcid": false,
+            "given": "Juhyun",
+            "family": "Kang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Abhinav",
+            "family": "Sharma",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Hoon",
+            "family": "Lee",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Tourism Management"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0261517721001473?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0261517721001473?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.tourman.2021.104428",
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  5,
+                  7
+                ]
+              ],
+              "date-time": "2026-05-07T00:00:00Z",
+              "timestamp": 1778112000000
+            },
+            "content-version": "vor",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        ],
+        "abstract": "<jats:p>Business intelligence (BI) and business process management (BPM) have traditionally addressed related managerial problems from partly separate perspectives, while big data analytics, process mining, generative AI, and decision support systems are increasing the pressure toward integration. This review examines how these domains relate within a shared business-processing and decision-making context. Methodologically, the paper adopts a narrative review approach based on peer-reviewed literature published from 2015 onward, drawing on Google Scholar, Scopus, and Web of Science, and synthesizes the literature thematically across conceptual foundations, data and computational infrastructures, process intelligence, generative AI, application domains, and implementation tensions. The review finds that the literature does not support the claim that these areas have already converged into a stable, unified field. Instead, it shows a gradual movement toward a layered architecture in which BI and business analytics support organizational insight, BPM and process mining provide process intelligence, big data analytics supplies the evidentiary and computational base, generative AI functions as an interaction and augmentation layer, and decision support systems translate these elements into managerial action. The paper concludes that this emerging integration is meaningful but still uneven, with its practical value depending on interoperability, evaluation realism, governance, and the preservation of human oversight in AI-supported business processes.</jats:p>",
+        "DOI": "10.3390/app16104603",
+        "type": "journal-article",
+        "is-referenced-by-count": 5,
+        "title": [
+          "Business Intelligence and Business Process Management in the Era of Generative AI: A Review of Big Data Analytics, Process Mining, and Decision Support Systems"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-0891-6780",
+            "authenticated-orcid": false,
+            "given": "Leonidas",
+            "family": "Theodorakopoulos",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Management Science and Technology, University of Patras, 26334 Patras, Greece"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0004-6314-7795",
+            "authenticated-orcid": false,
+            "given": "Alexandra",
+            "family": "Theodoropoulou",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Management Science and Technology, University of Patras, 26334 Patras, Greece"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Applied Sciences"
+        ],
+        "link": [
+          {
+            "URL": "https://www.mdpi.com/2076-3417/16/10/4603/pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.3390/app16104603",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              7
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2021-09-01T00:00:00Z",
+              "timestamp": 1630454400000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2021-09-01T00:00:00Z",
+              "timestamp": 1630454400000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2021-09-01T00:00:00Z",
+              "timestamp": 1630454400000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-017"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2021-09-01T00:00:00Z",
+              "timestamp": 1630454400000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-037"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2021-09-01T00:00:00Z",
+              "timestamp": 1630454400000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-012"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2021-09-01T00:00:00Z",
+              "timestamp": 1630454400000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-029"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2021,
+                  9,
+                  1
+                ]
+              ],
+              "date-time": "2021-09-01T00:00:00Z",
+              "timestamp": 1630454400000
+            },
+            "content-version": "stm-asf",
+            "delay-in-days": 0,
+            "URL": "https://doi.org/10.15223/policy-004"
+          }
+        ],
+        "DOI": "10.1016/j.dss.2021.113587",
+        "type": "journal-article",
+        "is-referenced-by-count": 16,
+        "title": [
+          "Social Collaboration Analytics Framework: A framework for providing business intelligence on collaboration in the digital workplace"
+        ],
+        "author": [
+          {
+            "given": "Florian",
+            "family": "Schwade",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Decision Support Systems"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S016792362100097X?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S016792362100097X?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.dss.2021.113587",
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  1,
+                  18
+                ]
+              ],
+              "date-time": "2026-01-18T00:00:00Z",
+              "timestamp": 1768694400000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2026,
+                  2,
+                  11
+                ]
+              ],
+              "date-time": "2026-02-11T00:00:00Z",
+              "timestamp": 1770768000000
+            },
+            "content-version": "vor",
+            "delay-in-days": 24,
+            "URL": "https://creativecommons.org/licenses/by-nc-nd/4.0"
+          }
+        ],
+        "DOI": "10.1007/s44163-025-00824-6",
+        "type": "journal-article",
+        "is-referenced-by-count": 1,
+        "title": [
+          "Fuzzy decision support system for financial planning and management"
+        ],
+        "author": [
+          {
+            "given": "Ruyi",
+            "family": "Zhang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Discover Artificial Intelligence"
+        ],
+        "link": [
+          {
+            "URL": "https://link.springer.com/article/10.1007/s44163-025-00824-6",
+            "content-type": "text/html",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://link.springer.com/content/pdf/10.1007/s44163-025-00824-6.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://link.springer.com/content/pdf/10.1007/s44163-025-00824-6.pdf",
+            "content-type": "application/pdf",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.1007/s44163-025-00824-6",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              18
+            ]
+          ]
+        }
+      },
+      {
+        "DOI": "10.46632/jdaai/4/3/17",
+        "title": [
+          "Evolution and Impact of Data Warehousing in Modern Business and Decision Support Systems"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              10,
+              29
+            ]
+          ]
+        },
+        "container-title": [
+          "REST Journal on Data Analytics and Artificial Intelligence"
+        ],
+        "type": "journal-article",
+        "URL": "https://doi.org/10.46632/jdaai/4/3/17",
+        "is-referenced-by-count": 0,
+        "abstract": "<jats:p>Data warehousing has become an essential tool in modern organizations driven by increasing business complexity and technological advancements. Organizations collect vast amounts of data from multiple sources that require efficient storage and analysis solutions. This research paper examines the role of data warehousing in decision making, its integration with emerging technologies, and its growing impact on various industries. Research significance: This research is significant as it highlights the transformative role of data warehousing in decision-making across industries. By improving data quality, accessibility, and integration, data warehouses enhance business intelligence and operational efficiency. The study provides valuable insights into leveraging data warehousing technologies, addressing challenges, and fostering innovation in data-driven environments. Alternatives taken as Secure Data Pool Engine, Privacy-Aware Data Warehouse, Intelligent Resource Cloud for Privacy, Confidential Data Processing Hub and Adaptive Privacy Compute Engine. Evaluation Parameters taken as Wind resources, Construction and maintenance conditions, nautical environmental influence and Provincial financial subsidies. The results show that Intelligent Resource Cloud for Privacy received the highest ranking, whereas Secure Data Pool Engine received the lowest ranking. Intelligent Resource.</jats:p>"
+      },
+      {
+        "abstract": "<jats:p>This paper sheds light on tourists emotional experiences on holiday, which are central to increase our understanding of tourist behavior. Tourists usually travel to cities with good impression. Choosing a travel destination is definitely a complicated decision-making process for tourists. For safety concerns, some tourists intentionally visit somewhere familiar and nearby, but avoid nations or areas with high crime rates or political instability. A wide range of perceptions governs the desirability and appeal of a destination to the potential traveler. The importance of investigating perceptions of travel risks has been recognized with in a number of different disciplines, such as psychology, sociology, criminology and marketing. It is often assumed that perceptions of safety and security may influence individuals destination choice. Consumers use information gathered from various sources like word of mouth, different forms of media, guidebooks, talking to friends and relatives, to form a perception of a particular destination. This is a quantitative study conducted in Malaysia. The respondents who participated in this research were the nationals of Malaysia, India, China, Indonesia, Australia, and France, etc. The study found that most holidaymakers perceive earthquake, tsunami, SARS, terrorist activities, swine flu as risk. The results of the study suggest that safety, peace and stability are major concerns for tourists while choosing their travel destination.</jats:p>",
+        "DOI": "10.21863/ijhts/2015.8.1.004",
+        "type": "journal-article",
+        "is-referenced-by-count": 51,
+        "title": [
+          "Travel Risks vs Tourist Decision Making: A Tourist Perspective"
+        ],
+        "author": [
+          {
+            "given": "Anshul",
+            "family": "Garg",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "International Journal of Hospitality and Tourism Systems"
+        ],
+        "link": [
+          {
+            "URL": "https://www.publishingindia.com/storage/PDFBrochures/2637.pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ],
+        "URL": "https://doi.org/10.21863/ijhts/2015.8.1.004",
+        "published": {
+          "date-parts": [
+            [
+              2015
+            ]
+          ]
+        }
+      },
+      {
+        "license": [
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2019,
+                  5,
+                  1
+                ]
+              ],
+              "date-time": "2019-05-01T00:00:00Z",
+              "timestamp": 1556668800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+          },
+          {
+            "start": {
+              "date-parts": [
+                [
+                  2019,
+                  5,
+                  1
+                ]
+              ],
+              "date-time": "2019-05-01T00:00:00Z",
+              "timestamp": 1556668800000
+            },
+            "content-version": "tdm",
+            "delay-in-days": 0,
+            "URL": "https://www.elsevier.com/legal/tdmrep-license"
+          }
+        ],
+        "DOI": "10.1016/j.dss.2019.03.004",
+        "type": "journal-article",
+        "is-referenced-by-count": 185,
+        "title": [
+          "Does data analytics use improve firm decision making quality? The role of knowledge sharing and data analytics competency"
+        ],
+        "author": [
+          {
+            "given": "Maryam",
+            "family": "Ghasemaghaei",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Decision Support Systems"
+        ],
+        "link": [
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0167923619300429?httpAccept=text/xml",
+            "content-type": "text/xml",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          },
+          {
+            "URL": "https://api.elsevier.com/content/article/PII:S0167923619300429?httpAccept=text/plain",
+            "content-type": "text/plain",
+            "content-version": "vor",
+            "intended-application": "text-mining"
+          }
+        ],
+        "URL": "https://doi.org/10.1016/j.dss.2019.03.004",
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              5
+            ]
+          ]
+        }
+      }
+    ],
+    "items-per-page": 20,
+    "query": {
+      "start-index": 0,
+      "search-terms": null
+    }
+  }
+}

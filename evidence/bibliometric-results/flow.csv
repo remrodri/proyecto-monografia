@@ -1,0 +1,4 @@
+"etapa","registros","diferencia_anterior"
+"Recuperaciones brutas","744",""
+"Después de deduplicar por DOI/OpenAlex ID","738","-6"
+"Después de depuración secundaria","735","-3"

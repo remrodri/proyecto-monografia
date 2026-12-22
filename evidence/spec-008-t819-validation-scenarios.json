@@ -1,0 +1,94 @@
+{
+  "task": "T-819",
+  "executedAt": "2026-11-23",
+  "dataClassification": "simulated",
+  "businessValidation": false,
+  "scenarios": [
+    {
+      "id": "low-demand",
+      "layer": "predictive-dataset",
+      "input": "valid simulated departure without bookings at the 30-day cutoff",
+      "expected": {
+        "labelFinalTourists": 0,
+        "confirmedTourists": 0,
+        "confirmedBookings": 0,
+        "averageGroupSize": null,
+        "rowsWithoutPriorBookings": 1
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "high-occupancy",
+      "layer": "descriptive-api",
+      "input": { "capacity": 2, "tourists": 3 },
+      "expected": {
+        "capacityStatus": "overcapacity",
+        "occupancy": 150,
+        "availableSlots": 0,
+        "warning": "OVERCAPACITY"
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "no-bookings",
+      "layer": "descriptive-api",
+      "input": "valid departure without bookings",
+      "expected": {
+        "tourists": 0,
+        "bookings": 0,
+        "averageGroupSize": null,
+        "reservedRevenue": 0,
+        "registeredPayments": 0,
+        "pendingBalance": 0,
+        "capacity": 20,
+        "availableSlots": 20,
+        "occupancy": 0
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "invalid-capacity",
+      "layer": "prediction-service-and-frontend",
+      "input": { "capacity": 0, "horizonDays": 14 },
+      "expected": {
+        "state": "invalid-capacity",
+        "capacity": null,
+        "expectedOccupancy": null,
+        "predictionPublished": false
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "insufficient-history",
+      "layer": "prediction-service-and-frontend",
+      "input": { "startDate": "2026-12-20T00:00:00.000Z", "horizonDays": 30 },
+      "expected": {
+        "state": "insufficient-history",
+        "predictedFinalTourists": null
+      },
+      "result": "PASS"
+    },
+    {
+      "id": "stale-model",
+      "layer": "prediction-service-and-frontend",
+      "input": { "evaluationDate": "2027-03-01T00:00:00.000Z", "horizonDays": 14 },
+      "expected": {
+        "state": "stale-model",
+        "predictedFinalTourists": null,
+        "warning": "STALE_MODEL"
+      },
+      "result": "PASS"
+    }
+  ],
+  "testResults": {
+    "backendScenarioSuites": 3,
+    "backendScenarioTests": 45,
+    "frontendStateTests": 9,
+    "backendTotalSuites": 17,
+    "backendTotalTests": 129,
+    "frontendTotalFiles": 10,
+    "frontendTotalTests": 41,
+    "backendBuild": "PASS",
+    "frontendBuild": "PASS"
+  }
+}

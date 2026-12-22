@@ -1,0 +1,1171 @@
+{
+  "meta": {
+    "count": 4,
+    "db_response_time_ms": 88,
+    "page": 1,
+    "per_page": 25,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works from 2015-01-01 through 2026-11-10 with ((stemmed \"inteligência de negócios\" AND turismo) OR (stemmed \"previsão de demanda\" AND turismo)) in the title or abstract where language is [Portuguese](pt) and type is ([article](article) or [review](review))",
+      "x_new_oql": "get works from 2015-01-01 through 2026-11-10 with ((stemmed \"inteligência de negócios\" AND turismo) OR (stemmed \"previsão de demanda\" AND turismo)) in the title or abstract where language is [Portuguese](pt) and type is ([article](article) or [review](review))",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "from_publication_date",
+            "value": "2015-01-01"
+          },
+          {
+            "column_id": "language",
+            "value": "pt"
+          },
+          {
+            "column_id": "to_publication_date",
+            "value": "2026-11-10"
+          },
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "type",
+                "value": "article"
+              },
+              {
+                "column_id": "type",
+                "value": "review"
+              }
+            ]
+          },
+          {
+            "join": "or",
+            "filters": [
+              {
+                "join": "and",
+                "filters": [
+                  {
+                    "column_id": "title_and_abstract.search",
+                    "value": "\"inteligência de negócios\"",
+                    "operator": "has"
+                  },
+                  {
+                    "column_id": "title_and_abstract.search",
+                    "value": "turismo",
+                    "operator": "has"
+                  }
+                ]
+              },
+              {
+                "join": "and",
+                "filters": [
+                  {
+                    "column_id": "title_and_abstract.search",
+                    "value": "\"previsão de demanda\"",
+                    "operator": "has"
+                  },
+                  {
+                    "column_id": "title_and_abstract.search",
+                    "value": "turismo",
+                    "operator": "has"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "url": null,
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3201434850",
+      "doi": null,
+      "display_name": "Explorando as Práticas Gerenciais nas Atividades Características do Turismo",
+      "publication_year": 2021,
+      "publication_date": "2021-01-01",
+      "type": "article",
+      "language": "pt",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5019065907",
+            "display_name": "Thiago Duarte Pimentel",
+            "orcid": "https://orcid.org/0000-0003-1889-069X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1889-069X"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Thiago Duarte Pimentel",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5069036297",
+            "display_name": "João Victor De Almeida Silva",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "João Victor De Almeida Silva",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5010858704",
+            "display_name": "Mariana de Freitas Coelho",
+            "orcid": "https://orcid.org/0000-0002-7081-1429",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7081-1429"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Mariana de Freitas Coelho",
+          "raw_affiliation_strings": [],
+          "raw_orcid": "https://orcid.org/0000-0002-7081-1429",
+          "affiliations": []
+        }
+      ],
+      "primary_location": {
+        "id": "pmh:oai:redalyc.org:473565472007",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://www.redalyc.org/articulo.oa?id=473565472007",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4377196100",
+          "display_name": "Redalyc (Universidad Autónoma del Estado de México)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I179647637",
+          "host_organization_name": "Universidad Autónoma del Estado de México",
+          "host_organization_lineage": [
+            "https://openalex.org/I179647637"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Rosa dos Ventos (Brasil) Num.1 Vol.13",
+        "raw_type": "artículo científico"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://www.redalyc.org/journal/4735/473565472007/473565472007.pdf",
+        "any_repository_has_fulltext": true
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/tourism-business-management",
+          "display_name": "tourism business management",
+          "score": 0.6269999742507935
+        },
+        {
+          "id": "https://openalex.org/keywords/hotel-industry",
+          "display_name": "hotel industry",
+          "score": 0.7200000286102295
+        },
+        {
+          "id": "https://openalex.org/keywords/foodservice-industry",
+          "display_name": "food service industry",
+          "score": 0.6420000195503235
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-transport",
+          "display_name": "tourism transport",
+          "score": 0.7889999747276306
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-agencies",
+          "display_name": "tourism agencies",
+          "score": 0.7760000228881836
+        },
+        {
+          "id": "https://openalex.org/keywords/tourist-attractions",
+          "display_name": "tourist attractions",
+          "score": 0.8899999856948853
+        },
+        {
+          "id": "https://openalex.org/keywords/demand-forecasting",
+          "display_name": "demand forecasting",
+          "score": 0.9490000009536743
+        },
+        {
+          "id": "https://openalex.org/keywords/quality-management",
+          "display_name": "quality management",
+          "score": 0.9449999928474426
+        },
+        {
+          "id": "https://openalex.org/keywords/customer-feedback",
+          "display_name": "customer feedback",
+          "score": 0.8080000281333923
+        },
+        {
+          "id": "https://openalex.org/keywords/executive-compensation",
+          "display_name": "executive compensation",
+          "score": 0.5849999785423279
+        },
+        {
+          "id": "https://openalex.org/keywords/business-innovation",
+          "display_name": "business innovation",
+          "score": 0.4869999885559082
+        },
+        {
+          "id": "https://openalex.org/keywords/business-longevity",
+          "display_name": "business longevity",
+          "score": 0.5789999961853027
+        },
+        {
+          "id": "https://openalex.org/keywords/juiz-de-fora",
+          "display_name": "Juiz de Fora",
+          "score": 0.8460000157356262
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.9404000043869019,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12584",
+          "display_name": "Hospitality and Tourism Education",
+          "score": 0.0471000000834465,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11726",
+          "display_name": "Organizational Management and Innovation",
+          "score": 0.002199999988079071,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1407",
+            "display_name": "Organizational Behavior and Human Resource Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 13.265209
+    },
+    {
+      "id": "https://openalex.org/W4392622574",
+      "doi": "https://doi.org/10.7784/rbtur.v18.2896",
+      "display_name": "Inteligência Artificial nos estudos e pesquisas em Turismo no Brasil",
+      "publication_year": 2024,
+      "publication_date": "2024-03-09",
+      "type": "article",
+      "language": "pt",
+      "cited_by_count": 20,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5068733579",
+            "display_name": "Valdislene Silva dos Santos",
+            "orcid": "https://orcid.org/0000-0002-2410-5902",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2410-5902"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35046152",
+              "display_name": "Universidade Federal do Rio Grande do Norte",
+              "ror": "https://ror.org/04wn09761",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Valdislene Silva dos Santos",
+          "raw_affiliation_strings": [
+            "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil",
+              "institution_ids": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5067525035",
+            "display_name": "Sara Jane Almeida de Sousa",
+            "orcid": "https://orcid.org/0009-0009-6458-3237",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-6458-3237"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35046152",
+              "display_name": "Universidade Federal do Rio Grande do Norte",
+              "ror": "https://ror.org/04wn09761",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Sara Jane Almeida de Sousa",
+          "raw_affiliation_strings": [
+            "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0009-6458-3237",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil",
+              "institution_ids": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Layrane Mayara Lino Santos",
+            "orcid": "https://orcid.org/0000-0001-7418-9780",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7418-9780"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35046152",
+              "display_name": "Universidade Federal do Rio Grande do Norte",
+              "ror": "https://ror.org/04wn09761",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Layrane Mayara Lino Santos",
+          "raw_affiliation_strings": [
+            "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-7418-9780",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil",
+              "institution_ids": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5003049553",
+            "display_name": "Luiz Mendes Filho",
+            "orcid": "https://orcid.org/0000-0002-9175-8903",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9175-8903"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35046152",
+              "display_name": "Universidade Federal do Rio Grande do Norte",
+              "ror": "https://ror.org/04wn09761",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Luiz Augusto Machado Mendes Filho",
+          "raw_affiliation_strings": [
+            "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9175-8903",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil",
+              "institution_ids": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5025525438",
+            "display_name": "Marcelo de Santana Porte",
+            "orcid": "https://orcid.org/0000-0002-7271-6476",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7271-6476"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35046152",
+              "display_name": "Universidade Federal do Rio Grande do Norte",
+              "ror": "https://ror.org/04wn09761",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Marcelo de Santana Porte",
+          "raw_affiliation_strings": [
+            "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-7271-6476",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil",
+              "institution_ids": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5042094328",
+            "display_name": "Marcelo da Silva Taveira",
+            "orcid": "https://orcid.org/0000-0002-5174-7943",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5174-7943"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35046152",
+              "display_name": "Universidade Federal do Rio Grande do Norte",
+              "ror": "https://ror.org/04wn09761",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Marcelo da Silva Taveira",
+          "raw_affiliation_strings": [
+            "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-5174-7943",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil",
+              "institution_ids": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5083513204",
+            "display_name": "M Alexandre",
+            "orcid": "https://orcid.org/0000-0002-0609-9983",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0609-9983"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35046152",
+              "display_name": "Universidade Federal do Rio Grande do Norte",
+              "ror": "https://ror.org/04wn09761",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": false,
+          "raw_author_name": "Mauro Lemuel de Oliveira Alexandre",
+          "raw_affiliation_strings": [
+            "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-0609-9983",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universidade Federal do Rio Grande do Norte (UFRN), Natal, RN, Brasil",
+              "institution_ids": [
+                "https://openalex.org/I35046152"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.7784/rbtur.v18.2896",
+        "doi": "https://doi.org/10.7784/rbtur.v18.2896",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.7784/rbtur.v18.2896",
+        "pdf_url": "https://rbtur.org.br/rbtur/article/download/2896/1575",
+        "source": {
+          "id": "https://openalex.org/S2738544047",
+          "display_name": "Revista Brasileira de Pesquisa em Turismo",
+          "issn_l": "1982-6125",
+          "issn": [
+            "1982-6125"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "poland-20",
+            "scielo"
+          ],
+          "host_organization": "https://openalex.org/P4310312453",
+          "host_organization_name": "Associação Nacional de Pós-Graduação em Turismo",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310312453"
+          ],
+          "host_organization_lineage_names": [
+            "Associação Nacional de Pós-Graduação em Turismo"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Revista Brasileira de Pesquisa em Turismo",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://rbtur.org.br/rbtur/article/download/2896/1575",
+        "any_repository_has_fulltext": true
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/artificial-intelligence-in-research",
+          "display_name": "artificial intelligence in research",
+          "score": 0.878000020980835
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-research",
+          "display_name": "tourism research",
+          "score": 0.9589999914169312
+        },
+        {
+          "id": "https://openalex.org/keywords/doctoral-students",
+          "display_name": "doctoral students",
+          "score": 0.8259999752044678
+        },
+        {
+          "id": "https://openalex.org/keywords/graduate-student-perceptions",
+          "display_name": "graduate student perceptions",
+          "score": 0.6179999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/ai-tools-for-research",
+          "display_name": "AI tools for research",
+          "score": 0.5839999914169312
+        },
+        {
+          "id": "https://openalex.org/keywords/responsible-use-of-ai",
+          "display_name": "responsible AI use",
+          "score": 0.7519999742507935
+        },
+        {
+          "id": "https://openalex.org/keywords/ai-ethics",
+          "display_name": "AI ethics",
+          "score": 0.6470000147819519
+        },
+        {
+          "id": "https://openalex.org/keywords/research-rigor",
+          "display_name": "research rigor",
+          "score": 0.4699999988079071
+        },
+        {
+          "id": "https://openalex.org/keywords/ai-regulation",
+          "display_name": "AI regulation",
+          "score": 0.36000001430511475
+        },
+        {
+          "id": "https://openalex.org/keywords/brazil",
+          "display_name": "Brazil",
+          "score": 0.3930000066757202
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T13904",
+          "display_name": "Artificial Intelligence Applications",
+          "score": 0.4805000126361847,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1702",
+            "display_name": "Artificial Intelligence"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12128",
+          "display_name": "AI in Service Interactions",
+          "score": 0.23250000178813934,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1406",
+            "display_name": "Marketing"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T14414",
+          "display_name": "Artificial Intelligence in Education",
+          "score": 0.09619999676942825,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3304",
+            "display_name": "Education"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 12.514517
+    },
+    {
+      "id": "https://openalex.org/W4403267228",
+      "doi": "https://doi.org/10.59776/2764-5835.2024.6301",
+      "display_name": "“VIAJA PELO SEU INTERIOR” DESAFIOS PARA A DINAMIZAÇÃO DO INTERIOR DE PORTUGAL",
+      "publication_year": 2024,
+      "publication_date": "2024-07-25",
+      "type": "article",
+      "language": "pt",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5024738612",
+            "display_name": "Aristides Faria Lopes dos Santos",
+            "orcid": "https://orcid.org/0000-0002-0071-1772",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0071-1772"
+            ]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I107371206",
+              "display_name": "Federal Institute of São Paulo",
+              "ror": "https://ror.org/005pn5z34",
+              "country_code": "BR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I107371206"
+              ]
+            }
+          ],
+          "countries": [
+            "BR"
+          ],
+          "is_corresponding": true,
+          "raw_author_name": "Aristides Faria Lopes dos Santos",
+          "raw_affiliation_strings": [
+            "Instituto Federal de Educação, Ciência e Tecnologia de São Paulo"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-0071-1772",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Instituto Federal de Educação, Ciência e Tecnologia de São Paulo",
+              "institution_ids": [
+                "https://openalex.org/I107371206"
+              ]
+            }
+          ]
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.59776/2764-5835.2024.6301",
+        "doi": "https://doi.org/10.59776/2764-5835.2024.6301",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.59776/2764-5835.2024.6301",
+        "pdf_url": "https://periodicos.apps.uern.br/index.php/ReBOT/article/download/6301/4333",
+        "source": {
+          "id": "https://openalex.org/S4387292005",
+          "display_name": "REVISTA BRASILEIRA DOS OBSERVATÓRIOS DE TURISMO - ReBOT",
+          "issn_l": "2764-5835",
+          "issn": [
+            "2764-5835"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [
+            "latindex"
+          ],
+          "host_organization": "https://openalex.org/P4310312060",
+          "host_organization_name": "Universidade do Estado do Rio Grande do Norte",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310312060"
+          ],
+          "host_organization_lineage_names": [
+            "Universidade do Estado do Rio Grande do Norte"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-sa",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "REVISTA BRASILEIRA DOS OBSERVATÓRIOS DE TURISMO - ReBOT",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://periodicos.apps.uern.br/index.php/ReBOT/article/download/6301/4333",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/tourist-destination-development",
+          "display_name": "destination development",
+          "score": 0.43700000643730164
+        },
+        {
+          "id": "https://openalex.org/keywords/regional-development",
+          "display_name": "regional development",
+          "score": 0.3179999887943268
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-stakeholders",
+          "display_name": "tourism stakeholders",
+          "score": 0.4519999921321869
+        },
+        {
+          "id": "https://openalex.org/keywords/business-intelligence",
+          "display_name": "business intelligence",
+          "score": 0.6850000023841858
+        },
+        {
+          "id": "https://openalex.org/keywords/market-intelligence",
+          "display_name": "market intelligence",
+          "score": 0.41999998688697815
+        },
+        {
+          "id": "https://openalex.org/keywords/socio-economic-development",
+          "display_name": "socio-economic development",
+          "score": 0.6299999952316284
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism-promotion",
+          "display_name": "tourism promotion",
+          "score": 0.36399999260902405
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T10055",
+          "display_name": "Diverse Aspects of Tourism Research",
+          "score": 0.9009000062942505,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12670",
+          "display_name": "Urbanism, Landscape, and Tourism Studies",
+          "score": 0.03350000083446503,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3316",
+            "display_name": "Cultural Studies"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13136",
+          "display_name": "Community-based Tourism Development and Sustainability",
+          "score": 0.00800000037997961,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1409",
+            "display_name": "Tourism, Leisure and Hospitality Management"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/14",
+            "display_name": "Business, Management and Accounting"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 5.4194245
+    },
+    {
+      "id": "https://openalex.org/W4280638127",
+      "doi": "https://doi.org/10.34117/bjdv8n4-291",
+      "display_name": "Análise econométrica da previsão do fluxo de passageiros no terminal aeroviário após privatização - Estudo de caso do aeroporto de Fortaleza/ Econometric analysis of the forecast of passenger flow at the air terminal after privatization - Fortaleza airport case study",
+      "publication_year": 2022,
+      "publication_date": "2022-04-14",
+      "type": "article",
+      "language": "pt",
+      "cited_by_count": 0,
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5046538348",
+            "display_name": "Bruno da Silva Sales",
+            "orcid": "https://orcid.org/0000-0003-1430-864X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1430-864X"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Bruno da Silva Sales",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5028032018",
+            "display_name": "Pedro Henrique Frota Barbosa",
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Pedro Henrique Frota Barbosa",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5001203999",
+            "display_name": "Viviane Adriano Falcão",
+            "orcid": "https://orcid.org/0000-0003-0850-4281",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0850-4281"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Viviane Adriano Falcão",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5012254722",
+            "display_name": "Paulo Victor Carneiro Araujo",
+            "orcid": "https://orcid.org/0000-0003-2719-5488",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2719-5488"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Paulo Victor Carneiro Araujo",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5014618962",
+            "display_name": "Nelson Bezerra Ferreira",
+            "orcid": "https://orcid.org/0000-0003-2817-8313",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2817-8313"
+            ]
+          },
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "raw_author_name": "Nelson Bezerra Ferreira Junior",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.34117/bjdv8n4-291",
+        "doi": "https://doi.org/10.34117/bjdv8n4-291",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.34117/bjdv8n4-291",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210234566",
+          "display_name": "Brazilian Journal of Development",
+          "issn_l": "2525-8761",
+          "issn": [
+            "2525-8761"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [
+            "jufo-1"
+          ],
+          "host_organization": "https://openalex.org/P4310312106",
+          "host_organization_name": "Brazilian Journal of Development",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310312106"
+          ],
+          "host_organization_lineage_names": [
+            "Brazilian Journal of Development"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Brazilian Journal of Development",
+        "raw_type": "journal-article"
+      },
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://doi.org/10.34117/bjdv8n4-291",
+        "any_repository_has_fulltext": false
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/passenger-flow-prediction",
+          "display_name": "passenger demand forecasting",
+          "score": 0.796999990940094
+        },
+        {
+          "id": "https://openalex.org/keywords/airport-privatization",
+          "display_name": "airport privatization",
+          "score": 0.8069999814033508
+        },
+        {
+          "id": "https://openalex.org/keywords/airport-demand",
+          "display_name": "airport demand",
+          "score": 0.5450000166893005
+        },
+        {
+          "id": "https://openalex.org/keywords/linear-regression",
+          "display_name": "linear regression",
+          "score": 0.574999988079071
+        },
+        {
+          "id": "https://openalex.org/keywords/concession-contracts",
+          "display_name": "concession contracts",
+          "score": 0.3089999854564667
+        },
+        {
+          "id": "https://openalex.org/keywords/tourism",
+          "display_name": "tourism",
+          "score": 0.4650000035762787
+        },
+        {
+          "id": "https://openalex.org/keywords/civil-aviation",
+          "display_name": "civil aviation",
+          "score": 0.5
+        }
+      ],
+      "topics": [
+        {
+          "id": "https://openalex.org/T11599",
+          "display_name": "Aviation Industry Analysis and Trends",
+          "score": 1.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2000",
+            "display_name": "General Economics, Econometrics and Finance"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/20",
+            "display_name": "Economics, Econometrics and Finance"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11489",
+          "display_name": "Air Traffic Management and Optimization",
+          "score": 9.999999747378752E-05,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2202",
+            "display_name": "Aerospace Engineering"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/22",
+            "display_name": "Engineering"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T14116",
+          "display_name": "Aviation History and Innovations",
+          "score": 0.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1207",
+            "display_name": "History and Philosophy of Science"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/12",
+            "display_name": "Arts and Humanities"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        }
+      ],
+      "relevance_score": 3.5364466
+    }
+  ],
+  "group_by": []
+}

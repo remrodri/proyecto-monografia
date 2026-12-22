@@ -1,0 +1,44 @@
+[      48ms] [LOG] %c Console Ninja extension is connected to Vite, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :1
+[     399ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=0e95b55f:20103
+[    1630ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[    1631ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[    1631ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[    1631ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[    1631ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[    2305ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[    2703ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[15050381ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:865
+[15065666ms] [LOG] %c Console Ninja extension is connected to Vite, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :1
+[15068266ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=0e95b55f:20103
+[15070469ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[15070471ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[15070471ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[15070472ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[15070474ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[15073578ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[15073603ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[15113531ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:865
+[15114821ms] [LOG] %c Console Ninja extension is connected to Vite, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :1
+[15116700ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=0e95b55f:20103
+[15118827ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[15118828ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[15118828ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[15118828ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[15118829ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[15120473ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[15120702ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[15174668ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:865
+[27198207ms] [LOG] %c Console Ninja extension is connected to Vite, background: rgb(30,30,30); color: rgb(255,213,92) see https://tinyurl.com/2vt8jxzw for more info. @ :1
+[27199508ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=0e95b55f:20103
+[27201822ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[27201823ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[27201824ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[27201825ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[27201826ms] [ERROR] forwardRef render functions accept exactly two parameters: props and ref. %s Did you forget to use the ref parameter? @ :1
+[27204343ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[27204445ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[69740412ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:5173/:1
+[69752561ms] [LOG] user:::  {id: 690d075b48e72f6cd5c06c06, firstName: Rembert Rodrigo, lastName: Tucuman Alarcon, phone: 783127332, email: rembert.rodrigo@gmail.com} @ http://localhost:5173/src/pages/Guide/GuideDrawerContainer.tsx:19
+[69752574ms] [LOG] user:::  {id: 690d075b48e72f6cd5c06c06, firstName: Rembert Rodrigo, lastName: Tucuman Alarcon, phone: 783127332, email: rembert.rodrigo@gmail.com} @ http://localhost:5173/src/pages/Guide/GuideDrawerContainer.tsx:19
+[69754994ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69
+[69755350ms] [LOG] tpAll:::  {statusCode: 200, message: Paquetes turísticos encontrados exitosamente, data: Array(14)} @ http://localhost:5173/src/features/tourPackage/service/TourPackageService.ts:69

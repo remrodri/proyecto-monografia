@@ -1,0 +1,124 @@
+{
+  "task": "T-810",
+  "spec": "SPEC 008",
+  "verificationDate": "2026-11-21",
+  "method": "Servicio compilado ejecutado en modo de solo lectura contra MongoDB local; datos ficticios.",
+  "database": "tourOperatorAPIDB",
+  "dataOrigin": "simulated",
+  "validationStatus": "technical-only",
+  "businessValidation": false,
+  "contractVersion": "1.2.0",
+  "release": "t810-v1",
+  "asOf": "2026-11-13T23:59:59.999Z",
+  "timeZone": "UTC",
+  "includedStatuses": [
+    "pending",
+    "confirmed",
+    "paid",
+    "completed"
+  ],
+  "excludedStatuses": [
+    "cancelled"
+  ],
+  "cases": [
+    {
+      "dateRangeId": "b74b1d3525c393ceca26e99a",
+      "packageName": "Paquete simulado uyuni-cultural",
+      "destinationName": "Salar de Uyuni",
+      "departureStartDate": "2026-11-28T00:00:00.000Z",
+      "departureState": "pending",
+      "capacity": 14,
+      "state": "available",
+      "totals": {
+        "bookings": 2,
+        "tourists": 5,
+        "reservedRevenue": 3500,
+        "eventDays": 2
+      },
+      "window": {
+        "from": "2026-10-04T00:00:00.000Z",
+        "to": "2026-11-13T00:00:00.000Z",
+        "observedDays": 41,
+        "status": "open"
+      },
+      "rhythm": {
+        "bookingsPerDay": 0.05,
+        "touristsPerDay": 0.12
+      },
+      "series": {
+        "granularity": "day",
+        "points": 41
+      },
+      "warnings": [
+        "Datos ficticios: el conjunto incluye registros simulados y legados preservados; no representan observaciones reales de una empresa.",
+        "PARTIAL_WINDOW: la ventana termina antes del inicio de la salida; el ritmo corresponde a una observación parcial."
+      ]
+    },
+    {
+      "dateRangeId": "e962d231b2127f7265cabc2f",
+      "packageName": "Paquete simulado uyuni-aventura",
+      "destinationName": "Salar de Uyuni",
+      "departureStartDate": "2025-11-26T00:00:00.000Z",
+      "departureState": "completed",
+      "capacity": 17,
+      "state": "available",
+      "totals": {
+        "bookings": 8,
+        "tourists": 15,
+        "reservedRevenue": 14250,
+        "eventDays": 8
+      },
+      "window": {
+        "from": "2025-09-25T00:00:00.000Z",
+        "to": "2025-11-26T00:00:00.000Z",
+        "observedDays": 63,
+        "status": "closed"
+      },
+      "rhythm": {
+        "bookingsPerDay": 0.13,
+        "touristsPerDay": 0.24
+      },
+      "series": {
+        "granularity": "day",
+        "points": 63
+      },
+      "warnings": [
+        "Datos ficticios: el conjunto incluye registros simulados y legados preservados; no representan observaciones reales de una empresa."
+      ]
+    }
+  ],
+  "t809Consistency": {
+    "dateRangeId": "b74b1d3525c393ceca26e99a",
+    "contractVersion": "1.1.0",
+    "release": "t809-v1",
+    "bookings": 2,
+    "tourists": 5,
+    "reservedRevenue": 3500
+  },
+  "automatedChecks": {
+    "specificTests": {
+      "passed": 12,
+      "total": 12
+    },
+    "backendTests": {
+      "suites": 13,
+      "passed": 91,
+      "total": 91
+    },
+    "backendBuild": "passed",
+    "frontendRegressionBuild": "passed",
+    "frontendRegressionTests": {
+      "files": 7,
+      "passed": 22,
+      "total": 22
+    }
+  },
+  "notImplemented": [
+    "Anticipación de reserva",
+    "Comparaciones entre salidas, paquetes, destinos o tipos",
+    "Consumo frontend de la serie",
+    "Predicción"
+  ],
+  "pendingTask": "T-811"
+}
+

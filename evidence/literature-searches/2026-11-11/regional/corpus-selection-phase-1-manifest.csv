@@ -1,0 +1,5 @@
+role,file,rows,sha256
+input,evidence/literature-searches/2026-11-11/regional/redalyc-first-page-candidates.csv,49,5fea25917b4adc70c9f8e19f7445a0e5abcde74fe9eaaf7c066e6ae99f19fba3
+input,evidence/literature-searches/2026-11-10/openalex-definitive/definitive-deduplicated-v2.csv,735,fcd0b2b35a25b535fdea7f87961982059fa53929c068f4cf650479a4c33c1fed
+output,evidence/literature-searches/2026-11-11/regional/regional-openalex-reconciliation.csv,49,87c80e055283a63b83d395e2e33c594db0a2e58cf292ced386239b6af80321fb
+output,evidence/literature-searches/2026-11-11/regional/regional-title-screening.csv,49,b57c2d77af87686e7de0e7a7d0ab462b13a7e9c36920ac9b7114672133eee719

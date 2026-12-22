@@ -1,0 +1,180 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - banner [ref=f1e5]:
+        - generic [ref=f1e7]:
+          - link [ref=f1e288] [cursor=pointer]:
+            - /url: /
+            - text: Operadora de turismo
+          - generic [ref=f1e9]:
+            - button [ref=f1e289] [cursor=pointer]:
+              - paragraph [ref=f1e11]: Inicio
+            - button [ref=f1e290] [cursor=pointer]:
+              - paragraph [ref=f1e13]: Destinos
+            - button [ref=f1e291] [cursor=pointer]:
+              - paragraph [ref=f1e15]: Paquetes
+            - button [ref=f1e292] [cursor=pointer]:
+              - paragraph [ref=f1e17]: Reseñas
+            - button [ref=f1e293] [cursor=pointer]:
+              - paragraph [ref=f1e19]: Contacto
+            - button [ref=f1e294] [cursor=pointer]:
+              - paragraph [ref=f1e21]: Consultar reserva
+            - button [ref=f1e295] [cursor=pointer]:
+              - paragraph [ref=f1e23]: Iniciar sesion
+      - generic [ref=f1e24]:
+        - paragraph [ref=f1e25]: DESCUBRE BOLIVIA
+        - heading [level=6] [ref=f1e296]: CON NOSOTROS
+      - separator [ref=f1e27]
+      - generic [ref=f1e31]:
+        - paragraph [ref=f1e32]: Elije tu próxima aventura
+        - button [ref=f1e297] [cursor=pointer]: Ver paquetes
+    - generic [ref=f1e36]:
+      - generic [ref=f1e37]: Nuestros destinos
+      - generic [ref=f1e38]:
+        - button [ref=f1e298] [cursor=pointer]:
+          - generic [ref=f1e41]: Incachaca
+          - generic [ref=f1e43]: Click para ver mas
+        - button [ref=f1e299] [cursor=pointer]:
+          - generic [ref=f1e47]: Salar de Uyuni
+          - generic [ref=f1e49]: Click para ver mas
+        - button [ref=f1e300] [cursor=pointer]:
+          - generic [ref=f1e53]: Laguna Corani
+          - generic [ref=f1e55]: Click para ver mas
+        - button [ref=f1e301] [cursor=pointer]:
+          - generic [ref=f1e59]: Cañon de Tuta Wallpa
+          - generic [ref=f1e61]: Click para ver mas
+        - button [ref=f1e302] [cursor=pointer]:
+          - generic [ref=f1e65]: Toro Toro
+          - generic [ref=f1e67]: Click para ver mas
+        - button [ref=f1e303] [cursor=pointer]:
+          - generic [ref=f1e71]: Villa Tunari
+          - generic [ref=f1e73]: Click para ver mas
+    - generic [ref=f1e77]:
+      - generic [ref=f1e78]: Nuestros paquetes
+      - generic [ref=f1e163]:
+        - generic [ref=f1e165]:
+          - heading [level=6] [ref=f1e304]: Incachaca Full Day
+          - generic [ref=f1e167]:
+            - paragraph [ref=f1e168]: "Precio (BS.): 80"
+            - paragraph [ref=f1e169]: "Duración (días): 1"
+        - generic [ref=f1e171]:
+          - heading [level=6] [ref=f1e305]: Salar de Uyuni 2D/1N
+          - generic [ref=f1e173]:
+            - paragraph [ref=f1e174]: "Precio (BS.): 500"
+            - paragraph [ref=f1e175]: "Duración (días): 2"
+        - generic [ref=f1e177]:
+          - heading [level=6] [ref=f1e306]: Laguna Corani Full Day
+          - generic [ref=f1e179]:
+            - paragraph [ref=f1e180]: "Precio (BS.): 80"
+            - paragraph [ref=f1e181]: "Duración (días): 1"
+        - generic [ref=f1e183]:
+          - heading [level=6] [ref=f1e307]: Villa Tunari 2D/1N
+          - generic [ref=f1e185]:
+            - paragraph [ref=f1e186]: "Precio (BS.): 500"
+            - paragraph [ref=f1e187]: "Duración (días): 2"
+        - generic [ref=f1e189]:
+          - heading [level=6] [ref=f1e308]: Toro Toro 2D/1N
+          - generic [ref=f1e191]:
+            - paragraph [ref=f1e192]: "Precio (BS.): 450"
+            - paragraph [ref=f1e193]: "Duración (días): 2"
+        - generic [ref=f1e195]:
+          - heading [level=6] [ref=f1e309]: Villa Tunari 2D/1N
+          - generic [ref=f1e197]:
+            - paragraph [ref=f1e198]: "Precio (BS.): 600"
+            - paragraph [ref=f1e199]: "Duración (días): 2"
+        - generic [ref=f1e201]:
+          - heading [level=6] [ref=f1e310]: Paquete simulado incachaca-cultural
+          - generic [ref=f1e203]:
+            - paragraph [ref=f1e204]: "Precio (BS.): 180"
+            - paragraph [ref=f1e205]: "Duración (días): 1"
+        - generic [ref=f1e207]:
+          - heading [level=6] [ref=f1e311]: Paquete simulado uyuni-aventura
+          - generic [ref=f1e209]:
+            - paragraph [ref=f1e210]: "Precio (BS.): 950"
+            - paragraph [ref=f1e211]: "Duración (días): 3"
+        - generic [ref=f1e213]:
+          - heading [level=6] [ref=f1e312]: Paquete simulado corani-eco
+          - generic [ref=f1e215]:
+            - paragraph [ref=f1e216]: "Precio (BS.): 420"
+            - paragraph [ref=f1e217]: "Duración (días): 2"
+        - generic [ref=f1e219]:
+          - heading [level=6] [ref=f1e313]: Paquete simulado tutawallpa-fotografico
+          - generic [ref=f1e221]:
+            - paragraph [ref=f1e222]: "Precio (BS.): 260"
+            - paragraph [ref=f1e223]: "Duración (días): 1"
+        - generic [ref=f1e225]:
+          - heading [level=6] [ref=f1e314]: Paquete simulado torotoro-aventura
+          - generic [ref=f1e227]:
+            - paragraph [ref=f1e228]: "Precio (BS.): 780"
+            - paragraph [ref=f1e229]: "Duración (días): 3"
+        - generic [ref=f1e231]:
+          - heading [level=6] [ref=f1e315]: Paquete simulado villa-tunari-eco
+          - generic [ref=f1e233]:
+            - paragraph [ref=f1e234]: "Precio (BS.): 480"
+            - paragraph [ref=f1e235]: "Duración (días): 2"
+        - generic [ref=f1e237]:
+          - heading [level=6] [ref=f1e316]: Paquete simulado uyuni-cultural
+          - generic [ref=f1e239]:
+            - paragraph [ref=f1e240]: "Precio (BS.): 700"
+            - paragraph [ref=f1e241]: "Duración (días): 2"
+        - generic [ref=f1e243]:
+          - heading [level=6] [ref=f1e317]: Paquete simulado villa-tunari-gastronomico
+          - generic [ref=f1e245]:
+            - paragraph [ref=f1e246]: "Precio (BS.): 300"
+            - paragraph [ref=f1e247]: "Duración (días): 1"
+    - generic [ref=f1e81]:
+      - heading [level=4] [ref=f1e318]: Opiniones de nuestros clientes
+      - generic [ref=f1e83]:
+        - generic [ref=f1e86]:
+          - heading [level=6] [ref=f1e320]: Ana López
+          - paragraph [ref=f1e92]: "\"¡Excelente experiencia! Todo muy bien organizado y el guía fue muy amable.\""
+        - generic [ref=f1e95]:
+          - heading [level=6] [ref=f1e322]: Carlos Pérez
+          - paragraph [ref=f1e101]: "\"El tour estuvo genial, y cada momento fue realmente memorable.\""
+        - generic [ref=f1e104]:
+          - heading [level=6] [ref=f1e324]: María Fernández
+          - paragraph [ref=f1e110]: "\"Muy recomendable, paisajes hermosos y atención personalizada.\""
+    - generic [ref=f1e112]:
+      - heading [level=4] [ref=f1e325]: ¡Contáctanos!
+      - paragraph [ref=f1e114]: ¿Tienes dudas o quieres más información? Escríbenos por WhatsApp.
+      - link [ref=f1e326] [cursor=pointer]:
+        - /url: https://wa.me/59178312732?text=Hola,%20quiero%20más%20información%20sobre%20los%20paquetes%20turisticos
+        - text: Enviar mensaje
+    - contentinfo [ref=f1e117]:
+      - generic [ref=f1e118]:
+        - heading [level=6] [ref=f1e327]: Operadora de turismo
+        - generic [ref=f1e120]:
+          - link [ref=f1e121] [cursor=pointer]:
+            - /url: https://facebook.com
+          - link [ref=f1e124] [cursor=pointer]:
+            - /url: https://instagram.com
+          - link [ref=f1e127] [cursor=pointer]:
+            - /url: https://twitter.com
+          - link [ref=f1e130] [cursor=pointer]:
+            - /url: https://youtube.com
+      - paragraph [ref=f1e133]: © 2026 Operadora de turismo. Todos los derechos reservados.
+  - dialog [ref=f1e330]:
+    - generic [ref=f1e332]:
+      - heading "Iniciar sesión _" [level=1] [ref=f1e333]:
+        - generic [ref=f1e334]:
+          - text: Iniciar sesión
+          - generic [ref=f1e335]: _
+      - button "close" [ref=f1e336] [cursor=pointer]
+      - generic [ref=f1e340]:
+        - generic [ref=f1e341]:
+          - generic [ref=f1e342]:
+            - generic: Correo electrónico
+            - generic [ref=f1e343]:
+              - textbox "Correo electrónico" [ref=f1e344]
+              - group [aria-hidden]:
+                - generic: Correo electrónico
+          - generic [ref=f1e345]:
+            - generic: Contraseña
+            - generic [ref=f1e346]:
+              - textbox "Contraseña" [ref=f1e347]
+              - button "toggle password visibility" [ref=f1e349] [cursor=pointer]
+              - group [aria-hidden]:
+                - generic: Contraseña
+          - link "¿Olvidaste tu contraseña?" [ref=f1e352] [cursor=pointer]:
+            - /url: /configuracion-de-seguridad/restablecer-contraseña
+        - button "Ingresar" [ref=f1e354] [cursor=pointer]

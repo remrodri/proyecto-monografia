@@ -1,0 +1,2 @@
+"search_id","platform","executed_at","query","search_scope","filter","reported_total","retrieved","raw_file"
+"B2","OpenAlex","2026-11-10T11:22:18-04:00","""tourism dashboard"" OR ""tourism performance dashboard"" OR ""tourism analytics dashboard"" OR ""tour operator dashboard""","search.title_and_abstract","from_publication_date:2015-01-01,to_publication_date:2026-11-10,type:article|review","20","20","literature-searches/2026-11-10/openalex-pilot-v6/openalex-b2.json"

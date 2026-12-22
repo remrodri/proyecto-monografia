@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1040" viewBox="0 0 1800 1040">
+  <rect width="1800" height="1040" fill="#ffffff"/>
+  <style>.title{font:700 34px Arial;fill:#17324d}.head{font:700 22px Arial;fill:#17324d}.text{font:17px Arial;fill:#243746}.note{font:16px Arial;fill:#4d6172}.a{fill:#e8f2fb;stroke:#3973a5;stroke-width:3}.b{fill:#eaf6ee;stroke:#3f8053;stroke-width:3}.c{fill:#fff1cf;stroke:#b47b12;stroke-width:3}.off{fill:#f2f4f5;stroke:#7d8b94;stroke-width:3}</style>
+  <text x="900" y="58" text-anchor="middle" class="title">Niveles de evidencia y alcance de interpretación</text>
+  <polygon points="900,140 1250,360 550,360" class="a"/><text x="900" y="235" text-anchor="middle" class="head">Diseño del modelo</text><text x="900" y="280" text-anchor="middle" class="text">OKR · KPI · predicción · decisiones · aprendizaje</text>
+  <polygon points="550,400 1250,400 1510,650 290,650" class="b"/><text x="900" y="485" text-anchor="middle" class="head">Evidencia técnica</text><text x="900" y="530" text-anchor="middle" class="text"><tspan x="900">Datos reproducibles · contratos · pruebas</tspan><tspan x="900" dy="30">resumen, lista y detalle descriptivo</tspan></text>
+  <polygon points="290,690 1510,690 1700,900 100,900" class="c"/><text x="900" y="770" text-anchor="middle" class="head">Demostración simulada Q3 2026</text><text x="900" y="815" text-anchor="middle" class="text"><tspan x="900">Fórmulas, estados y aprendizaje del ciclo</tspan><tspan x="900" dy="30">sin observación empresarial</tspan></text>
+  <rect x="1320" y="120" width="390" height="190" rx="22" class="off"/><text x="1515" y="170" text-anchor="middle" class="head">Límite común</text><text x="1515" y="215" text-anchor="middle" class="text"><tspan x="1515">No demuestra causalidad</tspan><tspan x="1515" dy="30">ni impacto empresarial</tspan></text>
+  <text x="900" y="980" text-anchor="middle" class="note">Nota. Elaboración propia. Cada nivel responde preguntas distintas y no sustituye la validación organizacional.</text>
+</svg>

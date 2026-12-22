@@ -1,0 +1,272 @@
+- generic [ref=f3e358]:
+  - generic [ref=f3e360]:
+    - button "open drawer" [ref=f3e362] [cursor=pointer]
+    - separator [ref=f3e365]
+    - list [ref=f3e366]:
+      - button "En este modulo puedes gestionar el personal registrado de la operadora que incluye administradores, operadores de venta, guias de turismo" [ref=f3e367] [cursor=pointer]
+      - paragraph [ref=f3e372]: Personal
+    - separator [ref=f3e373]
+    - list [ref=f3e374]:
+      - button "En este modulo puedes crear y gestionar los paquetes turisticos registrados, tambien gestionar su disponibilidad y sus fechas disponibles" [ref=f3e375] [cursor=pointer]
+      - paragraph [ref=f3e380]: Paquetes
+      - button "En este modulo puedes gestionar los tipos de tour registrados" [ref=f3e381] [cursor=pointer]
+      - paragraph [ref=f3e388]: Tipos
+      - button "En este modulo puedes crear nuevos destinos turisticos y gestionar los destinos existentes" [ref=f3e389] [cursor=pointer]
+      - paragraph [ref=f3e394]: Destinos
+      - button "En este modulo puedes crear, gestionar y buscar las reservas registradas, ademas puedes gestionar pagos y cancelaciones de los mismos" [ref=f3e395] [cursor=pointer]
+      - paragraph [ref=f3e400]: Reservas
+    - separator [ref=f3e401]
+    - list [ref=f3e402]:
+      - button "En este modulo puedes crear, gestionar y buscar los turistas registrados" [ref=f3e403] [cursor=pointer]
+      - paragraph [ref=f3e408]: Turistas
+    - separator [ref=f3e409]
+    - list [ref=f3e410]:
+      - button "En este modulo puedes visualizar reportes sobre datos relevantes de la operadora de turismo" [ref=f3e411] [cursor=pointer]
+      - paragraph [ref=f3e416]: Reportes
+    - separator [ref=f3e417]
+    - list [ref=f3e418]:
+      - button "En este módulo puedes consultar la planificación comercial y operativa de salidas turísticas con analítica descriptiva y predictiva" [ref=f3e419] [cursor=pointer]
+      - paragraph [ref=f3e425]: Analítica
+  - generic [ref=f3e426]:
+    - banner [ref=f3e428]:
+      - generic [ref=f3e429]:
+        - generic [ref=f3e430]:
+          - generic [ref=f3e431]: JOSÉ CARLOS ROJAS ME1B3C@
+          - generic [aria-hidden] [ref=f3e432]: JOSÉ CARLOS ROJAS ME1B3C@
+        - button [ref=f3e434] [cursor=pointer]
+    - generic [ref=f3e441]:
+      - generic [ref=f3e443]:
+        - generic [ref=f3e444]:
+          - heading "Reservas _" [level=4] [ref=f3e445]:
+            - generic [ref=f3e446]:
+              - text: Reservas
+              - generic [ref=f3e447]: _
+          - generic [ref=f3e449]:
+            - generic: Buscar por codigo
+            - generic [ref=f3e450]:
+              - textbox "Buscar por codigo" [ref=f3e451]
+              - button [ref=f3e453] [cursor=pointer]
+              - group [aria-hidden]:
+                - generic: Buscar por codigo
+        - generic [ref=f3e456]:
+          - generic [ref=f3e457]:
+            - generic: Estado
+            - generic [ref=f3e458]:
+              - combobox [ref=f3e459] [cursor=pointer]
+              - textbox [aria-hidden]
+              - group [aria-hidden]:
+                - generic: Estado
+          - generic [ref=f3e460]:
+            - generic: Paquete
+            - generic [ref=f3e461]:
+              - combobox [ref=f3e462] [cursor=pointer]
+              - textbox [aria-hidden]
+              - group [aria-hidden]:
+                - generic: Paquete
+        - button "nuevo" [ref=f3e463] [cursor=pointer]
+      - generic [ref=f3e465]:
+        - generic [ref=f3e467]:
+          - paragraph [ref=f3e468]: Codigo de reserva
+          - paragraph [ref=f3e469]: Nombre del paquete
+          - paragraph [ref=f3e470]: Costo total
+          - paragraph [ref=f3e471]: Saldo
+        - generic [ref=f3e474]:
+          - generic [ref=f3e475]:
+            - generic [ref=f3e476]: 1. RSV-EB3F3155DF51
+            - generic [ref=f3e477]:
+              - paragraph
+            - paragraph [ref=f3e479]: 480.00 Bs.
+            - generic [ref=f3e480]: 370.00 Bs.
+          - button "more" [ref=f3e484] [cursor=pointer]
+        - generic [ref=f3e489]:
+          - generic [ref=f3e490]:
+            - generic [ref=f3e491]: 2. RSV-E7F957C597CF
+            - generic [ref=f3e492]:
+              - paragraph
+            - paragraph [ref=f3e494]: 960.00 Bs.
+            - generic [ref=f3e495]: 31.00 Bs.
+          - button "more" [ref=f3e499] [cursor=pointer]
+        - generic [ref=f3e504]:
+          - generic [ref=f3e505]:
+            - generic [ref=f3e506]: 3. RSV-E5AC7121854E
+            - generic [ref=f3e507]:
+              - paragraph
+            - paragraph [ref=f3e509]: 1920.00 Bs.
+            - generic [ref=f3e510]: 1126.00 Bs.
+          - button "more" [ref=f3e514] [cursor=pointer]
+        - generic [ref=f3e519]:
+          - generic [ref=f3e520]:
+            - generic [ref=f3e521]: 4. RSV-D118B6009D5A
+            - generic [ref=f3e522]:
+              - paragraph
+            - paragraph [ref=f3e524]: 2100.00 Bs.
+            - generic [ref=f3e525]: 274.00 Bs.
+          - button "more" [ref=f3e529] [cursor=pointer]
+        - generic [ref=f3e534]:
+          - generic [ref=f3e535]:
+            - generic [ref=f3e536]: 5. RSV-BFFED2B5BB96
+            - generic [ref=f3e537]:
+              - paragraph
+            - paragraph [ref=f3e539]: 1900.00 Bs.
+            - generic [ref=f3e540]: 835.00 Bs.
+          - button "more" [ref=f3e544] [cursor=pointer]
+        - generic [ref=f3e549]:
+          - generic [ref=f3e550]:
+            - generic [ref=f3e551]: 6. RSV-BCF69761EBAC
+            - generic [ref=f3e552]:
+              - paragraph
+            - paragraph [ref=f3e554]: 2800.00 Bs.
+            - generic [ref=f3e555]: Cancelado
+          - button "more" [ref=f3e559] [cursor=pointer]
+        - generic [ref=f3e564]:
+          - generic [ref=f3e565]:
+            - generic [ref=f3e566]: 7. RSV-B976543A1F9D
+            - generic [ref=f3e567]:
+              - paragraph
+            - paragraph [ref=f3e569]: 600.00 Bs.
+            - generic [ref=f3e570]: No tiene
+          - button "more" [ref=f3e574] [cursor=pointer]
+        - generic [ref=f3e579]:
+          - generic [ref=f3e580]:
+            - generic [ref=f3e581]: 8. RSV-B2B807A39776
+            - generic [ref=f3e582]:
+              - paragraph
+            - paragraph [ref=f3e584]: 1400.00 Bs.
+            - generic [ref=f3e585]: 1081.00 Bs.
+          - button "more" [ref=f3e589] [cursor=pointer]
+        - generic [ref=f3e594]:
+          - generic [ref=f3e595]:
+            - generic [ref=f3e596]: 9. RSV-B00A348DEB17
+            - generic [ref=f3e597]:
+              - paragraph
+            - paragraph [ref=f3e599]: 1200.00 Bs.
+            - generic [ref=f3e600]: Cancelado
+          - button "more" [ref=f3e604] [cursor=pointer]
+        - generic [ref=f3e609]:
+          - generic [ref=f3e610]:
+            - generic [ref=f3e611]: 10. RSV-7FEC86E8EABE
+            - generic [ref=f3e612]:
+              - paragraph
+            - paragraph [ref=f3e614]: 3120.00 Bs.
+            - generic [ref=f3e615]: 3120.00 Bs.
+          - button "more" [ref=f3e619] [cursor=pointer]
+        - generic [ref=f3e624]:
+          - generic [ref=f3e625]:
+            - generic [ref=f3e626]: 11. RSV-6B7D77274768
+            - generic [ref=f3e627]:
+              - paragraph
+            - paragraph [ref=f3e629]: 1560.00 Bs.
+            - generic [ref=f3e630]: 1560.00 Bs.
+          - button "more" [ref=f3e634] [cursor=pointer]
+        - generic [ref=f3e639]:
+          - generic [ref=f3e640]:
+            - generic [ref=f3e641]: 12. RSV-66899486F52F
+            - generic [ref=f3e642]:
+              - paragraph
+            - paragraph [ref=f3e644]: 1400.00 Bs.
+            - generic [ref=f3e645]: 84.00 Bs.
+          - button "more" [ref=f3e649] [cursor=pointer]
+        - generic [ref=f3e654]:
+          - generic [ref=f3e655]:
+            - generic [ref=f3e656]: 13. RSV-5B8CE578B09F
+            - generic [ref=f3e657]:
+              - paragraph
+            - paragraph [ref=f3e659]: 1900.00 Bs.
+            - generic [ref=f3e660]: Cancelado
+          - button "more" [ref=f3e664] [cursor=pointer]
+        - generic [ref=f3e669]:
+          - generic [ref=f3e670]:
+            - generic [ref=f3e671]: 14. RSV-5A22569C56C5
+            - generic [ref=f3e672]:
+              - paragraph
+            - paragraph [ref=f3e674]: 950.00 Bs.
+            - generic [ref=f3e675]: 429.00 Bs.
+          - button "more" [ref=f3e679] [cursor=pointer]
+        - generic [ref=f3e684]:
+          - generic [ref=f3e685]:
+            - generic [ref=f3e686]: 15. RSV-5493BF00A57D
+            - generic [ref=f3e687]:
+              - paragraph
+            - paragraph [ref=f3e689]: 950.00 Bs.
+            - generic [ref=f3e690]: Cancelado
+          - button "more" [ref=f3e694] [cursor=pointer]
+        - generic [ref=f3e699]:
+          - generic [ref=f3e700]:
+            - generic [ref=f3e701]: 16. RSV-3D3F7A65EA20
+            - generic [ref=f3e702]:
+              - paragraph
+            - paragraph [ref=f3e704]: 1440.00 Bs.
+            - generic [ref=f3e705]: Cancelado
+          - button "more" [ref=f3e709] [cursor=pointer]
+        - generic [ref=f3e714]:
+          - generic [ref=f3e715]:
+            - generic [ref=f3e716]: 17. RSV-3324ECBFCA42
+            - generic [ref=f3e717]:
+              - paragraph
+            - paragraph [ref=f3e719]: 950.00 Bs.
+            - generic [ref=f3e720]: 463.00 Bs.
+          - button "more" [ref=f3e724] [cursor=pointer]
+        - generic [ref=f3e729]:
+          - generic [ref=f3e730]:
+            - generic [ref=f3e731]: 18. RSV-0212814ACE65
+            - generic [ref=f3e732]:
+              - paragraph
+            - paragraph [ref=f3e734]: 1680.00 Bs.
+            - generic [ref=f3e735]: 1680.00 Bs.
+          - button "more" [ref=f3e739] [cursor=pointer]
+        - generic [ref=f3e744]:
+          - generic [ref=f3e745]:
+            - generic [ref=f3e746]: 19. RSV-F39B74A597E9
+            - generic [ref=f3e747]:
+              - paragraph
+            - paragraph [ref=f3e749]: 180.00 Bs.
+            - generic [ref=f3e750]: Cancelado
+          - button "more" [ref=f3e754] [cursor=pointer]
+        - generic [ref=f3e759]:
+          - generic [ref=f3e760]:
+            - generic [ref=f3e761]: 20. RSV-C80E953E6BBB
+            - generic [ref=f3e762]:
+              - paragraph
+            - paragraph [ref=f3e764]: 480.00 Bs.
+            - generic [ref=f3e765]: Cancelado
+          - button "more" [ref=f3e769] [cursor=pointer]
+        - generic [ref=f3e774]:
+          - generic [ref=f3e775]:
+            - generic [ref=f3e776]: 21. RSV-BF34238EE3F4
+            - generic [ref=f3e777]:
+              - paragraph
+            - paragraph [ref=f3e779]: 1040.00 Bs.
+            - generic [ref=f3e780]: 151.00 Bs.
+          - button "more" [ref=f3e784] [cursor=pointer]
+        - generic [ref=f3e789]:
+          - generic [ref=f3e790]:
+            - generic [ref=f3e791]: 22. RSV-845C8392EE81
+            - generic [ref=f3e792]:
+              - paragraph
+            - paragraph [ref=f3e794]: 1040.00 Bs.
+            - generic [ref=f3e795]: 193.00 Bs.
+          - button "more" [ref=f3e799] [cursor=pointer]
+        - generic [ref=f3e804]:
+          - generic [ref=f3e805]:
+            - generic [ref=f3e806]: 23. RSV-45119C4CCBDC
+            - generic [ref=f3e807]:
+              - paragraph
+            - paragraph [ref=f3e809]: 2850.00 Bs.
+            - generic [ref=f3e810]: Cancelado
+          - button "more" [ref=f3e814] [cursor=pointer]
+        - generic [ref=f3e819]:
+          - generic [ref=f3e820]:
+            - generic [ref=f3e821]: 24. RSV-B39E8573637D
+            - generic [ref=f3e822]:
+              - paragraph
+            - paragraph [ref=f3e824]: 180.00 Bs.
+            - generic [ref=f3e825]: 95.00 Bs.
+          - button "more" [ref=f3e829] [cursor=pointer]
+        - generic [ref=f3e834]:
+          - generic [ref=f3e835]:
+            - generic [ref=f3e836]: 25. RSV-1CD46358BE5A
+            - generic [ref=f3e837]:
+              - paragraph
+            - paragraph [ref=f3e839]: 600.00 Bs.
+            - generic [ref=f3e840]: 348.00 Bs.
+          - button "more" [ref=f3e844] [cursor=pointer]

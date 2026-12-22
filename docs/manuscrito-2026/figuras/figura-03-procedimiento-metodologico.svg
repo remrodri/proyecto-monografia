@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000">
+  <rect width="1800" height="1000" fill="#ffffff"/>
+  <style>
+    .title{font:700 34px Arial,sans-serif;fill:#17324d}.phase{font:700 21px Arial,sans-serif;fill:#17324d}.text{font:17px Arial,sans-serif;fill:#243746}.note{font:16px Arial,sans-serif;fill:#4d6172}.a{fill:#e8f2fb;stroke:#3973a5;stroke-width:3}.b{fill:#eaf6ee;stroke:#3f8053;stroke-width:3}.c{fill:#fff1cf;stroke:#b47b12;stroke-width:3}.line{stroke:#607b8b;stroke-width:5;fill:none}.arrow{fill:#607b8b}
+  </style>
+  <text x="900" y="62" text-anchor="middle" class="title">Procedimiento metodológico de la investigación</text>
+  <rect x="70" y="180" width="300" height="210" rx="20" class="a"/>
+  <text x="220" y="225" text-anchor="middle" class="phase">1. Diagnóstico</text>
+  <text x="220" y="270" text-anchor="middle" class="text"><tspan x="220">Proceso AS-IS</tspan><tspan x="220" dy="28">unidad · datos · calidad</tspan><tspan x="220" dy="28">árbol · Ishikawa</tspan></text>
+  <rect x="410" y="180" width="300" height="210" rx="20" class="b"/>
+  <text x="560" y="225" text-anchor="middle" class="phase">2. Descriptiva</text>
+  <text x="560" y="270" text-anchor="middle" class="text"><tspan x="560">Preparación</tspan><tspan x="560" dy="28">KPI · líneas base</tspan><tspan x="560" dy="28">tendencias · filtros</tspan></text>
+  <rect x="750" y="180" width="300" height="210" rx="20" class="c"/>
+  <text x="900" y="225" text-anchor="middle" class="phase">3. Modelo OKR</text>
+  <text x="900" y="270" text-anchor="middle" class="text"><tspan x="900">Objetivo · KR · KPI</tspan><tspan x="900" dy="28">iniciativas · responsables</tspan><tspan x="900" dy="28">check-ins · retrospectiva</tspan></text>
+  <rect x="1090" y="180" width="300" height="210" rx="20" class="a"/>
+  <text x="1240" y="225" text-anchor="middle" class="phase">4. Predicción</text>
+  <text x="1240" y="270" text-anchor="middle" class="text"><tspan x="1240">Salida × corte</tspan><tspan x="1240" dy="28">línea base · candidatos</tspan><tspan x="1240" dy="28">MAE · suficiencia</tspan></text>
+  <rect x="1430" y="180" width="300" height="210" rx="20" class="b"/>
+  <text x="1580" y="225" text-anchor="middle" class="phase">5. Integración</text>
+  <text x="1580" y="270" text-anchor="middle" class="text"><tspan x="1580">Trazabilidad</tspan><tspan x="1580" dy="28">escenarios · pruebas</tspan><tspan x="1580" dy="28">límites · aprendizaje</tspan></text>
+  <path d="M370 285 L410 285 M710 285 L750 285 M1050 285 L1090 285 M1390 285 L1430 285" class="line"/>
+  <polygon points="410,285 390,273 390,297" class="arrow"/>
+  <polygon points="750,285 730,273 730,297" class="arrow"/>
+  <polygon points="1090,285 1070,273 1070,297" class="arrow"/>
+  <polygon points="1430,285 1410,273 1410,297" class="arrow"/>
+  <path d="M1580 390 L1580 520 L220 520 L220 390" class="line"/>
+  <polygon points="220,390 208,410 232,410" class="arrow"/>
+  <rect x="280" y="610" width="1240" height="170" rx="24" class="c"/>
+  <text x="900" y="655" text-anchor="middle" class="phase">Control transversal</text>
+  <text x="900" y="700" text-anchor="middle" class="text"><tspan x="900">procedencia · privacidad · fecha de corte · estados de evidencia</tspan><tspan x="900" dy="30">Plan → Build → auditoría inicial → corrección → auditoría final</tspan></text>
+  <path d="M900 520 L900 610" class="line"/>
+  <polygon points="900,610 888,590 912,590" class="arrow"/>
+  <text x="900" y="905" text-anchor="middle" class="note">Nota. Elaboración propia. El ciclo permite volver al diagnóstico cuando la evidencia revela insuficiencias.</text>
+</svg>

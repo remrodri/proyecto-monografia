@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <style>
+    .title{font:700 34px Arial;fill:#18324a}.cat{font:700 24px Arial;fill:#18324a}.txt{font:20px Arial;fill:#263746}.line{stroke:#355d7a;stroke-width:5;fill:none}.thin{stroke:#6b8ca3;stroke-width:3;fill:none}.box{fill:#eef4f8;stroke:#355d7a;stroke-width:3;rx:16}.problem{fill:#dceaf3;stroke:#18324a;stroke-width:4;rx:18}.small{font:18px Arial;fill:#263746}
+  </style>
+  <text x="800" y="52" text-anchor="middle" class="title">Diagrama de Ishikawa: identificación de la problemática</text>
+  <line x1="220" y1="455" x2="1260" y2="455" class="line"/>
+  <polygon points="1240,438 1285,455 1240,472" fill="#355d7a"/>
+
+  <line x1="430" y1="455" x2="300" y2="245" class="line"/>
+  <line x1="715" y1="455" x2="610" y2="245" class="line"/>
+  <line x1="1010" y1="455" x2="930" y2="245" class="line"/>
+  <line x1="430" y1="455" x2="300" y2="665" class="line"/>
+  <line x1="715" y1="455" x2="610" y2="665" class="line"/>
+  <line x1="1010" y1="455" x2="930" y2="665" class="line"/>
+
+  <rect x="105" y="115" width="390" height="130" class="box"/><text x="300" y="150" text-anchor="middle" class="cat">Datos</text><text x="300" y="185" text-anchor="middle" class="txt">Fechas almacenadas como texto</text><text x="300" y="217" text-anchor="middle" class="txt">Historial insuficiente para predecir</text>
+  <rect x="425" y="115" width="390" height="130" class="box"/><text x="620" y="150" text-anchor="middle" class="cat">Modelo de información</text><text x="620" y="185" text-anchor="middle" class="txt">Salida representada implícitamente</text><text x="620" y="217" text-anchor="middle" class="txt">Capacidad por salida no registrada</text>
+  <rect x="745" y="115" width="390" height="130" class="box"/><text x="940" y="150" text-anchor="middle" class="cat">Procesos</text><text x="940" y="185" text-anchor="middle" class="txt">Reglas de inclusión no unificadas</text><text x="940" y="217" text-anchor="middle" class="txt">Agregaciones dispersas en frontend</text>
+
+  <rect x="105" y="665" width="390" height="130" class="box"/><text x="300" y="700" text-anchor="middle" class="cat">Analítica</text><text x="300" y="735" text-anchor="middle" class="txt">Sin capa analítica centralizada</text><text x="300" y="767" text-anchor="middle" class="txt">Sin estimación de turistas por salida</text>
+  <rect x="425" y="665" width="390" height="130" class="box"/><text x="620" y="700" text-anchor="middle" class="cat">Medición</text><text x="620" y="735" text-anchor="middle" class="txt">Indicadores sin definición uniforme</text><text x="620" y="767" text-anchor="middle" class="txt">No se mide ocupación por salida</text>
+  <rect x="745" y="665" width="390" height="130" class="box"/><text x="940" y="700" text-anchor="middle" class="cat">Planificación</text><text x="940" y="735" text-anchor="middle" class="txt">Información aislada para decidir</text><text x="940" y="767" text-anchor="middle" class="txt">Sin alertas ni escenarios anticipados</text>
+
+  <rect x="1285" y="335" width="285" height="240" class="problem"/>
+  <text x="1427" y="382" text-anchor="middle" class="cat">PROBLEMA CENTRAL</text>
+  <text x="1427" y="425" text-anchor="middle" class="small">Los datos operativos no se</text><text x="1427" y="455" text-anchor="middle" class="small">transforman sistemáticamente</text><text x="1427" y="485" text-anchor="middle" class="small">en indicadores descriptivos ni</text><text x="1427" y="515" text-anchor="middle" class="small">estimaciones predictivas para</text><text x="1427" y="545" text-anchor="middle" class="small">planificar salidas turísticas.</text>
+  <text x="800" y="860" text-anchor="middle" class="small">Nota. Elaboración propia con base en el diagnóstico técnico AS-IS.</text>
+</svg>

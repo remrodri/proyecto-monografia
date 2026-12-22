@@ -1,0 +1,5 @@
+"role","file","rows","sha256"
+"openalex-input","title-abstract-provisional-screening.csv","735","53388C7DACB46FFABD3F247AF2B19CB6653F32C50F4C896C7F7911C425DD727E"
+"openalex-final","openalex-corpus-final.csv","735","5274429476F60074F6A8D74B6E5F2025DC06D57F72D0109E5EDA57E319799C38"
+"regional-final","regional-title-screening.csv + regional-pending-resolution.csv","49","see-regional-manifests"
+"synthesis-final","synthesis-corpus-final.csv","10","13B91E90A187D4D78BFB98AC90B943C37AA24B0E40F65CB86E077E0C8DC43A7E"

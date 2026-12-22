@@ -1,0 +1,34 @@
+- generic [ref=f12e6]:
+  - generic [ref=f12e8]:
+    - button "open drawer" [ref=f12e10] [cursor=pointer]
+    - separator [ref=f12e13]
+    - list [ref=f12e14]:
+      - button "En este modulo puedes gestionar el personal registrado de la operadora que incluye administradores, operadores de venta, guias de turismo" [ref=f12e15] [cursor=pointer]
+      - paragraph [ref=f12e20]: Personal
+    - separator [ref=f12e21]
+    - list [ref=f12e22]:
+      - button "En este modulo puedes crear y gestionar los paquetes turisticos registrados, tambien gestionar su disponibilidad y sus fechas disponibles" [ref=f12e23] [cursor=pointer]
+      - paragraph [ref=f12e28]: Paquetes
+      - button "En este modulo puedes gestionar los tipos de tour registrados" [ref=f12e29] [cursor=pointer]
+      - paragraph [ref=f12e36]: Tipos
+      - button "En este modulo puedes crear nuevos destinos turisticos y gestionar los destinos existentes" [ref=f12e37] [cursor=pointer]
+      - paragraph [ref=f12e42]: Destinos
+      - button "En este modulo puedes crear, gestionar y buscar las reservas registradas, ademas puedes gestionar pagos y cancelaciones de los mismos" [ref=f12e43] [cursor=pointer]
+      - paragraph [ref=f12e48]: Reservas
+    - separator [ref=f12e49]
+    - list [ref=f12e50]:
+      - button "En este modulo puedes crear, gestionar y buscar los turistas registrados" [ref=f12e51] [cursor=pointer]
+      - paragraph [ref=f12e56]: Turistas
+    - separator [ref=f12e57]
+    - list [ref=f12e58]:
+      - button "En este modulo puedes visualizar reportes sobre datos relevantes de la operadora de turismo" [ref=f12e59] [cursor=pointer]
+      - paragraph [ref=f12e64]: Reportes
+  - generic [ref=f12e65]:
+    - banner [ref=f12e67]:
+      - generic [ref=f12e68]:
+        - generic [ref=f12e69]:
+          - generic [ref=f12e70]: REMBERT RODRIGO TUCUMAN ALARCON
+          - generic [aria-hidden] [ref=f12e71]: REMBERT RODRIGO TUCUMAN ALARCON
+        - button [ref=f12e73] [cursor=pointer]
+    - alert [ref=f12e80]:
+      - generic [ref=f12e84]: No tienes permisos para acceder al módulo de analítica. Este módulo está disponible para administradores y operadores de ventas.

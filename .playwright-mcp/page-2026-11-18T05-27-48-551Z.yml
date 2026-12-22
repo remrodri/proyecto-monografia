@@ -1,0 +1,75 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e358]:
+    - generic [ref=f1e360]:
+      - button "open drawer" [ref=f1e362] [cursor=pointer]
+      - separator [ref=f1e365]
+      - list [ref=f1e366]:
+        - button "En este modulo puedes gestionar el personal registrado de la operadora que incluye administradores, operadores de venta, guias de turismo" [ref=f1e367] [cursor=pointer]
+        - paragraph [ref=f1e372]: Personal
+      - separator [ref=f1e373]
+      - list [ref=f1e374]:
+        - button "En este modulo puedes crear y gestionar los paquetes turisticos registrados, tambien gestionar su disponibilidad y sus fechas disponibles" [ref=f1e375] [cursor=pointer]
+        - paragraph [ref=f1e380]: Paquetes
+        - button "En este modulo puedes gestionar los tipos de tour registrados" [ref=f1e381] [cursor=pointer]
+        - paragraph [ref=f1e388]: Tipos
+        - button "En este modulo puedes crear nuevos destinos turisticos y gestionar los destinos existentes" [ref=f1e389] [cursor=pointer]
+        - paragraph [ref=f1e394]: Destinos
+        - button "En este modulo puedes crear, gestionar y buscar las reservas registradas, ademas puedes gestionar pagos y cancelaciones de los mismos" [ref=f1e395] [cursor=pointer]
+        - paragraph [ref=f1e400]: Reservas
+      - separator [ref=f1e401]
+      - list [ref=f1e402]:
+        - button "En este modulo puedes crear, gestionar y buscar los turistas registrados" [ref=f1e403] [cursor=pointer]
+        - paragraph [ref=f1e408]: Turistas
+      - separator [ref=f1e409]
+      - list [ref=f1e410]:
+        - button "En este modulo puedes visualizar reportes sobre datos relevantes de la operadora de turismo" [ref=f1e411] [cursor=pointer]
+        - paragraph [ref=f1e416]: Reportes
+      - separator [ref=f1e417]
+      - list [ref=f1e418]:
+        - button "En este módulo puedes consultar la planificación comercial y operativa de salidas turísticas con analítica descriptiva y predictiva" [active] [ref=f1e419] [cursor=pointer]
+        - paragraph [ref=f1e425]: Analítica
+    - generic [ref=f1e426]:
+      - banner [ref=f1e428]:
+        - generic [ref=f1e429]:
+          - generic [ref=f1e430]:
+            - generic [ref=f1e431]: MARÍA FERNANDA QUIROGA SALAZAR
+            - generic [aria-hidden] [ref=f1e432]: MARÍA FERNANDA QUIROGA SALAZAR
+          - button [ref=f1e434] [cursor=pointer]
+      - generic [ref=f1e851]:
+        - heading "Analítica" [level=1] [ref=f1e852]
+        - paragraph [ref=f1e853]: Planificación comercial y operativa de salidas turísticas mediante analítica descriptiva y predictiva.
+        - alert [ref=f1e854]:
+          - generic [ref=f1e858]:
+            - generic [ref=f1e859]: Módulo base T-808
+            - text: Esta pantalla valida el acceso, el contrato y la integración inicial. No incluye indicadores, gráficos ni estimaciones; esos contenidos se incorporarán en tareas posteriores.
+        - generic [ref=f1e860]:
+          - generic [ref=f1e861]:
+            - generic [ref=f1e862]:
+              - heading "Analítica descriptiva" [level=6] [ref=f1e863]
+              - generic [ref=f1e864]: Planificada
+            - paragraph [ref=f1e866]: Resumirá la operación por salida con indicadores agregados desde el backend.
+            - generic [ref=f1e867]: T-809 · Resumen y detalle por salida se incorporarán en la siguiente tarea.
+          - generic [ref=f1e868]:
+            - generic [ref=f1e869]:
+              - heading "Analítica predictiva" [level=6] [ref=f1e870]
+              - generic [ref=f1e871]: Planificada
+            - paragraph [ref=f1e873]: Estimará la cantidad de turistas esperada por salida con contexto, métricas y estados de confiabilidad.
+            - generic [ref=f1e874]: T-812 · La estimación de turistas por salida se incorporará en tareas posteriores.
+        - generic [ref=f1e875]:
+          - heading "Contrato activo" [level=6] [ref=f1e876]
+          - generic [ref=f1e877]:
+            - paragraph [ref=f1e878]: "Versión: 1.0.0"
+            - paragraph [ref=f1e879]: "Release: t808-v1"
+            - paragraph [ref=f1e880]: "Estado: foundation"
+            - paragraph [ref=f1e881]: "Origen de datos: simulated"
+            - paragraph [ref=f1e882]: "Roles: administrador, operador de ventas"
+            - paragraph [ref=f1e883]: "Cálculo: backend"
+          - separator [ref=f1e884]
+          - heading "Filtros comunes disponibles" [level=6] [ref=f1e885]
+          - generic [ref=f1e886]: Sin filtros aplicados
+          - separator [ref=f1e889]
+          - heading "Condiciones del módulo" [level=6] [ref=f1e890]
+          - list [ref=f1e891]:
+            - listitem [ref=f1e892]: "Módulo base T-808: no incluye indicadores ni predicciones."
+            - listitem [ref=f1e893]: Los análisis posteriores se calcularán en el backend sobre datos simulados identificados como tales.
+  - tooltip "En este módulo puedes consultar la planificación comercial y operativa de salidas turísticas con analítica descriptiva y predictiva" [ref=f1e894]
